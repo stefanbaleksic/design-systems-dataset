@@ -1,0 +1,50 @@
+[
+ {
+  "min_releases": 5,
+  "population": 88,
+  "n_included": 83,
+  "median_of_medians_days": 8.9,
+  "q1_days": 4.9,
+  "q3_days": 14.9,
+  "min_days": 0.0,
+  "max_days": 116.5,
+  "n_with_automation_signal": 68,
+  "median_with_signal_days": 8.6,
+  "median_without_signal_days": 13.1,
+  "n_window_shorter_than_24m": 5,
+  "govuk_included": true,
+  "carbon_included": true
+ },
+ {
+  "min_releases": 10,
+  "population": 88,
+  "n_included": 78,
+  "median_of_medians_days": 8.6,
+  "q1_days": 4.9,
+  "q3_days": 14.2,
+  "min_days": 0.3,
+  "max_days": 62.9,
+  "n_with_automation_signal": 66,
+  "median_with_signal_days": 8.3,
+  "median_without_signal_days": 11.0,
+  "n_window_shorter_than_24m": 5,
+  "govuk_included": true,
+  "carbon_included": true
+ },
+ {
+  "min_releases": 20,
+  "population": 88,
+  "n_included": 66,
+  "median_of_medians_days": 7.6,
+  "q1_days": 4.2,
+  "q3_days": 13.1,
+  "min_days": 0.3,
+  "max_days": 31.9,
+  "n_with_automation_signal": 59,
+  "median_with_signal_days": 7.9,
+  "median_without_signal_days": 7.0,
+  "n_window_shorter_than_24m": 5,
+  "govuk_included": true,
+  "carbon_included": true
+ }
+]

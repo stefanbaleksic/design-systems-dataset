@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Design Systems Dataset"
+version: "v33"
+date-released: "2026-11-15"
+authors:
+  - family-names: "Aleksić"
+    given-names: "Stefan"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO author: add ORCID
+    # affiliation: ""                                   # TODO author: add affiliation
+abstract: "A catalogue of publicly documented design systems with verifiable metadata: source repository, licence, npm release cadence, component counts, documentation signals and reachability. Every value names its source and collection date; unconfirmed values are recorded as not_checked."
+keywords:
+  - "design systems"
+  - "user interface"
+  - "component libraries"
+  - "open source"
+  - "software licences"
+  - "release cadence"
+  - "npm"
+  - "front-end engineering"
+license: CC-BY-4.0
+# doi: ""   # TODO author: add the Zenodo DOI after the first publication

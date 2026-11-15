@@ -1,0 +1,2201 @@
+{
+ "mozaic-design-system": {
+  "entity": "Q2941497",
+  "entity_label": "Adeo",
+  "description": "French retail group of hardware store chains",
+  "classes": [
+   "organization"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Adeo",
+  "review_date": "2026-11-15"
+ },
+ "ant-design": {
+  "entity": "Q21979415",
+  "entity_label": "Ant Group",
+  "description": "Chinese company",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Ant Group",
+  "review_date": "2026-11-15"
+ },
+ "bloom": {
+  "entity": "Q18352790",
+  "entity_label": "Appear Here",
+  "description": "online marketplace for retail space",
+  "classes": [],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Appear Here",
+  "review_date": "2026-11-15"
+ },
+ "artsy-palette": {
+  "entity": "Q4796642",
+  "entity_label": "Artsy",
+  "description": "online platform designed to connect collectors to art",
+  "classes": [
+   "business",
+   "website"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Artsy",
+  "review_date": "2026-11-15"
+ },
+ "cloudscape-design-system": {
+  "entity": "Q456157",
+  "entity_label": "Amazon Web Services",
+  "description": "subsidiary of Amazon that provides on-demand cloud computing platforms on a metered pay-as-you-go basis",
+  "classes": [
+   "computing platform",
+   "internet hosting service",
+   "platform as a service",
+   "hyperscaler",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Amazon Web Services",
+  "review_date": "2026-11-15"
+ },
+ "amplify-ui": {
+  "entity": "Q456157",
+  "entity_label": "Amazon Web Services",
+  "description": "subsidiary of Amazon that provides on-demand cloud computing platforms on a metered pay-as-you-go basis",
+  "classes": [
+   "computing platform",
+   "internet hosting service",
+   "platform as a service",
+   "hyperscaler",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Amazon Web Services",
+  "review_date": "2026-11-15"
+ },
+ "flame-design-system": {
+  "entity": "Q6496310",
+  "entity_label": "Banco Santander",
+  "description": "bank company based in Cantabria, Spain",
+  "classes": [
+   "large bank",
+   "public company",
+   "bank",
+   "organization"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "skyline": {
+  "entity": "Q92498647",
+  "entity_label": "Benevity",
+  "description": "technology company",
+  "classes": [
+   "company",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "arc": {
+  "entity": "Q593786",
+  "entity_label": "BT Group",
+  "description": "British multinational telecommunications services company",
+  "classes": [
+   "business",
+   "enterprise",
+   "telecommunications company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "BT Group",
+  "review_date": "2026-11-15"
+ },
+ "nucleus-design-system": {
+  "entity": "Q2925725",
+  "entity_label": "British Gas",
+  "description": "energy and home services provider in the United Kingdom",
+  "classes": [
+   "business",
+   "energy company",
+   "enterprise"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "British Gas",
+  "review_date": "2026-11-15"
+ },
+ "vanilla-framework": {
+  "entity": "Q39064",
+  "entity_label": "Canonical Ltd.",
+  "description": "London-based software company, developer of Ubuntu",
+  "classes": [
+   "business",
+   "enterprise"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Canonical",
+  "review_date": "2026-11-15"
+ },
+ "cf-ui": {
+  "entity": "Q4778915",
+  "entity_label": "Cloudflare",
+  "description": "American internet infrastructure and website security company",
+  "classes": [
+   "technology company",
+   "online service",
+   "public company",
+   "content delivery network"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "kaizen": {
+  "entity": "Q116927551",
+  "entity_label": "Culture Amp",
+  "description": "Employee Experience Platform",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "e-trade": {
+  "entity": "Q2607502",
+  "entity_label": "E-Trade",
+  "description": "American financial services company",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "E-Trade",
+  "review_date": "2026-11-15"
+ },
+ "elastic-ui-framework": {
+  "entity": "Q22074922",
+  "entity_label": "Elastic",
+  "description": "software business, developer of Elasticsearch",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Elastic NV",
+  "review_date": "2026-11-15"
+ },
+ "fluid": {
+  "entity": "Q13416787",
+  "entity_label": "Engie",
+  "description": "French multinational energy company",
+  "classes": [
+   "energy company",
+   "organization",
+   "multinational corporation"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "edison-design-system": {
+  "entity": "Q54173",
+  "entity_label": "General Electric",
+  "description": "American multinational conglomerate (1892–2024)",
+  "classes": [
+   "multinational corporation"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "General Electric",
+  "review_date": "2026-11-15"
+ },
+ "predix-design-system": {
+  "entity": "Q54173",
+  "entity_label": "General Electric",
+  "description": "American multinational conglomerate (1892–2024)",
+  "classes": [
+   "multinational corporation"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "asphalt": {
+  "entity": "Q20426955",
+  "entity_label": "Gojek",
+  "description": "Indonesian platform and technology group",
+  "classes": [
+   "ridesharing company",
+   "online taxi service",
+   "mobile app",
+   "super-app"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Gojek",
+  "review_date": "2026-11-15"
+ },
+ "yoga": {
+  "entity": "Q99622088",
+  "entity_label": "Gympass",
+  "description": "corporate wellness unicorn",
+  "classes": [
+   "enterprise",
+   "company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "halstack-design-system": {
+  "entity": "Q28782856",
+  "entity_label": "DXC Technology",
+  "description": "company",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "DXC Technology",
+  "review_date": "2026-11-15"
+ },
+ "hashicorp": {
+  "entity": "Q21463167",
+  "entity_label": "HashiCorp",
+  "description": "American software company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "HashiCorp",
+  "review_date": "2026-11-15"
+ },
+ "heroki-design": {
+  "entity": "Q2350702",
+  "entity_label": "Heroku",
+  "description": "cloud platform as a service",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "grommet": {
+  "entity": "Q19923099",
+  "entity_label": "Hewlett Packard Enterprise",
+  "description": "American information technology company",
+  "classes": [
+   "business",
+   "enterprise",
+   "computer manufacturer",
+   "software company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Hewlett Packard Enterprise",
+  "review_date": "2026-11-15"
+ },
+ "carbon-design-system": {
+  "entity": "Q37156",
+  "entity_label": "IBM",
+  "description": "American multinational technology company",
+  "classes": [
+   "software company",
+   "business",
+   "enterprise",
+   "technology company",
+   "public company",
+   "professional services firm"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "lion": {
+  "entity": "Q645708",
+  "entity_label": "ING Group",
+  "description": "Dutch multinational banking and financial services corporation",
+  "classes": [
+   "business",
+   "enterprise",
+   "bank",
+   "global systemically important bank"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "ING Group",
+  "review_date": "2026-11-15"
+ },
+ "snacks": {
+  "entity": "Q22909236",
+  "entity_label": "Instacart",
+  "description": "Internet-based grocery delivery service",
+  "classes": [
+   "privately held company",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "instructure-ui": {
+  "entity": "Q3019900",
+  "entity_label": "Instructure",
+  "description": "American technology company",
+  "classes": [
+   "corporation"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Instructure",
+  "review_date": "2026-11-15"
+ },
+ "pebble-design-system": {
+  "entity": "Q30637889",
+  "entity_label": "iStreamPlanet",
+  "description": "Company providing live video streaming and related services for the digital media industry.",
+  "classes": [
+   "subsidiary company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "jetbrains-web-ui": {
+  "entity": "Q1688472",
+  "entity_label": "JetBrains",
+  "description": "Czech software company",
+  "classes": [
+   "software company",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "jetbrains-ring-ui": {
+  "entity": "Q1688472",
+  "entity_label": "JetBrains",
+  "description": "Czech software company",
+  "classes": [
+   "software company",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "lexicon": {
+  "entity": "Q56525286",
+  "entity_label": "Liferay Inc",
+  "description": "open-source software company",
+  "classes": [
+   "enterprise"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Liferay",
+  "review_date": "2026-11-15"
+ },
+ "duet": {
+  "entity": "Q11879982",
+  "entity_label": "LähiTapiola",
+  "description": "Finnish bank and insurance company",
+  "classes": [
+   "concern"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "LähiTapiola",
+  "review_date": "2026-11-15"
+ },
+ "liquid": {
+  "entity": "Q156959",
+  "entity_label": "Merck KGaA",
+  "description": "German multinational science and technology company",
+  "classes": [
+   "pharmaceutical company",
+   "enterprise"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Merck Group",
+  "review_date": "2026-11-15"
+ },
+ "mixpanel-ds": {
+  "entity": "Q25048114",
+  "entity_label": "Mixpanel",
+  "description": "business analytics company",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Mixpanel",
+  "review_date": "2026-11-15"
+ },
+ "mongodb-design-system": {
+  "entity": "Q4546965",
+  "entity_label": "MongoDB Inc.",
+  "description": "American software company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "MongoDB Inc.",
+  "review_date": "2026-11-15"
+ },
+ "fuse": {
+  "entity": "Q1544413",
+  "entity_label": "National Instruments",
+  "description": "American industrial technology company",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "radius": {
+  "entity": "Q17137639",
+  "entity_label": "NationBuilder",
+  "description": "creator of the NationBuilder campaign system",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "NationBuilder",
+  "review_date": "2026-11-15"
+ },
+ "newskit": {
+  "entity": "Q1105124",
+  "entity_label": "News UK",
+  "description": "British newspaper publisher",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "mesh-design-system": {
+  "entity": "Q7024171",
+  "entity_label": "Nib health funds",
+  "description": "Australian public company",
+  "classes": [
+   "insurance company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "nib Health Funds",
+  "review_date": "2026-11-15"
+ },
+ "tractie": {
+  "entity": "Q23076",
+  "entity_label": "Nederlandse Spoorwegen",
+  "description": "principal Dutch passenger railway operator",
+  "classes": [
+   "railway undertaking"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Nederlandse Spoorwegen",
+  "review_date": "2026-11-15"
+ },
+ "nulogy-design-system": {
+  "entity": "Q7069013",
+  "entity_label": "Nulogy",
+  "description": "",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "blueprint": {
+  "entity": "Q2047336",
+  "entity_label": "Palantir Technologies",
+  "description": "American software and services company, specializing in data analysis",
+  "classes": [
+   "business",
+   "enterprise",
+   "defense contractor",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Palantir Technologies",
+  "review_date": "2026-11-15"
+ },
+ "bolt-design-system": {
+  "entity": "Q7160600",
+  "entity_label": "Pegasystems",
+  "description": "American software company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Pegasystems",
+  "review_date": "2026-11-15"
+ },
+ "quicken-loans-spark-design-system": {
+  "entity": "Q2123099",
+  "entity_label": "Rocket Mortgage",
+  "description": "American mortgage lending company",
+  "classes": [
+   "business",
+   "financial services institution"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Rocket Mortgage",
+  "review_date": "2026-11-15"
+ },
+ "rambler": {
+  "entity": "Q1758666",
+  "entity_label": "Rambler",
+  "description": "web search engine",
+  "classes": [
+   "search engine",
+   "web portal",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Rambler",
+  "review_date": "2026-11-15"
+ },
+ "cedar": {
+  "entity": "Q3414933",
+  "entity_label": "Recreational Equipment, Inc.",
+  "description": "American retail and outdoor recreation company",
+  "classes": [
+   "consumer cooperative"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Recreational Equipment, Inc.",
+  "review_date": "2026-11-15"
+ },
+ "rei-cedar": {
+  "entity": "Q3414933",
+  "entity_label": "Recreational Equipment, Inc.",
+  "description": "American retail and outdoor recreation company",
+  "classes": [
+   "consumer cooperative"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Recreational Equipment, Inc.",
+  "review_date": "2026-11-15"
+ },
+ "rendition": {
+  "entity": "Q65926787",
+  "entity_label": "Balena",
+  "description": "business providing container-based infrastructure for IoT applications",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Balena",
+  "review_date": "2026-11-15"
+ },
+ "lightning-design-system": {
+  "entity": "Q941127",
+  "entity_label": "Salesforce",
+  "description": "American cloud-based software company",
+  "classes": [
+   "business",
+   "software company",
+   "enterprise",
+   "public company",
+   "technology company",
+   "software developer"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "salesforce-lightning-design-system": {
+  "entity": "Q941127",
+  "entity_label": "Salesforce",
+  "description": "American cloud-based software company",
+  "classes": [
+   "business",
+   "software company",
+   "enterprise",
+   "public company",
+   "technology company",
+   "software developer"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "fiori": {
+  "entity": "Q552581",
+  "entity_label": "SAP",
+  "description": "German software producer",
+  "classes": [
+   "software company",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "SAP",
+  "review_date": "2026-11-15"
+ },
+ "fiori-fundamentals": {
+  "entity": "Q552581",
+  "entity_label": "SAP",
+  "description": "German software producer",
+  "classes": [
+   "software company",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "sap-openui": {
+  "entity": "Q552581",
+  "entity_label": "SAP",
+  "description": "German software producer",
+  "classes": [
+   "software company",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "SAP",
+  "review_date": "2026-11-15"
+ },
+ "scania-digital-design-system": {
+  "entity": "Q219960",
+  "entity_label": "Scania",
+  "description": "Swedish truck and bus manufacturer",
+  "classes": [
+   "commercial vehicle manufacturer",
+   "marque",
+   "subsidiary company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Scania",
+  "review_date": "2026-11-15"
+ },
+ "braid-design-system": {
+  "entity": "Q23680064",
+  "entity_label": "Seek Limited",
+  "description": "Australian recruitment website",
+  "classes": [
+   "company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Seek Limited",
+  "review_date": "2026-11-15"
+ },
+ "seek-style-guide": {
+  "entity": "Q23680064",
+  "entity_label": "Seek Limited",
+  "description": "Australian recruitment website",
+  "classes": [
+   "company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Seek Limited",
+  "review_date": "2026-11-15"
+ },
+ "sky-toolkit": {
+  "entity": "Q918390",
+  "entity_label": "Sky Group",
+  "description": "British media and telecommunications conglomerate",
+  "classes": [
+   "enterprise",
+   "subsidiary company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Sky Group",
+  "review_date": "2026-11-15"
+ },
+ "skyscanner-backpack": {
+  "entity": "Q1319169",
+  "entity_label": "Skyscanner",
+  "description": "online travel company",
+  "classes": [
+   "travel website",
+   "search engine",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "skyscanner-backpack-2": {
+  "entity": "Q1319169",
+  "entity_label": "Skyscanner",
+  "description": "online travel company",
+  "classes": [
+   "travel website",
+   "search engine",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "starbucks-style-guide": {
+  "entity": "Q37158",
+  "entity_label": "Starbucks",
+  "description": "American multinational coffee company",
+  "classes": [
+   "café chain",
+   "public company",
+   "retail chain"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Starbucks",
+  "review_date": "2026-11-15"
+ },
+ "studyportals-styleguide": {
+  "entity": "Q16951546",
+  "entity_label": "StudyPortals",
+  "description": "Dutch online education company",
+  "classes": [
+   "company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "thumbprint": {
+  "entity": "Q7798846",
+  "entity_label": "Thumbtack",
+  "description": "American online marketplace",
+  "classes": [
+   "website",
+   "freelance marketplace"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Thumbtack",
+  "review_date": "2026-11-15"
+ },
+ "thumbtack-thumbprint": {
+  "entity": "Q7798846",
+  "entity_label": "Thumbtack",
+  "description": "American online marketplace",
+  "classes": [
+   "website",
+   "freelance marketplace"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Thumbtack",
+  "review_date": "2026-11-15"
+ },
+ "portinari-ui": {
+  "entity": "Q20823075",
+  "entity_label": "TOTVS",
+  "description": "Brazilian software company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "portinari-ui-portinari-style": {
+  "entity": "Q20823075",
+  "entity_label": "TOTVS",
+  "description": "Brazilian software company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "paste": {
+  "entity": "Q7858039",
+  "entity_label": "Twilio",
+  "description": "US technology company",
+  "classes": [
+   "website",
+   "company",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "base-web": {
+  "entity": "Q780442",
+  "entity_label": "Uber",
+  "description": "peer-to-peer ridesharing, food delivery, and transportation network company headquartered in San Francisco, California",
+  "classes": [
+   "business",
+   "enterprise",
+   "data controller",
+   "software",
+   "public company",
+   "platform company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "ustyle": {
+  "entity": "Q7875959",
+  "entity_label": "uSwitch",
+  "description": "price comparison service",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "vimeo-design-system": {
+  "entity": "Q156376",
+  "entity_label": "Vimeo",
+  "description": "American video hosting platform",
+  "classes": [
+   "online video platform",
+   "video streaming service",
+   "website",
+   "online community",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "clarity-design-system": {
+  "entity": "Q11407",
+  "entity_label": "VMware",
+  "description": "for-profit maker of virtualization software, acquired by Broadcom Inc. in 2023",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "clarity-vmware": {
+  "entity": "Q11407",
+  "entity_label": "VMware",
+  "description": "for-profit maker of virtualization software, acquired by Broadcom Inc. in 2023",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "volvo": {
+  "entity": "Q215293",
+  "entity_label": "Volvo Cars",
+  "description": "Swedish automobile manufacturer",
+  "classes": [
+   "automobile manufacturer",
+   "business",
+   "car brand"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Volvo Cars",
+  "review_date": "2026-11-15"
+ },
+ "wise-design-system": {
+  "entity": "Q7833987",
+  "entity_label": "Wise",
+  "description": "British online money transfer service",
+  "classes": [
+   "dot-com company",
+   "payment system"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Wise",
+  "review_date": "2026-11-15"
+ },
+ "microsoft-fluent-2": {
+  "entity": "Q2283",
+  "entity_label": "Microsoft",
+  "description": "American multinational technology corporation",
+  "classes": [
+   "software company",
+   "technology company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "esri-calcite": {
+  "entity": "Q1045778",
+  "entity_label": "Esri",
+  "description": "geospatial software and SaaS company",
+  "classes": [
+   "enterprise",
+   "SaaS company",
+   "geospatial company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "dropbox-scooter": {
+  "entity": "Q15589464",
+  "entity_label": "Dropbox Inc.",
+  "description": "American company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "hedwig-design-system": {
+  "entity": "Q1815701",
+  "entity_label": "Posten Bring",
+  "description": "Norwegian postal service",
+  "classes": [
+   "business",
+   "postal service"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Posten Bring",
+  "review_date": "2026-11-15"
+ },
+ "power-home-remodeling-playbook": {
+  "entity": "Q7236330",
+  "entity_label": "Power Home Remodeling Group",
+  "description": "American remodeling corporation",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Power Home Remodeling",
+  "review_date": "2026-11-15"
+ },
+ "brainly-style-guide-2": {
+  "entity": "Q16971795",
+  "entity_label": "Brainly",
+  "description": "Polish educational technology company",
+  "classes": [
+   "dot-com company",
+   "question-and-answer site",
+   "knowledge market",
+   "social networking service"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "eos-design-system-eos-ds": {
+  "entity": "Q14594782",
+  "entity_label": "SUSE",
+  "description": "open-source software company",
+  "classes": [
+   "enterprise",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "SUSE",
+  "review_date": "2026-11-15"
+ },
+ "alfa-feather-arui-feather": {
+  "entity": "Q1377835",
+  "entity_label": "Alfa-Bank",
+  "description": "European private bank headquartered in Russia",
+  "classes": [
+   "bank",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "gestalt": {
+  "entity": "Q96095585",
+  "entity_label": "Pinterest Inc.",
+  "description": "American company",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Pinterest",
+  "review_date": "2026-11-15"
+ },
+ "siemens-ix": {
+  "entity": "Q81230",
+  "entity_label": "Siemens",
+  "description": "German multinational conglomerate company",
+  "classes": [
+   "conglomerate",
+   "business",
+   "enterprise"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Siemens",
+  "review_date": "2026-11-15"
+ },
+ "gel": {
+  "entity": "Q2031726",
+  "entity_label": "Westpac",
+  "description": "Australian bank and financial-services provider",
+  "classes": [
+   "bank",
+   "enterprise",
+   "financial institution",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Westpac",
+  "review_date": "2026-11-15"
+ },
+ "orbit": {
+  "entity": "Q14890229",
+  "entity_label": "Kiwi.com",
+  "description": "Czech online travel agency and travel technology company",
+  "classes": [
+   "business",
+   "online travel agency"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Kiwi.com",
+  "review_date": "2026-11-15"
+ },
+ "pie": {
+  "entity": "Q1359435",
+  "entity_label": "Just Eat Takeaway",
+  "description": "Dutch online food ordering company",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "food delivery"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Just Eat Takeaway.com",
+  "review_date": "2026-11-15"
+ },
+ "finastra-design-system": {
+  "entity": "Q1939341",
+  "entity_label": "Finastra",
+  "description": "FinTech Company",
+  "classes": [
+   "software company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Finastra",
+  "review_date": "2026-11-15"
+ },
+ "momentum-design-system": {
+  "entity": "Q498944",
+  "entity_label": "Webex by Cisco",
+  "description": "American web conferencing and videoconferencing company by Cisco Systems",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Webex",
+  "review_date": "2026-11-15"
+ },
+ "aon-design-system": {
+  "entity": "Q739518",
+  "entity_label": "Aon plc",
+  "description": "British multinational corporation",
+  "classes": [
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Aon plc",
+  "review_date": "2026-11-15"
+ },
+ "wordpress-com-design-handbook": {
+  "entity": "Q2872634",
+  "entity_label": "Automattic",
+  "description": "American technology company",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Automattic",
+  "review_date": "2026-11-15"
+ },
+ "skin": {
+  "entity": "Q58024",
+  "entity_label": "eBay",
+  "description": "American multinational internet corporation that manages eBay.com",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "online marketplace",
+   "online community",
+   "classified advertising website"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "eBay",
+  "review_date": "2026-11-15"
+ },
+ "pandaui": {
+  "entity": "Q2289843",
+  "entity_label": "sipgate",
+  "description": "German telecommunications company",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "sipgate",
+  "review_date": "2026-11-15"
+ },
+ "nova": {
+  "entity": "Q1131131",
+  "entity_label": "Elia Group",
+  "description": "Belgian high-voltage transmission system operator",
+  "classes": [
+   "business",
+   "public company",
+   "transmission system operator for electricity"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Elia Group",
+  "review_date": "2026-11-15"
+ },
+ "priceline-priceline-one": {
+  "entity": "Q7242653",
+  "entity_label": "priceline.com",
+  "description": "American company",
+  "classes": [
+   "business",
+   "travel website",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Priceline",
+  "review_date": "2026-11-15"
+ },
+ "priceline-priceline-one-2": {
+  "entity": "Q7242653",
+  "entity_label": "priceline.com",
+  "description": "American company",
+  "classes": [
+   "business",
+   "travel website",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Priceline",
+  "review_date": "2026-11-15"
+ },
+ "basis-design-system": {
+  "entity": "Q60749262",
+  "entity_label": "Latitude Financial Services",
+  "description": "Australian public company in the financial services industry",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Latitude Financial Services",
+  "review_date": "2026-11-15"
+ },
+ "frontier": {
+  "entity": "Q3066228",
+  "entity_label": "FamilySearch",
+  "description": "U.S. Mormon genealogical organization and website",
+  "classes": [
+   "nonprofit organization",
+   "website",
+   "genealogy database"
+  ],
+  "category": "nonprofit",
+  "identity_link": "website",
+  "search_name": "FamilySearch",
+  "review_date": "2026-11-15"
+ },
+ "pharos": {
+  "entity": "Q6094538",
+  "entity_label": "Ithaka Harbors",
+  "description": "US not-for-profit organization focused on digital technology in higher education",
+  "classes": [
+   "nonprofit organization"
+  ],
+  "category": "nonprofit",
+  "identity_link": "alias",
+  "search_name": "Ithaka Harbors",
+  "review_date": "2026-11-15"
+ },
+ "cfpb-design-manual": {
+  "entity": "Q1091543",
+  "entity_label": "Consumer Financial Protection Bureau",
+  "description": "agency of the United States government responsible for consumer protection in the financial sector",
+  "classes": [
+   "independent agency of the United States government",
+   "financial regulatory agency"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "aurora-design-system": {
+  "entity": "Q422404",
+  "entity_label": "Government of Canada",
+  "description": "federal government of Canada",
+  "classes": [
+   "federal government",
+   "executive branch"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "",
+  "review_date": "2026-11-15"
+ },
+ "uspto-ui-design-library": {
+  "entity": "Q1459541",
+  "entity_label": "United States Patent and Trademark Office",
+  "description": "agency in the United States Department of Commerce",
+  "classes": [
+   "United States federal agency",
+   "patent office",
+   "database"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "United States Patent and Trademark Office",
+  "review_date": "2026-11-15"
+ },
+ "astro": {
+  "entity": "Q55088961",
+  "entity_label": "United States Space Force",
+  "description": "space warfare branch of the United States Armed Forces",
+  "classes": [
+   "space force"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "United States Space Force",
+  "review_date": "2026-11-15"
+ },
+ "usa-jobs-design-system": {
+  "entity": "Q7865747",
+  "entity_label": "USAJobs",
+  "description": "employment website of the United States federal government",
+  "classes": [
+   "website",
+   "employment website",
+   "online database"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "USAJobs",
+  "review_date": "2026-11-15"
+ },
+ "designsystemet": {
+  "entity": "Q82731642",
+  "entity_label": "Norwegian Digitalisation Agency",
+  "description": "",
+  "classes": [
+   "directorate in Norway"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Norwegian Digitalisation Agency",
+  "review_date": "2026-11-15"
+ },
+ "altinn-design-system": {
+  "entity": "Q11957606",
+  "entity_label": "Altinn",
+  "description": "Norwegian public service website",
+  "classes": [
+   "web portal",
+   "website",
+   "data system"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "Altinn",
+  "review_date": "2026-11-15"
+ },
+ "altinn-components": {
+  "entity": "Q11957606",
+  "entity_label": "Altinn",
+  "description": "Norwegian public service website",
+  "classes": [
+   "web portal",
+   "website",
+   "data system"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "Altinn",
+  "review_date": "2026-11-15"
+ },
+ "kolibri-public-ui": {
+  "entity": "Q23786362",
+  "entity_label": "Federal Information Technology Centre",
+  "description": "German central IT service provider for the federal government",
+  "classes": [
+   "service provider",
+   "higher federal authority"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "ITZBund",
+  "review_date": "2026-11-15"
+ },
+ "transport-for-west-midlands": {
+  "entity": "Q7985947",
+  "entity_label": "Transport for West Midlands",
+  "description": "local government body responsible for the transport system in the county of West Midlands",
+  "classes": [
+   "passenger transport executive"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "website",
+  "search_name": "Transport for West Midlands",
+  "review_date": "2026-11-15"
+ },
+ "bold-design-system": {
+  "entity": "Q1851075",
+  "entity_label": "Universidade Federal de Santa Catarina",
+  "description": "university in Brazil",
+  "classes": [
+   "public university",
+   "public educational institution",
+   "publishing house",
+   "open-access publisher"
+  ],
+  "category": "education",
+  "identity_link": "website",
+  "search_name": "Federal University of Santa Catarina",
+  "review_date": "2026-11-15"
+ },
+ "chakra-ui": {
+  "entity": "Q133980005",
+  "entity_label": "Chakra UI",
+  "description": "open-source react component library for building accessible and responsive user interfaces",
+  "classes": [
+   "software library"
+  ],
+  "category": "open_source_project",
+  "identity_link": "website",
+  "search_name": "Chakra UI",
+  "review_date": "2026-11-15"
+ },
+ "semantic-ui": {
+  "entity": "Q96276859",
+  "entity_label": "Semantic UI",
+  "description": "HTML and JavaScript user interface framework designed for theming",
+  "classes": [
+   "free software",
+   "CSS framework",
+   "JavaScript library"
+  ],
+  "category": "open_source_project",
+  "identity_link": "website",
+  "search_name": "Semantic UI",
+  "review_date": "2026-11-15"
+ },
+ "spectrum": {
+  "entity": "Q11463",
+  "entity_label": "Adobe",
+  "description": "American multinational computer software company",
+  "classes": [
+   "type foundry",
+   "business",
+   "enterprise",
+   "data controller",
+   "software company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Adobe",
+  "review_date": "2026-11-15"
+ },
+ "human-interface-guidelines": {
+  "entity": "Q312",
+  "entity_label": "Apple Inc.",
+  "description": "American multinational technology company based in Cupertino, California",
+  "classes": [
+   "enterprise",
+   "business",
+   "public company",
+   "corporation",
+   "technology company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Apple Inc.",
+  "review_date": "2026-11-15"
+ },
+ "arbetsformedlingen-design-system": {
+  "entity": "Q3440237",
+  "entity_label": "Swedish Public Employment Service",
+  "description": "Swedish government agency",
+  "classes": [
+   "employment agency",
+   "Swedish government agency"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Swedish Public Employment Service",
+  "review_date": "2026-11-15"
+ },
+ "atlassian-design-system": {
+  "entity": "Q757307",
+  "entity_label": "Atlassian",
+  "description": "Australian enterprise software company",
+  "classes": [
+   "business",
+   "software company",
+   "enterprise",
+   "public company",
+   "productivity software"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Atlassian",
+  "review_date": "2026-11-15"
+ },
+ "material-2": {
+  "entity": "Q95",
+  "entity_label": "Google",
+  "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
+  "classes": [
+   "business",
+   "technology company",
+   "identity provider",
+   "public company",
+   "online service"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Google",
+  "review_date": "2026-11-15"
+ },
+ "ibm-design-language": {
+  "entity": "Q37156",
+  "entity_label": "IBM",
+  "description": "American multinational technology company",
+  "classes": [
+   "software company",
+   "business",
+   "enterprise",
+   "technology company",
+   "public company",
+   "professional services firm"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "IBM",
+  "review_date": "2026-11-15"
+ },
+ "fluent": {
+  "entity": "Q2283",
+  "entity_label": "Microsoft",
+  "description": "American multinational technology corporation",
+  "classes": [
+   "software company",
+   "technology company",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Microsoft",
+  "review_date": "2026-11-15"
+ },
+ "digital-agency-design-system-dads": {
+  "entity": "Q107291492",
+  "entity_label": "Digital Agency",
+  "description": "Japanese governmental agency",
+  "classes": [
+   "government agency",
+   "government office"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Digital Agency",
+  "review_date": "2026-11-15"
+ },
+ "gov-br-design-system": {
+  "entity": "Q5440531",
+  "entity_label": "Federal Government of Brazil",
+  "description": "executive authority of Brazil",
+  "classes": [
+   "federal government",
+   "governing body",
+   "juridical person"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Federal government of Brazil",
+  "review_date": "2026-11-15"
+ },
+ "poncho": {
+  "entity": "Q8508468",
+  "entity_label": "Government of Argentina",
+  "description": "national government of the Argentine Republic",
+  "classes": [
+   "executive branch",
+   "government"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Government of Argentina",
+  "review_date": "2026-11-15"
+ },
+ "nl-design-system": {
+  "entity": "Q4310949",
+  "entity_label": "Government of the Netherlands",
+  "description": "executive administration body in the Netherlands",
+  "classes": [
+   "government"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Government of the Netherlands",
+  "review_date": "2026-11-15"
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "entity": "Q4310949",
+  "entity_label": "Government of the Netherlands",
+  "description": "executive administration body in the Netherlands",
+  "classes": [
+   "government"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Government of the Netherlands",
+  "review_date": "2026-11-15"
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "entity": "Q540130",
+  "entity_label": "Senate of Berlin",
+  "description": "Government of Berlin",
+  "classes": [
+   "organization"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Senate of Berlin",
+  "review_date": "2026-11-15"
+ },
+ "suomi-fi-design-system": {
+  "entity": "Q56402627",
+  "entity_label": "Digital and Population Data Services Agency",
+  "description": "Finnish government agency",
+  "classes": [
+   "government agency"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Digital and Population Data Services Agency",
+  "review_date": "2026-11-15"
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "entity": "Q1297",
+  "entity_label": "Chicago",
+  "description": "city and county seat of Cook County, and largest city in State of Illinois, United States of America",
+  "classes": [
+   "city of Illinois",
+   "global city",
+   "big city"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "alias",
+  "search_name": "Chicago",
+  "review_date": "2026-11-15"
+ },
+ "guia-de-estilos-y-plantillas": {
+  "entity": "Q44210",
+  "entity_label": "Córdoba",
+  "description": "city in Argentina, capital of its province",
+  "classes": [
+   "city of Argentina"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "alias",
+  "search_name": "Córdoba",
+  "review_date": "2026-11-15"
+ },
+ "utrecht-design-system-wip": {
+  "entity": "Q803",
+  "entity_label": "Utrecht",
+  "description": "municipality in the Netherlands and capital city of the province of Utrecht",
+  "classes": [
+   "municipality of the Netherlands",
+   "cycling city"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "alias",
+  "search_name": "Utrecht",
+  "review_date": "2026-11-15"
+ },
+ "diia": {
+  "entity": "Q71327814",
+  "entity_label": "Ministry of Digital Transformation of Ukraine",
+  "description": "department of government in Ukraine",
+  "classes": [
+   "Ukrainian ministry",
+   "ministry of digital policy"
+  ],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Ministry of Digital Transformation of Ukraine",
+  "review_date": "2026-11-15"
+ },
+ "unicef-design-system": {
+  "entity": "Q740308",
+  "entity_label": "UNICEF",
+  "description": "specialised agency of the United Nations",
+  "classes": [
+   "United Nations programmes and funds"
+  ],
+  "category": "international_org",
+  "identity_link": "alias",
+  "search_name": "UNICEF",
+  "review_date": "2026-11-15"
+ },
+ "hse-design-system-service-manual": {
+  "entity": "Q5690681",
+  "entity_label": "Health Service Executive",
+  "description": "national public health and social services authority in Ireland",
+  "classes": [
+   "business",
+   "nonprofit organization"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Health Service Executive",
+  "review_date": "2026-11-15"
+ },
+ "gov-cy-unified-design-system": {
+  "entity": "Q19358292",
+  "entity_label": "Government of Cyprus Republic",
+  "description": "government of Cyprus",
+  "classes": [],
+  "category": "public_sector",
+  "identity_link": "alias",
+  "search_name": "Government of Cyprus",
+  "review_date": "2026-11-15"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "entity": "Q30295427",
+  "entity_label": "Government of British Columbia",
+  "description": "government organization in Victoria, BC, Canada",
+  "classes": [
+   "government agency",
+   "provincial government of Canada"
+  ],
+  "category": "public_sector",
+  "identity_link": "name",
+  "search_name": "Government of British Columbia",
+  "review_date": "2026-11-15"
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "entity": "Q10305",
+  "entity_label": "Zaragoza",
+  "description": "municipality in the autonomous community of Aragon, Spain",
+  "classes": [
+   "municipality of Spain"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "website",
+  "search_name": "Zaragoza",
+  "review_date": "2026-11-15"
+ },
+ "basel-stadt-design-system": {
+  "entity": "Q12172",
+  "entity_label": "Canton of Basel-Stadt",
+  "description": "canton of Switzerland",
+  "classes": [
+   "canton of Switzerland",
+   "city-state",
+   "federated state",
+   "half-canton"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Basel-Stadt",
+  "review_date": "2026-11-15"
+ },
+ "eufemia": {
+  "entity": "Q80788",
+  "entity_label": "DNB Bank",
+  "description": "Norwegian bank",
+  "classes": [
+   "business",
+   "enterprise",
+   "credit institution",
+   "public company",
+   "aksjeselskap"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "DNB ASA",
+  "review_date": "2026-11-15"
+ },
+ "green-design-system": {
+  "entity": "Q975655",
+  "entity_label": "Skandinaviska Enskilda Banken",
+  "description": "Swedish financial institution",
+  "classes": [
+   "universal bank",
+   "bank",
+   "financial institution",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Skandinaviska Enskilda Banken",
+  "review_date": "2026-11-15"
+ },
+ "salt-design-system": {
+  "entity": "Q192314",
+  "entity_label": "JPMorgan Chase",
+  "description": "American multinational banking and financial services holding company",
+  "classes": [
+   "business",
+   "enterprise",
+   "credit institution",
+   "bank",
+   "public company",
+   "organization"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "JPMorgan Chase",
+  "review_date": "2026-11-15"
+ },
+ "swedbank-pay-design-guide": {
+  "entity": "Q1145493",
+  "entity_label": "Swedbank",
+  "description": "Swedish banking group",
+  "classes": [
+   "bank",
+   "business",
+   "enterprise",
+   "financial institution",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Swedbank",
+  "review_date": "2026-11-15"
+ },
+ "bank-of-canada-design-system": {
+  "entity": "Q806703",
+  "entity_label": "Bank of Canada",
+  "description": "central bank of Canada",
+  "classes": [
+   "central bank",
+   "bank",
+   "Crown corporation",
+   "business"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Bank of Canada",
+  "review_date": "2026-11-15"
+ },
+ "taiga-ui": {
+  "entity": "Q4457878",
+  "entity_label": "T-Bank",
+  "description": "Russian bank",
+  "classes": [
+   "commercial bank"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "T-Bank",
+  "review_date": "2026-11-15"
+ },
+ "plasma": {
+  "entity": "Q205012",
+  "entity_label": "Sberbank",
+  "description": "Russian banking and financial services company",
+  "classes": [
+   "credit organization (business in Russia)",
+   "bank",
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Sberbank",
+  "review_date": "2026-11-15"
+ },
+ "core-components": {
+  "entity": "Q1377835",
+  "entity_label": "Alfa-Bank",
+  "description": "European private bank headquartered in Russia",
+  "classes": [
+   "bank",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Alfa-Bank",
+  "review_date": "2026-11-15"
+ },
+ "visa-product-design-system": {
+  "entity": "Q328840",
+  "entity_label": "Visa Inc.",
+  "description": "American multinational financial services corporation",
+  "classes": [
+   "multinational corporation",
+   "card association",
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Visa Inc.",
+  "review_date": "2026-11-15"
+ },
+ "coinbase-design-system": {
+  "entity": "Q16972754",
+  "entity_label": "Coinbase",
+  "description": "American company that operates a cryptocurrency exchange platform",
+  "classes": [
+   "business",
+   "digital currency exchanger",
+   "payment system",
+   "public company",
+   "cryptocurrency exchange"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Coinbase",
+  "review_date": "2026-11-15"
+ },
+ "porsche-design-system": {
+  "entity": "Q40993",
+  "entity_label": "Porsche",
+  "description": "German automobile manufacturer specializing in high-performance sports cars, SUVs and sedans, owned by Volkswagen AG",
+  "classes": [
+   "automobile manufacturer",
+   "racecar constructor",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Porsche",
+  "review_date": "2026-11-15"
+ },
+ "skoda-flow": {
+  "entity": "Q29637",
+  "entity_label": "Škoda Auto",
+  "description": "automotive manufacturing subsidiary of Volkswagen Group",
+  "classes": [
+   "business",
+   "enterprise",
+   "automobile manufacturer"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Škoda Auto",
+  "review_date": "2026-11-15"
+ },
+ "volvo-experience-system": {
+  "entity": "Q163810",
+  "entity_label": "AB Volvo",
+  "description": "Swedish manufacturing company",
+  "classes": [
+   "commercial vehicle manufacturer",
+   "public company",
+   "aktiebolag",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "AB Volvo",
+  "review_date": "2026-11-15"
+ },
+ "michelin-design-system": {
+  "entity": "Q151107",
+  "entity_label": "Michelin",
+  "description": "French multinational tyre manufacturing company",
+  "classes": [
+   "tire manufacturer",
+   "business"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Michelin",
+  "review_date": "2026-11-15"
+ },
+ "renault-design-system": {
+  "entity": "Q6686",
+  "entity_label": "Renault",
+  "description": "automotive conglomerate",
+  "classes": [
+   "automobile manufacturer",
+   "organization"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "Renault",
+  "review_date": "2026-11-15"
+ },
+ "styleguide-der-bundesregierung": {
+  "entity": "Q313827",
+  "entity_label": "Government of the Federal Republic of Germany",
+  "description": "the government of the Federal Republic of Germany",
+  "classes": [
+   "federal government",
+   "executive branch",
+   "constitutional institution"
+  ],
+  "category": "public_sector",
+  "identity_link": "website",
+  "search_name": "Federal Cabinet of Germany",
+  "review_date": "2026-11-15"
+ },
+ "cod-design-system": {
+  "entity": "Q12439",
+  "entity_label": "Detroit",
+  "description": "city in and county seat of Wayne County, and largest city in State of Michigan, United States",
+  "classes": [
+   "city in the United States",
+   "county seat",
+   "border city",
+   "big city"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "alias",
+  "search_name": "Detroit",
+  "review_date": "2026-11-15"
+ },
+ "design-system-amsterdam": {
+  "entity": "Q9899",
+  "entity_label": "Amsterdam",
+  "description": "municipality in the Netherlands, containing the cities of Amsterdam and Weesp",
+  "classes": [
+   "municipality of the Netherlands"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "alias",
+  "search_name": "Amsterdam",
+  "review_date": "2026-11-15"
+ },
+ "city-of-toronto-web-design-system": {
+  "entity": "Q172",
+  "entity_label": "Toronto",
+  "description": "capital and largest city of the province of Ontario, Canada",
+  "classes": [
+   "city",
+   "provincial or territorial capital city in Canada",
+   "single-tier municipality",
+   "big city",
+   "largest city",
+   "financial center"
+  ],
+  "category": "public_sector_local",
+  "identity_link": "name",
+  "search_name": "Toronto",
+  "review_date": "2026-11-15"
+ },
+ "red-cross-design-system": {
+  "entity": "Q4970966",
+  "entity_label": "British Red Cross",
+  "description": "National Red Cross Society in the United Kingdom",
+  "classes": [
+   "National Red Cross and Red Crescent society"
+  ],
+  "category": "nonprofit",
+  "identity_link": "website",
+  "search_name": "British Red Cross",
+  "review_date": "2026-11-15"
+ },
+ "admiral-design-system": {
+  "entity": "Q1549389",
+  "entity_label": "VTB Bank",
+  "description": "Russian banking and financial services company",
+  "classes": [
+   "business",
+   "enterprise",
+   "credit institution",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "VTB Bank",
+  "review_date": "2026-11-15"
+ },
+ "revolut-ui-kit": {
+  "entity": "Q22908307",
+  "entity_label": "Revolut",
+  "description": "financial technology company",
+  "classes": [
+   "technology company",
+   "neobank",
+   "challenger bank",
+   "commercial organization",
+   "Wikipedia overview article",
+   "Wikidata item that needs to be split"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Revolut",
+  "review_date": "2026-11-15"
+ },
+ "sapphire-design-system": {
+  "entity": "Q1636974",
+  "entity_label": "Danske Bank",
+  "description": "bank headquartered in Denmark",
+  "classes": [
+   "bank",
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "identity_link": "name",
+  "search_name": "Danske Bank",
+  "review_date": "2026-11-15"
+ },
+ "galatea": {
+  "entity": "Q762330",
+  "entity_label": "Sabadell Bank",
+  "description": "Spanish banking group",
+  "classes": [
+   "financial institution",
+   "bank",
+   "business",
+   "enterprise",
+   "public company",
+   "systematic internaliser"
+  ],
+  "category": "company",
+  "identity_link": "website",
+  "search_name": "Banco Sabadell",
+  "review_date": "2026-11-15"
+ },
+ "seat-cupra-ui-kit": {
+  "entity": "Q188217",
+  "entity_label": "SEAT",
+  "description": "Spanish automotive company based in Martorell, subsidiary of Volkswagen Group",
+  "classes": [
+   "automobile manufacturer",
+   "subsidiary company",
+   "public company",
+   "car brand"
+  ],
+  "category": "company",
+  "identity_link": "alias",
+  "search_name": "SEAT, S.A.",
+  "review_date": "2026-11-15"
+ }
+}

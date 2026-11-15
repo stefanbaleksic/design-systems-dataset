@@ -1,0 +1,3982 @@
+{
+ "mozaic-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@mozaic-ds/styles/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n\"Licens"
+ },
+ "spectrum": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@adobe/react-spectrum/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "auro": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "altinn-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "ant-design": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/antd/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT LICENSE\n\nCopyright (c) 2015-present Ant UED, https://xtech.antfin.com/\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the"
+ },
+ "at-uikit": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "bloom": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/appearhere/bloom/blob/32bcc74fd58d4260d561b11e05643cdf37b01bf8/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2017 Appear Here\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, m"
+ },
+ "human-interface-guidelines": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "arbetsformedlingen-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "calcite": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "artsy-palette": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "atlassian-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "audi-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "agriculture-design-system-agds": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2024 Department of Agriculture, Fisheries and Forestry\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitat"
+ },
+ "health-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "gold-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/designsystemau/gold-design-system/blob/3b34f6acf6c0a6250f67f5c31e0f2d4ff0ea9b5a/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 Design System Au\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modi"
+ },
+ "overdrive": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "license",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@autoguru/overdrive/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 AutoGuru\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merg"
+ },
+ "wordpress-com-design-handbook": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "cloudscape-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@cloudscape-design/components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for "
+ },
+ "amplify-ui": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@aws-amplify/ui-react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "backbase-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "flame-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "barnardos-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "global-experience-language-gel": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "skyline": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "biings-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "uai-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "brainly-style-guide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "design": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "bold-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "brighte-spark-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nucleus-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_license_file",
+  "license_evidence_url": "https://github.com/centrica-engineering/nucleus-docs/tree/b961a4c9483a42372b5b34965520b22d98a318c8/",
+  "note": "repository root has no LICENSE/LICENCE/COPYING file"
+ },
+ "arc": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "gravity": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@buildit/gravity-ui-web/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2017 Buildit\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge"
+ },
+ "solid-style-guide": {
+  "npm_declared": "ISC",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/bf-solid/latest",
+  "note": "npm declares ISC; repository file LICENSE.md classified as MIT",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2016 BuzzFeed\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, mo"
+ },
+ "vanilla-framework": {
+  "npm_declared": "LGPL-3.0",
+  "repo_file_license": "LGPL-3.0",
+  "repo_license_file": "LICENSE",
+  "license": "LGPL-3.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/vanilla-framework/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "LGPL-3.0"
+  ],
+  "repo_file_head": "GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU "
+ },
+ "quantum": {
+  "npm_declared": "MIT",
+  "repo_file_license": "GPL-3.0",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@catho/quantum/latest",
+  "note": "npm declares MIT; repository file LICENSE classified as GPL-3.0",
+  "repo_file_all_matches": [
+   "GPL-3.0"
+  ],
+  "repo_file_head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n              "
+ },
+ "zen": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "chakra-ui": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@chakra-ui/react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 Chakra Systems Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, m"
+ },
+ "fleet": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "cf-ui": {
+  "npm_declared": "",
+  "repo_file_license": "BSD-3-Clause",
+  "repo_license_file": "LICENSE",
+  "license": "BSD-3-Clause",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/cloudflare/cf-ui/blob/39c9a7247314286afe7a7202c8717c5c8e981ed5/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "BSD-3-Clause",
+   "BSD-2-Clause"
+  ],
+  "repo_file_head": "BSD License\n\nCopyright (c) 2015-present, Cloudflare, Inc.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, th"
+ },
+ "cfpb-design-manual": {
+  "npm_declared": "SEE LICENSE IN TERMS.md",
+  "repo_file_license": "CC0-1.0",
+  "repo_license_file": "LICENSE",
+  "license": "CC0-1.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/cfpb/design-system/blob/992b6c938dbbbafbb3f6ca70e160dfac4fe38cc6/LICENSE",
+  "note": "npm field is \"SEE LICENSE IN TERMS.md\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "CC0-1.0"
+  ],
+  "repo_file_head": "CC0 1.0 Universal\n\nStatement of Purpose\n\nThe laws of most jurisdictions throughout the world automatically confer\nexclusive Copyright and Related Rights (defined below) upon the creator and\nsubsequent owner(s) (each and all, an \"owner\") of an original work of\nauthorship and/or a database (each, a \"W"
+ },
+ "forma-36": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@contentful/f36-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright (c) 2018-present Contentful GmbH\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, me"
+ },
+ "kaizen": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "druids": {
+  "npm_declared": "SEE LICENSE IN EULA.txt",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "npm_registry",
+  "license_status": "unclassified",
+  "license_evidence_url": "https://registry.npmjs.org/@datadog/druids/latest",
+  "note": "npm field is \"SEE LICENSE IN EULA.txt\"; the referenced file is not in the published tarball and no repository licence file was readable"
+ },
+ "design-system-vitamin": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "decentraland-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "e-trade": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "comet": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "drylus": {
+  "npm_declared": "ISC",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@drawbotics/react-drylus/latest",
+  "note": ""
+ },
+ "design-guidelines": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "barista": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "ebay-playbook": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "skin": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@ebay/skin/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright (c) 2018 eBay Inc.\n\nThe MIT License (MIT)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, m"
+ },
+ "elastic-ui-framework": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nova": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "fluid": {
+  "npm_declared": "EPL-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "EPL-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@engie-group/fluid-design-system-react/latest",
+  "note": ""
+ },
+ "boundless": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/boundless/latest",
+  "note": ""
+ },
+ "eds": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@equinor/eds-core-react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2020 Equinor ASA\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, m"
+ },
+ "brand-estonia": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "glu": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "frontier": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "origami": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "finastra-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "photon-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "latitude": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "foundation": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/foundation-sites/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "# Functional Source License, Version 1.1, MIT Future License\n\n## Abbreviation\n\nFSL-1.1-MIT\n\n## Notice\n\nCopyright 2026 Aspect Services, LLC\n\n## Terms and Conditions\n\n### Licensor (\"We\")\n\nThe party offering the Software under these Terms and Conditions.\n\n### The Software\n\nThe \"Software\" is each versio"
+ },
+ "foyer-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "futurelearn-pattern-library": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "edison-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "predix-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "primer": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@primer/css/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2021 GitHub Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy,"
+ },
+ "pajamas-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@gitlab/ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright GitLab Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distrib"
+ },
+ "asphalt": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "goldman-sachs-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "goodbarber-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "material-2": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "gov-uk-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.txt",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/govuk-frontend/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (C) 2017 Crown Copyright (Government Digital Service)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without li"
+ },
+ "aurora-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.txt",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/gctools-outilsgc/aurora-design-system/blob/3a6e02bb7b8efe2d13d2789cfe3476931985b3c5/LICENSE.txt",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2018 Crown Copyright, Government of Canada\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the righ"
+ },
+ "canada-ca-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "workbench": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "yoga": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@gympass/yoga/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 Gympass\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge"
+ },
+ "halstack-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pulse": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "hashicorp": {
+  "npm_declared": "MPL-2.0",
+  "repo_file_license": "MPL-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "MPL-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@hashicorp/design-system-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MPL-2.0"
+  ],
+  "repo_file_head": "Copyright (c) 2021 HashiCorp, Inc.\n\nMozilla Public License Version 2.0\n==================================\n\n1. Definitions\n--------------\n\n1.1. \"Contributor\"\n    means each individual or legal entity that creates, contributes to\n    the creation of, or owns Covered Software.\n\n1.2. \"Contributor Versio"
+ },
+ "help-scout-style-guide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "helsinki-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "heroki-design": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "grommet": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/grommet/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                              Apache License\n                         Version 2.0, January 2004\n                      http://www.apache.org/licenses/\n\n TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n 1. Definitions.\n\n    \"License\" shall mean the terms and conditions for use, reproduct"
+ },
+ "canvas-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "uniform": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "carbon-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@carbon/react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "ibm-design-language": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "rivet": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "infor-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "lion": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@lion/ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 ING Bank NV Amsterdam\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy,"
+ },
+ "snacks": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "instructure-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pebble-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "it-designers-italy": {
+  "npm_declared": "BSD-3-Clause",
+  "repo_file_license": "BSD-3-Clause",
+  "repo_license_file": "LICENSE",
+  "license": "BSD-3-Clause",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/bootstrap-italia/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "BSD-3-Clause",
+   "BSD-2-Clause"
+  ],
+  "repo_file_head": "Copyright (c) 2022, the respective contributors, as shown by the AUTHORS file.\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, th"
+ },
+ "jetbrains-web-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pharos": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@ithaka/pharos/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 Ithaka Harbors, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, "
+ },
+ "pie": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "sage": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/Kajabi/sage-lib/blob/60cf4dc6a8a309c07a1d38f5ebc88851a6d0a47a/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright 2020\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, su"
+ },
+ "kickstartds": {
+  "npm_declared": "(MIT OR Apache-2.0)",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE-MIT",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/kickstartDS/kickstartDS/blob/3d7c59fcdb23fd65f9d09b856eb3cd3b47633341/LICENSE-MIT",
+  "note": "npm field is \"(MIT OR Apache-2.0)\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright 2022 Jonas Ulrich, kickstartDS by ruhmesmeile GmbH [jonas.ulrich@kickstartds.com].\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, i"
+ },
+ "orbit": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@kiwicom/orbit-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 Kiwi.com\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merg"
+ },
+ "kolibri-public-ui": {
+  "npm_declared": "EUPL-1.2",
+  "repo_file_license": "EUPL-1.2",
+  "repo_license_file": "LICENSE",
+  "license": "EUPL-1.2",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@public-ui/components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "EUPL-1.2"
+  ],
+  "repo_file_head": "                      EUROPEAN UNION PUBLIC LICENCE v. 1.2\n                      EUPL © the European Union 2007, 2016\n\nThis European Union Public Licence (the ‘EUPL’) applies to the Work (as defined\nbelow) which is provided under the terms of this Licence. Any use of the Work,\nother than as authoris"
+ },
+ "kontur": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "basis-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/basis/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2019 Latitude Financial Services\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the righ"
+ },
+ "lexicon": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "line-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "duet": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "rizzo": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "lens": {
+  "npm_declared": "ISC",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@loomhq/lens/latest",
+  "note": ""
+ },
+ "manual": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "group-paradigm": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mailchimp-content-styleguide": {
+  "npm_declared": "",
+  "repo_file_license": "CC-BY-NC-4.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "CC-BY-NC-4.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/mailchimp/content-style-guide/blob/c369d8287c21446e86c35dddac6fbd4fdb97b863/LICENSE.md",
+  "note": "",
+  "repo_file_all_matches": [
+   "CC-BY-NC-4.0"
+  ],
+  "repo_file_head": "## creative commons\n\n# Attribution-NonCommercial 4.0 International\n\nCreative Commons Corporation (“Creative Commons”) is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creativ"
+ },
+ "mailchimp-pattern-library": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mailchimp-patterns": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mantine": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@mantine/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 Vitaly Rtishchev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modi"
+ },
+ "mapbox-base": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "marvel-styleguide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "materialize-css": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/Dogfalo/materialize/blob/824e78248b3de81e383445e76ffb04cc3264fe7d/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2014-2019 Materialize\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, "
+ },
+ "swarm-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "liquid": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "cnvs": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "fluent": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mixpanel-ds": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mongodb-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/mongodb/leafygreen-ui/blob/be0774c73ce70d359d112f3be7790c9ed0dce4a6/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for "
+ },
+ "monzo-tone-of-voice": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "morningstar-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "protocol": {
+  "npm_declared": "MPL-2.0",
+  "repo_file_license": "MPL-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "MPL-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@mozilla-protocol/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MPL-2.0"
+  ],
+  "repo_file_head": "Mozilla Public License Version 2.0\n==================================\n\n1. Definitions\n--------------\n\n1.1. \"Contributor\"\n    means each individual or legal entity that creates, contributes to\n    the creation of, or owns Covered Software.\n\n1.2. \"Contributor Version\"\n    means the combination of the "
+ },
+ "acorn": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "digital-design-guide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "feelix": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nasa-web-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "fuse": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/ni/design-system/blob/ba802556d92191e97671fd1bd8f00e7a1ed68136/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright (c) 2017, National Instruments Corp.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify"
+ },
+ "radius": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "neurodiversity-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "new-york-state-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "CC0-1.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "CC0-1.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/ITS-HCD/nysds/blob/e5f1a02e8f340e053736ed90636b244465eaf82f/LICENSE.md",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0",
+   "CC0-1.0",
+   "BSD-3-Clause",
+   "BSD-2-Clause"
+  ],
+  "repo_file_head": "## A few parts of this project are not in the public domain\n\n### Copyright ownership of Works created by New York state employees\n\nThis repository contains both the original design for Google Material Icons (the “Work”, as defined in Section 1 of the Apache 2.0 License) and modifications made by the"
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENCE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/GOVTNZ/govtnz-design-system/blob/bab97714d1dce781e6921c789c2eb270061145f3/LICENCE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCrown copyright (c) 2019, Department of Internal Affairs on behalf of the New Zealand Government, excluding Metatemplate.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal"
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "newskit": {
+  "npm_declared": "BSD-3-Clause",
+  "repo_file_license": "BSD-3-Clause",
+  "repo_license_file": "LICENSE",
+  "license": "BSD-3-Clause",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/newskit/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "BSD-3-Clause",
+   "BSD-2-Clause"
+  ],
+  "repo_file_head": "OPEN SOURCE\n\nThis page sets out the details of the licences that apply to the open source\nsoftware used in NewsKit. You should read and comply with the terms of these\nlicences when using NewsKit.\n\nNEWS UK SOFTWARE\n\nThe code that has been developed by or on behalf of News UK to form the basis\nof News"
+ },
+ "service-manual": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mesh-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "nord-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "tractie": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nulogy-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@nulogy/components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2020 Nulogy\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge,"
+ },
+ "opattern": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "alta-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "redwood": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "blueprint": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@blueprintjs/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "graphite-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@graphiteds/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 PAQT.com B.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify,"
+ },
+ "studio": {
+  "npm_declared": "UNLICENSED",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "UNLICENSED",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@patreon/studio/latest",
+  "note": ""
+ },
+ "patternfly": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@patternfly/react-core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 Red Hat, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify,"
+ },
+ "bolt-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pega-cosmos": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "gestalt": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pivotal-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pluralsight-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "priceline-priceline-one": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "priceline-priceline-one-2": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/pcln-design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "# The MIT License (MIT)\n\nCopyright (c) 2017 Priceline.com\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, c"
+ },
+ "chameleon": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "license",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/pusher-chameleon/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2016 Pusher\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge,"
+ },
+ "quicken-loans-spark-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "radix-ui": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2023 WorkOS\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge,"
+ },
+ "rambler": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "ratio": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "react95": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@react95/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Windows and all associated images are the property of the Microsoft Corp and are not covered by this license.\n\nMIT License\n\nCopyright (c) 2018 React95\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), t"
+ },
+ "patternfly-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.txt",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/patternfly/patternfly/blob/3a1f4f5431c14fa9cdbd7bc3630104a08182cc3c/LICENSE.txt",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 Red Hat, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify,"
+ },
+ "cedar": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "rendition": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "reshaped": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/reshaped/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 Reshaped\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merg"
+ },
+ "royal-canins-design-language": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "luna": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "lightning-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "tizen-circularui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "fiori": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "fiori-fundamentals": {
+  "npm_declared": "",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/SAP/fundamental/blob/a045fd97f39074144e92b2b171e638a2dbe01275/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "sap-openui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "tegel": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@scania/tegel/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2024 Tegel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, "
+ },
+ "scania-digital-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "braid-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/braid-design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2018 SEEK\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, p"
+ },
+ "seek-style-guide": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/seek-style-guide/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2017 SEEK\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, p"
+ },
+ "evergreen": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/evergreen-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright © 2017 Segment.io, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, co"
+ },
+ "semantic-ui": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/semantic-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "# The MIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute,"
+ },
+ "semi-design": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@douyinfe/semi-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 DouyinFE\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merg"
+ },
+ "intergalactic": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@semcore/ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright ©, 2022, Semrush Inc. (written by Roman Lysov, Sergey Kobets, Mikhail Karachev, Julia Mnizhek, Elena Krasnopolskaia, Mikhail Sereniti).\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files ("
+ },
+ "servicenow-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "anvil": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "polaris": {
+  "npm_declared": "SEE LICENSE IN LICENSE.md",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/Shopify/polaris/blob/3f7954ae42fabf26d63cee68c23ceebfd7ef0972/LICENSE.md",
+  "note": "npm field is \"SEE LICENSE IN LICENSE.md\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright (c) 2017-present Shopify Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge"
+ },
+ "siemens-ix": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@siemens/ix/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2024 Siemens AG\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, me"
+ },
+ "singapore-government-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "pandaui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "intelligence-community-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "sky-toolkit": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "skyscanner-backpack": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@skyscanner/backpack-web/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "skyscanner-backpack-2": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "sparebank-1-designsystem": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@sb1/ffe-core-react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2018 SpareBank 1\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy,"
+ },
+ "seeds": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "stacks": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.MD",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/StackExchange/Stacks/blob/58415679bd4ed40c8eb2d353f510dbe7c405808e/LICENSE.MD",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright 2017-2024 Stack Exchange Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to u"
+ },
+ "starbucks-style-guide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "digital-nsw": {
+  "npm_declared": "ISC",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/nsw-design-system/latest",
+  "note": "npm declares ISC; repository file LICENSE classified as MIT",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright 2020 NSW Design System\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publi"
+ },
+ "studyportals-styleguide": {
+  "npm_declared": "BSD-3-Clause",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "BSD-3-Clause",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@studyportals/styles-components/latest",
+  "note": ""
+ },
+ "circuitui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "teambition-clarity-design": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mistica": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "thumbprint": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "portinari-ui": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "transport-for-west-midlands": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_license_file",
+  "license_evidence_url": "https://github.com/wmcadigital/wmn-design-system/tree/fdffb94b3dee486918240b09e76c637262a11a16/",
+  "note": "repository root has no LICENSE/LICENCE/COPYING file"
+ },
+ "nachos": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "paste": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "u-s-web-design-system": {
+  "npm_declared": "SEE LICENSE IN LICENSE.md",
+  "repo_file_license": "CC0-1.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "CC0-1.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/LICENSE.md",
+  "note": "npm field is \"SEE LICENSE IN LICENSE.md\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "Apache-2.0",
+   "CC0-1.0",
+   "MIT"
+  ],
+  "repo_file_head": "## A few parts of this project are not in the public domain\n\n### Copyright ownership of Works created by U.S. federal employees\n\nThis repository contains both the original design for Google Material Icons (the “Work”, as defined in Section 1 of the Apache 2.0 License) and modifications made by the G"
+ },
+ "base-web": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "cms-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "CC0-1.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "CC0-1.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/CMSgov/design-system/blob/269a1abeb3159824800e134064db8a7b35821ccd/LICENSE.md",
+  "note": "",
+  "repo_file_all_matches": [
+   "CC0-1.0",
+   "MIT"
+  ],
+  "repo_file_head": "## A few parts of this project are not in the public domain\n\n### Files licensed under the Apache license\n\nThe Open Sans font files are from [Google Web Fonts](https://fonts.google.com/specimen/Bitter), licensed under the [Apache License](http://www.apache.org/licenses/LICENSE-2.0).\n\n### Files licens"
+ },
+ "uspto-ui-design-library": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "astro": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "usa-jobs-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "ustyle": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE.txt",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/ustyle/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "Copyright 2015 uSwitch Limited\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writ"
+ },
+ "geist": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "vimeo-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "clarity-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "volvo": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "vtex-styleguide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "vue-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/arielsalminen/vue-design-system/blob/38c4c43613029bddec43fb79316ab582197496ce/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2017 Vue Design System\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mod"
+ },
+ "washington-post-design-system-wpds": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "momentum-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@momentum-ui/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\nCopyright (c) 2014-2020 Cisco Systems, Inc. and/or its affiliated entities\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without li"
+ },
+ "welcome-ui": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/welcome-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License\n\nCopyright (c) 2019-2025 CORUSCANT (welcome to the jungle) - https://www.welcometothejungle.com\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restrict"
+ },
+ "gel": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@westpac/ui/latest",
+  "note": ""
+ },
+ "ray": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@wework/ray-core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "wise-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "lost-my-name-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "wonderbly-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "wanda-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/wonderflow-bv/wanda/blob/1377634c4eab36a2c78e83cf86fc6c0a38361b6d/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1.  Definitions.\n\n    \"License\" shall mean the terms and conditions for use, rep"
+ },
+ "workday-canvas": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@workday/canvas-kit-react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "Apache License, Version 2.0 Apache License Version 2.0, January 2004\n\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through "
+ },
+ "yelp-styleguide": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "garden": {
+  "npm_declared": "",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/LICENSE.md",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1.  Definitions.\n\n    \"License\" shall mean the terms and conditions for use, rep"
+ },
+ "designsystemet": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@digdir/designsystemet-react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright Digitaliseringsdirektoratet (Digdir)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify"
+ },
+ "nordhealth": {
+  "npm_declared": "SEE LICENSE IN LICENSE.md",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "LicenseRef-Proprietary",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@nordhealth/components/-/components-5.5.2.tgz",
+  "note": "npm field is \"SEE LICENSE IN LICENSE.md\"; classified from package/LICENSE.md inside the published tarball"
+ },
+ "teamleader-ui": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@teamleader/ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright 2017 Teamleader n.v.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish"
+ },
+ "monday-vibe": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@vibe/core/latest",
+  "note": ""
+ },
+ "microsoft-fluent-2": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@fluentui/react-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mod"
+ },
+ "wikimedia-codex": {
+  "npm_declared": "GPL-2.0+",
+  "repo_file_license": "GPL-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "GPL-2.0+",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@wikimedia/codex/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "GPL-2.0"
+  ],
+  "repo_file_head": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, b"
+ },
+ "salesforce-lightning-design-system": {
+  "npm_declared": "BSD-3-Clause",
+  "repo_file_license": "BSD-3-Clause",
+  "repo_license_file": "LICENSE.txt",
+  "license": "BSD-3-Clause",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@salesforce-ux/design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "BSD-3-Clause",
+   "BSD-2-Clause"
+  ],
+  "repo_file_head": "Copyright (c) 2015-present, Salesforce.com, Inc.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n    * Redistributions of source code must retain the above copyright\n      notice, thi"
+ },
+ "esri-calcite": {
+  "npm_declared": "SEE LICENSE.md",
+  "repo_file_license": "LicenseRef-Esri-MLA",
+  "repo_license_file": "LICENSE.md",
+  "license": "LicenseRef-Esri-MLA",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/Esri/calcite-design-system/blob/dafdf3b3ac9c1bbbe7b687580f00edc4d4bfd289/LICENSE.md",
+  "note": "npm field is \"SEE LICENSE.md\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "LicenseRef-Esri-MLA"
+  ],
+  "repo_file_head": "# Licensing\n\nCOPYRIGHT Esri - <https://js.arcgis.com/5.0/LICENSE.txt>\n\nAll rights reserved under the copyright laws of the United States and applicable international laws, treaties, and conventions.\n\nThis material is licensed for use under the Esri Master License Agreement (MLA), and is bound by the"
+ },
+ "rei-cedar": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@rei/cedar/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2016 Recreational Equipment, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rig"
+ },
+ "sumup-circuit-ui": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@sumup-oss/circuit-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                              Apache License\n                        Version 2.0, January 2004\n                     http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mean the terms and conditions for use, reproduction,\n"
+ },
+ "thumbtack-thumbprint": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@thumbtack/thumbprint-react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "ontario-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@ongov/ontario-design-system-component-library/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "jetbrains-ring-ui": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE.txt",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@jetbrains/ring-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for "
+ },
+ "clarity-vmware": {
+  "npm_declared": "MIT",
+  "repo_file_license": "OFL-1.1",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@clr/ui/latest",
+  "note": "npm declares MIT; repository file LICENSE classified as OFL-1.1",
+  "repo_file_all_matches": [
+   "OFL-1.1",
+   "MIT"
+  ],
+  "repo_file_head": "Clarity\n\nCopyright (c) 2016-2026 Broadcom. All Rights Reserved.\nThe term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries.\n\nThe MIT license (the \"License\") set forth below applies to all parts of the Clarity project except for the fonts which are licensed under the SIL Open Font License ve"
+ },
+ "dropbox-scooter": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/scooter-css/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "Copyright (c) 2015 Dropbox, Inc\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n    http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in"
+ },
+ "wunderui": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@wunderui/react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2026 WunderUI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merg"
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@designsystem-se/af/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "hedwig-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@postenbring/hedwig-css/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "Copyright (c) 2024 Posten Bring AS\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, pub"
+ },
+ "aegov-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@aegov/design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2023 Telecommunication and Digital Government Regulatory Authority - United Arab Emirates\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without res"
+ },
+ "power-home-remodeling-playbook": {
+  "npm_declared": "ISC",
+  "repo_file_license": "ISC",
+  "repo_license_file": "LICENSE",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/playbook-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "ISC"
+  ],
+  "repo_file_head": "ISC License\n\nCopyright (c) 2022, Power Home Remodeling Group\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"A"
+ },
+ "altinn-components": {
+  "npm_declared": "ISC",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@altinn/altinn-components/latest",
+  "note": ""
+ },
+ "brainly-style-guide-2": {
+  "npm_declared": "GPL-3.0-only",
+  "repo_file_license": "",
+  "repo_license_file": "LICENSE.md",
+  "license": "GPL-3.0-only",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/brainly-style-guide/latest",
+  "note": "",
+  "repo_file_all_matches": [],
+  "repo_file_head": "# Brainly Style Guide License\n\nThe Brainly Style Guide is made available under the terms of the [General Public License 3.0](http://www.gnu.org/licenses/gpl-3.0.txt) (the “License”).\n\n## Brainly Style Guide Additional Terms\n\nYour use of the Brainly Style Guide is subject to the following additional "
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@pluralsight/ps-design-system-core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "portinari-ui-portinari-style": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@portinari/style/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2020 PO UI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, "
+ },
+ "eos-design-system-eos-ds": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/eos-ds/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 EOS\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, pu"
+ },
+ "auth0-styleguide-react-components": {
+  "npm_declared": "UNLICENSED",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "UNLICENSED",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@auth0/styleguide-react-components/latest",
+  "note": ""
+ },
+ "wedges": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@lemonsqueezy/wedges/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2023 Lemon Squeezy, LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, mo"
+ },
+ "audi-ui-2": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@audi/audi-ui/latest",
+  "note": ""
+ },
+ "alfa-feather-arui-feather": {
+  "npm_declared": "MPL-2.0",
+  "repo_file_license": "MPL-2.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "MPL-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/arui-feather/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MPL-2.0"
+  ],
+  "repo_file_head": "© Alfa Laboratory, 2017\n\nThe Source Code called `arui-feather` available at https://github.com/alfa-laboratory/arui-feather is subject to the terms of the Mozilla Public License Version 2.0 (hereinafter - MPL).\nThe text of MPL is the following:\n\nMozilla Public License Version 2.0\n==================="
+ },
+ "foundation-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@envato-foundation/foundation-design-system/latest",
+  "note": ""
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "npm_declared": "etalab-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "LICENSE.md",
+  "license": "etalab-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@gouvfr/dsfr/latest",
+  "note": "",
+  "repo_file_all_matches": [],
+  "repo_file_head": "> Le code du DSFR est sous licence Etalab 2.0, mais son utilisation est encadrée par des [modalités d'utilisation](doc/legal/cgu.md). En raison de son rôle de marqueur d'identité visuelle de l'État, le DSFR ne doit pas être utilisé par des entités extérieures à l'administration, et limite sa réplica"
+ },
+ "digital-agency-design-system-dads": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "gov-br-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "poncho": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/ar-poncho/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) 2016 Presidencia de la Nación Argentina\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation t"
+ },
+ "nl-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "styleguide-der-bundesregierung": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "kern-ux-designsystem": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "agora-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@ama-pt/agora-design-system/latest",
+  "note": ""
+ },
+ "government-of-ireland-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "suomi-fi-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/suomifi-ui-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2018 Population Register Centre\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, "
+ },
+ "gov-gr-design-system": {
+  "npm_declared": "BSD-2-Clause",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "BSD-2-Clause",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@digigov/css/latest",
+  "note": ""
+ },
+ "gov-cz-design-system": {
+  "npm_declared": "EUPL-1.2",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "EUPL-1.2",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@gov-design-system-ce/styles/latest",
+  "note": ""
+ },
+ "scottish-government-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.txt",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@scottish-government/design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) Crown Copyright 2019\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, c"
+ },
+ "australian-government-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "mayflower": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "guia-de-estilos-y-plantillas": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "utrecht-design-system-wip": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "npm_declared": "MIT",
+  "repo_file_license": "EUPL-1.2",
+  "repo_license_file": "LICENCE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@diia-inhouse/design-system/latest",
+  "note": "npm declares MIT; repository file LICENCE.md classified as EUPL-1.2",
+  "repo_file_all_matches": [
+   "EUPL-1.2"
+  ],
+  "repo_file_head": "                      EUROPEAN UNION PUBLIC LICENCE v. 1.2\n                      EUPL © the European Union 2007, 2016\n\nThis European Union Public Licence (the ‘EUPL’) applies to the Work (as defined\nbelow) which is provided under the terms of this Licence. Any use of the Work,\nother than as authoris"
+ },
+ "undp-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@undp/design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License\n\nCopyright (C) 2021-2023 United Nations Development Programme\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation "
+ },
+ "unicef-design-system": {
+  "npm_declared": "GPL-3.0+",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "GPL-3.0+",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@unicef/design-system/latest",
+  "note": ""
+ },
+ "wfp-design-system": {
+  "npm_declared": "Apache-2",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@wfp/react/-/react-1.22.6.tgz",
+  "note": "npm field is \"Apache-2\"; classified from package/LICENSE inside the published tarball"
+ },
+ "who-data-design-language": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "the-loop-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "europa-component-library-ecl": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "hse-design-system-service-manual": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "gov-cy-unified-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@gov-cy/govcy-frontend-renderer/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2021 gov-cy\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge,"
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nhs-uk-frontend-react-components": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/nhsuk-react-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2024 NHS England\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, m"
+ },
+ "ons-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@ons/design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2018 Crown Copyright (Office for National Statistics)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitati"
+ },
+ "b-c-design-system-react-components": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@bcgov/design-system-react-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "city-of-chicago-chicago-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/Chicago/design.chicago.gov/blob/a822ca05e2e3c90104d86238f631d6f0204432c3/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2018 City of Chicago\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modif"
+ },
+ "cod-design-system": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/cod-design-system/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2022 J Edgar Montes\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify"
+ },
+ "design-system-amsterdam": {
+  "npm_declared": "EUPL-1.2",
+  "repo_file_license": "EUPL-1.2",
+  "repo_license_file": "LICENSE.md",
+  "license": "EUPL-1.2",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@amsterdam/design-system-css/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "EUPL-1.2"
+  ],
+  "repo_file_head": "# EUROPEAN UNION PUBLIC LICENCE v. 1.2\n\nEUPL © the European Union 2007, 2016\n\nThis European Union Public Licence (the ‘EUPL’) applies to the Work (as defined\nbelow) which is provided under the terms of this Licence. Any use of the Work,\nother than as authorised under this Licence is prohibited (to t"
+ },
+ "city-of-toronto-web-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "web-pattern-library": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "queensland-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/dap-design-system/latest",
+  "note": ""
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "red-cross-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "aon-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nedbank-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "california-web-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "ucla-brand-design-system": {
+  "npm_declared": "ISC",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "ISC",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/ucla-design-systems/latest",
+  "note": ""
+ },
+ "dataviz-styleguide-unhcr": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/dataviz-styleguide/latest",
+  "note": ""
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@ilo-org/react/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1.  Definitions.\n\n    \"License\" shall mean the terms and conditions for use, rep"
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "npm_declared": "SEE LICENSE IN visual-guidelines.pdf",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "npm_registry",
+  "license_status": "unclassified",
+  "license_evidence_url": "https://registry.npmjs.org/@undataforum/tokens/latest",
+  "note": "npm field is \"SEE LICENSE IN visual-guidelines.pdf\"; the referenced file is not in the published tarball and no repository licence file was readable"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "npm_declared": "",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/bcgov/design-system-web-components/blob/ef15c45e107e764d14c496a1419bca1d9cc7fe01/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "nyc-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": "v27 listed a repository that could not be confirmed as public (see repo_candidates_rejected)"
+ },
+ "nys-design-system-nysds-components": {
+  "npm_declared": "MIT",
+  "repo_file_license": "CC0-1.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@nysds/components/latest",
+  "note": "npm declares MIT; repository file LICENSE.md classified as CC0-1.0",
+  "repo_file_all_matches": [
+   "Apache-2.0",
+   "CC0-1.0",
+   "BSD-3-Clause",
+   "BSD-2-Clause"
+  ],
+  "repo_file_head": "## A few parts of this project are not in the public domain\n\n### Copyright ownership of Works created by New York state employees\n\nThis repository contains both the original design for Google Material Icons (the “Work”, as defined in Section 1 of the Apache 2.0 License) and modifications made by the"
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "basel-stadt-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/nhsuk-frontend/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2019 NHS England\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, m"
+ },
+ "eufemia": {
+  "npm_declared": "SEE LICENSE IN LICENSE FILE",
+  "repo_file_license": "LicenseRef-Commons-Clause",
+  "repo_license_file": "LICENSE",
+  "license": "LicenseRef-Commons-Clause",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/dnbexperience/eufemia/blob/24d02da933565aa08fa6ea0036e7ddc80eac0c36/LICENSE",
+  "note": "npm field is \"SEE LICENSE IN LICENSE FILE\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "LicenseRef-Commons-Clause"
+  ],
+  "repo_file_head": "\"Commons Clause\" License Condition v1.0\n\nThe Software is provided to you by the Licensor under the License,\nas defined below, subject to the following condition.\n\nWithout limiting other conditions in the License,\nthe grant of rights under the License will not include,\nand the License does not grant "
+ },
+ "green-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@sebgroup/green-core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "salt-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@salt-ds/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "swedbank-pay-design-guide": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@swedbankpay/design-guide/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "The MIT License (MIT)\n\nCopyright (c) PayEx and contributors.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use"
+ },
+ "bank-of-canada-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "taiga-ui": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@taiga-ui/core/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for u"
+ },
+ "plasma": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.txt",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@salutejs/plasma-ui/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) Salute Devices\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, mer"
+ },
+ "core-components": {
+  "npm_declared": "MIT",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE.md",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@alfalab/core-components/latest",
+  "note": "",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2022-2024 core-ds\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, "
+ },
+ "vienna-ui": {
+  "npm_declared": "MIT",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "MIT",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/vienna-ui/latest",
+  "note": ""
+ },
+ "admiral-design-system": {
+  "npm_declared": "See license in ./LICENSE",
+  "repo_file_license": "MIT",
+  "repo_license_file": "LICENSE",
+  "license": "MIT",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/AdmiralDS/react-ui/blob/5750b9abf67bf62c3db06291d1fb6f7c078585a4/LICENSE",
+  "note": "npm field is \"See license in ./LICENSE\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "MIT"
+  ],
+  "repo_file_head": "MIT License\n\nCopyright (c) 2022-present, AdmiralDS team.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, co"
+ },
+ "revolut-ui-kit": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@revolut/ui-kit/latest",
+  "note": ""
+ },
+ "sapphire-design-system": {
+  "npm_declared": "SEE LICENSE IN LICENSE",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "LicenseRef-Proprietary",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@danske/sapphire-react/-/sapphire-react-5.23.0.tgz",
+  "note": "npm field is \"SEE LICENSE IN LICENSE\"; classified from package/LICENSE inside the published tarball"
+ },
+ "galatea": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "visa-product-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@visa/nova-react/latest",
+  "note": ""
+ },
+ "coinbase-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/coinbase/cds/blob/fdb195e72ef55c0a34a48dfd8c70539b5ea9fb79/LICENSE",
+  "note": "",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "Apache-2.0 License\n\nCopyright 2026 Coinbase\n\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agre"
+ },
+ "porsche-design-system": {
+  "npm_declared": "SEE LICENSE IN LICENSE",
+  "repo_file_license": "Apache-2.0",
+  "repo_license_file": "LICENSE.md",
+  "license": "Apache-2.0",
+  "license_source": "repo_license_file",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://github.com/porsche-design-system/porsche-design-system/blob/d0890e9cd6ca8deca0f94e7d72dade17f66e5f57/LICENSE.md",
+  "note": "npm field is \"SEE LICENSE IN LICENSE\" (a pointer, not an identifier); classified from the repository file",
+  "repo_file_all_matches": [
+   "Apache-2.0"
+  ],
+  "repo_file_head": "Copyright (c) 2022 Dr. Ing. h.c. F. Porsche AG\n\nThe Porsche Design System source code is licensed under the Apache License, Version 2.0 (the \"License\"); you may not use\nthis file except in compliance with the License. You may obtain a copy of the License at\n[https://apache.org/licenses/LICENSE-2.0]("
+ },
+ "skoda-flow": {
+  "npm_declared": "SKODA AUTO Library EULA 1.1",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "npm_registry",
+  "license_status": "unclassified",
+  "license_evidence_url": "https://registry.npmjs.org/@skodaflow/web-library/latest",
+  "note": "npm field is \"SKODA AUTO Library EULA 1.1\"; the referenced file is not in the published tarball and no repository licence file was readable"
+ },
+ "seat-cupra-ui-kit": {
+  "npm_declared": "SEAT S.A. Library EULA 1.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "npm_registry",
+  "license_status": "unclassified",
+  "license_evidence_url": "https://registry.npmjs.org/@cupra/ui-kit/latest",
+  "note": "npm field is \"SEAT S.A. Library EULA 1.0\"; the referenced file is not in the published tarball and no repository licence file was readable"
+ },
+ "volvo-experience-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ },
+ "lakefront": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@toyota-research-institute/lakefront/latest",
+  "note": ""
+ },
+ "michelin-design-system": {
+  "npm_declared": "Apache-2.0",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "Apache-2.0",
+  "license_source": "npm_registry",
+  "license_status": "confirmed",
+  "license_evidence_url": "https://registry.npmjs.org/@michelin/theme/latest",
+  "note": ""
+ },
+ "renault-design-system": {
+  "npm_declared": "",
+  "repo_file_license": "",
+  "repo_license_file": "",
+  "license": "",
+  "license_source": "none",
+  "license_status": "no_public_code",
+  "license_evidence_url": "",
+  "note": ""
+ }
+}

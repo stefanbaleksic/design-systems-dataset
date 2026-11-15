@@ -1,0 +1,1731 @@
+{
+ "mozaic-design-system": {
+  "accepted": true,
+  "package": "@mozaic-ds/styles",
+  "basis": "repository_same_owner",
+  "downloads_monthly": 8207,
+  "last_publish": "2026-10-29",
+  "description": "SCSS files for Mozaic, the Adeo's Design System",
+  "alternatives": [
+   "@mozaic-ds/vue",
+   "@mozaic-ds/web-components",
+   "@mozaic-ds/angular",
+   "@mozaic-ds/react",
+   "@mozaic-ds/svelte"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "spectrum": {
+  "accepted": true,
+  "package": "@adobe/react-spectrum",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 7772320,
+  "last_publish": "2026-10-09",
+  "description": "Spectrum UI components in React",
+  "alternatives": [
+   "@spectrum-icons/ui",
+   "@spectrum-web-components/styles",
+   "@adobe/react-spectrum-charts",
+   "@adobe/design-system-registry"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "auro": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {}
+ },
+ "altinn-design-system": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {
+   "package_already_assigned_to_altinn-components": 1,
+   "not_a_component_package": 1
+  }
+ },
+ "at-uikit": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {}
+ },
+ "bloom": {
+  "accepted": true,
+  "package": "@appearhere/bloom",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 1606,
+  "last_publish": "2018-03-07",
+  "description": "Appear Here's pattern library and styleguide",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "arbetsformedlingen-design-system": {
+  "accepted": false,
+  "n_candidates": 22,
+  "why_not": {}
+ },
+ "calcite": {
+  "accepted": false,
+  "review": "denied: same system as row esri-calcite; the picked package is not Calcite",
+  "auto_pick": "@arcgis/map-components-react"
+ },
+ "artsy-palette": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {
+   "not_a_component_package": 1
+  }
+ },
+ "atlassian-design-system": {
+  "accepted": false,
+  "review": "denied: multi-package system without a single main package",
+  "auto_pick": "@atlaskit/css"
+ },
+ "agriculture-design-system-agds": {
+  "accepted": false,
+  "n_candidates": 0,
+  "why_not": {}
+ },
+ "health-design-system": {
+  "accepted": false,
+  "n_candidates": 0,
+  "why_not": {}
+ },
+ "gold-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "overdrive": {
+  "accepted": true,
+  "package": "@autoguru/overdrive",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 2190,
+  "last_publish": "2026-11-12",
+  "description": "Overdrive is a product component library, and design system for AutoGuru.",
+  "alternatives": [
+   "@autoguru/sdk-client-components"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "amplify-ui": {
+  "accepted": true,
+  "package": "@aws-amplify/ui",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 2419952,
+  "last_publish": "2026-10-02",
+  "description": "`@aws-amplify/ui` contains low-level logic & styles for stand-alone usage or re-use in framework-specific implementations.",
+  "alternatives": [
+   "@aws-amplify/ui-react",
+   "@aws-amplify/core",
+   "aws-amplify",
+   "@aws-amplify/ui-react-core"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "backbase-design-system": {
+  "accepted": false,
+  "n_candidates": 22,
+  "why_not": {}
+ },
+ "flame-design-system": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "barnardos-design-system": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {}
+ },
+ "global-experience-language-gel": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 5,
+   "not_a_component_package": 1
+  }
+ },
+ "skyline": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "biings-design-system": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {
+   "no_main_package_name": 1
+  }
+ },
+ "uai-design-system": {
+  "accepted": false,
+  "n_candidates": 34,
+  "why_not": {}
+ },
+ "brainly-style-guide": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1,
+   "not_a_component_package": 1
+  }
+ },
+ "design": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1,
+   "not_a_component_package": 1
+  }
+ },
+ "bold-design-system": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "ui": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "brighte-spark-design-system": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {}
+ },
+ "nucleus-design-system": {
+  "accepted": false,
+  "n_candidates": 29,
+  "why_not": {}
+ },
+ "arc": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "gravity": {
+  "accepted": true,
+  "package": "@buildit/gravity-particles",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 131,
+  "last_publish": "2020-08-04",
+  "description": "Design token data and common assets used by other Gravity libraries and tools.",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "solid-style-guide": {
+  "accepted": true,
+  "package": "bf-solid",
+  "basis": "repository+homepage_mentions_package",
+  "downloads_monthly": 8178,
+  "last_publish": "2019-09-05",
+  "description": "Solid CSS Styling",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "quantum": {
+  "accepted": true,
+  "package": "@catho/quantum",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 1612,
+  "last_publish": "2026-05-28",
+  "description": "Catho react components",
+  "alternatives": [
+   "@age/quantum"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "zen": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "fleet": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {}
+ },
+ "cf-ui": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 13,
+   "not_a_component_package": 6
+  }
+ },
+ "cfpb-design-manual": {
+  "accepted": true,
+  "package": "@cfpb/cfpb-design-system",
+  "basis": "repository",
+  "downloads_monthly": 2996,
+  "last_publish": "2026-10-09",
+  "description": "CFPB's UI framework",
+  "alternatives": [
+   "@cfpb/design-system-react",
+   "cfpb-chart-builder"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "forma-36": {
+  "accepted": true,
+  "package": "@contentful/f36-components",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 1446121,
+  "last_publish": "2026-11-13",
+  "description": "Forma 36 core",
+  "alternatives": [
+   "@contentful/f36-components",
+   "@contentful/forma-36-react-components",
+   "@contentful/forma-36-fcss"
+  ],
+  "check_date": "2026-11-14",
+  "auto_pick": "@contentful/f36-core",
+  "review": "replaced: the components package is the documented entry point"
+ },
+ "kaizen": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1
+  }
+ },
+ "druids": {
+  "accepted": true,
+  "package": "@datadog/druids",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 5277,
+  "last_publish": "2026-11-06",
+  "description": "Datadog DRUIDS components for external use",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "design-system-vitamin": {
+  "accepted": false,
+  "n_candidates": 21,
+  "why_not": {}
+ },
+ "decentraland-ui": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "e-trade": {
+  "accepted": false,
+  "n_candidates": 38,
+  "why_not": {}
+ },
+ "comet": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {}
+ },
+ "drylus": {
+  "accepted": true,
+  "package": "@drawbotics/react-drylus",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 134,
+  "last_publish": "2020-03-20",
+  "description": "React components for the Drawbotics' ecosystem",
+  "alternatives": [
+   "@drawbotics/drylus-style-vars",
+   "@drawbotics/vanilla-drylus"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "barista": {
+  "accepted": false,
+  "review": "denied: the picked package belongs to Strato, a different and newer system",
+  "auto_pick": "@dynatrace/strato-components"
+ },
+ "ebay-playbook": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 4,
+   "not_a_component_package": 2
+  }
+ },
+ "skin": {
+  "accepted": true,
+  "package": "@ebay/skin",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 9971,
+  "last_publish": "2026-10-30",
+  "description": "Skin - CSS modules that represent the brand eBay",
+  "alternatives": [
+   "@ebay/ui-core-react",
+   "@ebay/ebayui-core-react"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "elastic-ui-framework": {
+  "accepted": false,
+  "n_candidates": 34,
+  "why_not": {}
+ },
+ "nova": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "fluid": {
+  "accepted": true,
+  "package": "@engie-group/fluid-design-system-react",
+  "basis": "homepage_host",
+  "downloads_monthly": 11103,
+  "last_publish": "2026-10-08",
+  "description": "React components library for ENGIE's Fluid Design System",
+  "alternatives": [
+   "@engie-group/fluid-design-system-angular",
+   "@engie-group/fluid-design-system-webcomponents",
+   "@engie-group/fluid-4-deprecated"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "boundless": {
+  "accepted": true,
+  "package": "boundless",
+  "basis": "homepage_host",
+  "downloads_monthly": 24319,
+  "last_publish": "2017-06-06",
+  "description": "Accessible, battle-tested, infinitely composable React components.",
+  "alternatives": [
+   "boundless-arrow-key-navigation",
+   "boundless-popover",
+   "boundless-portal",
+   "boundless-tokenized-input"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "eds": {
+  "accepted": true,
+  "package": "@equinor/eds-core-react",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 82164,
+  "last_publish": "2026-10-19",
+  "description": "The React implementation of the Equinor Design System",
+  "alternatives": [
+   "@equinor/eds-mobile-components",
+   "@equinor/eds-lab-react",
+   "@equinor/opt-ui-core",
+   "@equinor/stratus-ui",
+   "@equinor/mad-components",
+   "equinor-sdscoredev-components"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "brand-estonia": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "glu": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "frontier": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {}
+ },
+ "origami": {
+  "accepted": false,
+  "review": "denied: the picked package is a build tool; Origami has no single main package",
+  "auto_pick": "@financial-times/origami-service-makefile"
+ },
+ "finastra-design-system": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {
+   "not_a_component_package": 4,
+   "no_system_name_or_design_system_wording": 15
+  }
+ },
+ "photon-design-system": {
+  "accepted": false,
+  "n_candidates": 33,
+  "why_not": {}
+ },
+ "latitude": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "foyer-design-system": {
+  "accepted": false,
+  "n_candidates": 29,
+  "why_not": {}
+ },
+ "futurelearn-pattern-library": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "edison-design-system": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {}
+ },
+ "predix-design-system": {
+  "accepted": false,
+  "n_candidates": 24,
+  "why_not": {}
+ },
+ "primer": {
+  "accepted": true,
+  "package": "@primer/css",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 232209,
+  "last_publish": "2026-10-29",
+  "description": "The CSS implementation of GitHub's Primer Design System",
+  "alternatives": [
+   "@primer/react",
+   "@primer/view-components",
+   "primer-support",
+   "primer-marketing"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "pajamas-design-system": {
+  "accepted": true,
+  "package": "@gitlab/ui",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 406302,
+  "last_publish": "2026-11-14",
+  "description": "GitLab UI Components",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "asphalt": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {
+   "not_a_component_package": 3
+  }
+ },
+ "goldman-sachs-design-system": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "goodbarber-design-system": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {}
+ },
+ "aurora-design-system": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {}
+ },
+ "canada-ca-design-system": {
+  "accepted": false,
+  "n_candidates": 22,
+  "why_not": {}
+ },
+ "workbench": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 3
+  }
+ },
+ "yoga": {
+  "accepted": true,
+  "package": "@gympass/yoga",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 2656,
+  "last_publish": "2026-11-13",
+  "description": "Gympass component library",
+  "alternatives": [
+   "@gympass/yoga-system",
+   "@gympass/yoga-common"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "halstack-design-system": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {}
+ },
+ "pulse": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "hashicorp": {
+  "accepted": true,
+  "package": "@hashicorp/design-system-components",
+  "basis": "repository",
+  "downloads_monthly": 125858,
+  "last_publish": "2026-11-09",
+  "description": "Helios Design System Components",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "help-scout-style-guide": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "no_main_package_name": 2
+  }
+ },
+ "helsinki-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "heroki-design": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {
+   "not_a_component_package": 2,
+   "no_system_name_or_design_system_wording": 2
+  }
+ },
+ "canvas-design-system": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 4,
+   "not_a_component_package": 2
+  }
+ },
+ "uniform": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "ibm-design-language": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 2
+  }
+ },
+ "rivet": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {}
+ },
+ "infor-design-system": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {
+   "no_main_package_name": 2
+  }
+ },
+ "lion": {
+  "accepted": true,
+  "package": "@lion/ui",
+  "basis": "repository",
+  "downloads_monthly": 37146,
+  "last_publish": "2026-11-07",
+  "description": "A package of extendable web components",
+  "alternatives": [
+   "@lion/core"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "snacks": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1,
+   "not_a_component_package": 2
+  }
+ },
+ "instructure-ui": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {
+   "not_a_component_package": 1
+  }
+ },
+ "pebble-design-system": {
+  "accepted": false,
+  "n_candidates": 29,
+  "why_not": {}
+ },
+ "jetbrains-web-ui": {
+  "accepted": false,
+  "n_candidates": 29,
+  "why_not": {
+   "no_main_package_name": 1,
+   "package_already_assigned_to_jetbrains-ring-ui": 1,
+   "not_a_component_package": 5,
+   "no_system_name_or_design_system_wording": 4
+  }
+ },
+ "pharos": {
+  "accepted": true,
+  "package": "@ithaka/pharos",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 576,
+  "last_publish": "2026-10-23",
+  "description": "Pharos web components for products and experiences",
+  "alternatives": [
+   "@ithaka/pharos-site"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "pie": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {
+   "no_main_package_name": 1,
+   "not_a_component_package": 1
+  }
+ },
+ "sage": {
+  "accepted": false,
+  "review": "denied: Pine is a different system of the same owner",
+  "auto_pick": "@pine-ds/core"
+ },
+ "kickstartds": {
+  "accepted": true,
+  "package": "@kickstartds/core",
+  "basis": "homepage_host",
+  "downloads_monthly": 4828,
+  "last_publish": "2025-07-05",
+  "description": "kickstartDS CLI utility",
+  "alternatives": [
+   "@kickstartds/core"
+  ],
+  "check_date": "2026-11-14",
+  "auto_pick": "kickstartds",
+  "review": "replaced: the picked package is the command-line tool"
+ },
+ "orbit": {
+  "accepted": true,
+  "package": "@kiwicom/orbit-components",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 44342,
+  "last_publish": "2025-11-25",
+  "description": "Orbit-components is a React component library which provides developers with the easiest possible way of building Kiwi.com's products.",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "kolibri-public-ui": {
+  "accepted": true,
+  "package": "@public-ui/components",
+  "basis": "repository",
+  "downloads_monthly": 18706,
+  "last_publish": "2026-10-09",
+  "description": "Contains all web components that belong to KoliBri - The accessible HTML-Standard.",
+  "alternatives": [
+   "@public-ui/sample-react",
+   "@public-ui/vue",
+   "@public-ui/svelte"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "kontur": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "lexicon": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {}
+ },
+ "line-design-system": {
+  "accepted": false,
+  "n_candidates": 34,
+  "why_not": {}
+ },
+ "duet": {
+  "accepted": false,
+  "n_candidates": 36,
+  "why_not": {}
+ },
+ "rizzo": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {
+   "no_main_package_name": 1
+  }
+ },
+ "manual": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "group-paradigm": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "mailchimp-pattern-library": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 2
+  }
+ },
+ "mailchimp-patterns": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 2
+  }
+ },
+ "mantine": {
+  "accepted": true,
+  "package": "@mantine/core",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 13229806,
+  "last_publish": "2026-11-09",
+  "description": "React components library focused on usability, accessibility and developer experience",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "mapbox-base": {
+  "accepted": false,
+  "n_candidates": 23,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 8,
+   "not_a_component_package": 1
+  }
+ },
+ "marvel-styleguide": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "materialize-css": {
+  "accepted": false,
+  "n_candidates": 33,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1
+  }
+ },
+ "swarm-design-system": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {
+   "not_a_component_package": 1
+  }
+ },
+ "liquid": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "cnvs": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "mixpanel-ds": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 3,
+   "not_a_component_package": 1
+  }
+ },
+ "mongodb-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1
+  }
+ },
+ "morningstar-design-system": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {}
+ },
+ "acorn": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "digital-design-guide": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {}
+ },
+ "feelix": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "fuse": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {}
+ },
+ "radius": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "neurodiversity-design-system": {
+  "accepted": false,
+  "n_candidates": 22,
+  "why_not": {}
+ },
+ "new-york-state-design-system": {
+  "accepted": false,
+  "review": "denied: same system as row nys-design-system-nysds-components",
+  "auto_pick": "@nysds/react"
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "accepted": false,
+  "n_candidates": 24,
+  "why_not": {}
+ },
+ "service-manual": {
+  "accepted": false,
+  "n_candidates": 38,
+  "why_not": {}
+ },
+ "mesh-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "nord-design-system": {
+  "accepted": false,
+  "review": "denied: same system as row nordhealth",
+  "auto_pick": "@nordhealth/css"
+ },
+ "tractie": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {}
+ },
+ "nulogy-design-system": {
+  "accepted": true,
+  "package": "@nulogy/components",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 1301,
+  "last_publish": "2026-07-20",
+  "description": "Component library for the Nulogy Design System - http://nulogy.design",
+  "alternatives": [
+   "@nulogy/css"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "opattern": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "redwood": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "not_a_component_package": 2,
+   "no_system_name_or_design_system_wording": 1
+  }
+ },
+ "graphite-design-system": {
+  "accepted": true,
+  "package": "@graphiteds/core",
+  "basis": "repository",
+  "downloads_monthly": 5481,
+  "last_publish": "2025-03-24",
+  "description": "Base components for the Graphite Design System",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "studio": {
+  "accepted": true,
+  "package": "@patreon/studio",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 1708,
+  "last_publish": "2026-07-15",
+  "description": "Not available for external use. See the README for details.",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "patternfly": {
+  "accepted": true,
+  "package": "@patternfly/react-core",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 631997,
+  "last_publish": "2026-10-15",
+  "description": "This library provides a set of common React components for use with the PatternFly reference implementation.",
+  "alternatives": [
+   "patternfly-react"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "bolt-design-system": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {}
+ },
+ "pega-cosmos": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "gestalt": {
+  "accepted": false,
+  "n_candidates": 38,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1
+  }
+ },
+ "pivotal-ui": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 3,
+   "no_main_package_name": 3
+  }
+ },
+ "pluralsight-design-system": {
+  "accepted": false,
+  "review": "denied: same system as row pluralsight-design-system-ps-design-system-core",
+  "auto_pick": "@pluralsight/ps-design-system-emptystate"
+ },
+ "priceline-priceline-one": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {}
+ },
+ "priceline-priceline-one-2": {
+  "accepted": true,
+  "package": "pcln-design-system",
+  "basis": "repository+homepage_mentions_package",
+  "downloads_monthly": 62483,
+  "last_publish": "2025-09-17",
+  "description": "Priceline Design System",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "chameleon": {
+  "accepted": true,
+  "package": "pusher-chameleon",
+  "basis": "repository",
+  "downloads_monthly": 100,
+  "last_publish": "2020-06-01",
+  "description": "A collection of front-end patterns used across Pusher.",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "quicken-loans-spark-design-system": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "radix-ui": {
+  "accepted": false,
+  "n_candidates": 26,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 16,
+   "not_a_component_package": 1
+  }
+ },
+ "rambler": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "ratio": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "react95": {
+  "accepted": true,
+  "package": "@react95/core",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 5869,
+  "last_publish": "2026-11-12",
+  "description": "Windows 95 styleguide",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "patternfly-design-system": {
+  "accepted": false,
+  "review": "denied: same system as row patternfly; the picked package is the legacy v3 bundle",
+  "auto_pick": "@patternfly/patternfly"
+ },
+ "cedar": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {
+   "not_a_component_package": 2,
+   "package_already_assigned_to_rei-cedar": 1,
+   "no_main_package_name": 1
+  }
+ },
+ "rendition": {
+  "accepted": false,
+  "n_candidates": 38,
+  "why_not": {}
+ },
+ "reshaped": {
+  "accepted": true,
+  "package": "reshaped",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 54,
+  "last_publish": "2025-12-21",
+  "description": "Headless utilities and primitives for Reshaped design system",
+  "alternatives": [],
+  "check_date": "2026-11-14",
+  "auto_pick": "@reshaped/core",
+  "review": "replaced: the unscoped package is the published library"
+ },
+ "royal-canins-design-language": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {}
+ },
+ "luna": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "lightning-design-system": {
+  "accepted": false,
+  "review": "denied: same system as row salesforce-lightning-design-system",
+  "auto_pick": "@salesforce/design-system-react"
+ },
+ "fiori": {
+  "accepted": false,
+  "review": "denied: the picked package is CAP tooling, not the design system",
+  "auto_pick": "@sap/cds-fiori"
+ },
+ "fiori-fundamentals": {
+  "accepted": false,
+  "why_not": {
+   "package_already_assigned_to_fiori": 1
+  },
+  "n_candidates": 0
+ },
+ "sap-openui": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "tegel": {
+  "accepted": true,
+  "package": "@scania/tegel",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 14012,
+  "last_publish": "2026-11-12",
+  "description": "Tegel Design System",
+  "alternatives": [
+   "@scania/tegel-react",
+   "@scania/tegel-lite",
+   "@scania/tegel-styles",
+   "tegel-styles",
+   "@scania/tegel-angular-17"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "scania-digital-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {
+   "no_main_package_name": 3
+  }
+ },
+ "evergreen": {
+  "accepted": true,
+  "package": "evergreen-ui",
+  "basis": "repository",
+  "downloads_monthly": 52203,
+  "last_publish": "2023-06-21",
+  "description": "🌲 React UI Kit by Segment 🌲",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "semi-design": {
+  "accepted": true,
+  "package": "@douyinfe/semi-ui",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 101563,
+  "last_publish": "2026-11-12",
+  "description": "A modern, comprehensive, flexible design system and UI library. Connect DesignOps & DevOps. Quickly build beautiful React apps. Maintained by Douyin-fe team.",
+  "alternatives": [
+   "@douyinfe/semi-ui-19"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "servicenow-design-system": {
+  "accepted": false,
+  "review": "denied: link between the package and the documented system not established",
+  "auto_pick": "@servicenow/react-components"
+ },
+ "anvil": {
+  "accepted": true,
+  "package": "@servicetitan/anvil2",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 96674,
+  "last_publish": "2026-11-06",
+  "description": "",
+  "alternatives": [
+   "@servicetitan/design-system",
+   "@servicetitan/anvil2-ext-atlas",
+   "@servicetitan/anvil2-ext-common",
+   "@servicetitan/anvil2-ai-kit",
+   "@servicetitan/anvil2-ext-charts",
+   "@servicetitan/titan-chatbot-ui-anvil2"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "polaris": {
+  "accepted": true,
+  "package": "@shopify/polaris",
+  "basis": "homepage_host+repository+scope_is_organisation",
+  "downloads_monthly": 0,
+  "last_publish": "",
+  "description": "Shopify’s admin product component library",
+  "alternatives": [
+   "@shopify/polaris-migrator",
+   "@shopify/polaris-viz-core",
+   "@shopify/polaris-viz"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "siemens-ix": {
+  "accepted": true,
+  "package": "@siemens/ix",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 123964,
+  "last_publish": "2026-10-12",
+  "description": "Siemens iX Web Components",
+  "alternatives": [
+   "@siemens/ix-react",
+   "create-siemens-web"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "singapore-government-design-system": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "pandaui": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 2
+  }
+ },
+ "intelligence-community-design-system": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "sky-toolkit": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 3
+  }
+ },
+ "skyscanner-backpack": {
+  "accepted": true,
+  "package": "@skyscanner/backpack-web",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 5554,
+  "last_publish": "2026-08-04",
+  "description": "Backpack Design System web library",
+  "alternatives": [
+   "backpack-ios",
+   "backpack-node-sass"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "skyscanner-backpack-2": {
+  "accepted": false,
+  "why_not": {
+   "package_already_assigned_to_skyscanner-backpack": 1
+  },
+  "n_candidates": 0
+ },
+ "sparebank-1-designsystem": {
+  "accepted": true,
+  "package": "@sb1/ffe-core-react",
+  "basis": "repository",
+  "downloads_monthly": 3062,
+  "last_publish": "2026-11-09",
+  "description": "React components for ffe-core components",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "seeds": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {
+   "not_a_component_package": 4
+  }
+ },
+ "stacks": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "digital-nsw": {
+  "accepted": true,
+  "package": "nsw-design-system",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 8957,
+  "last_publish": "2026-11-06",
+  "description": "Design system for Digital NSW",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "studyportals-styleguide": {
+  "accepted": true,
+  "package": "@studyportals/styles-components",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 28877,
+  "last_publish": "2026-01-20",
+  "description": "Studyportals component styles for use within Portals or microservices to comply with the Styleguide",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "circuitui": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 4,
+   "not_a_component_package": 3
+  }
+ },
+ "teambition-clarity-design": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "mistica": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "thumbprint": {
+  "accepted": false,
+  "review": "denied: same system as row thumbtack-thumbprint",
+  "auto_pick": "@thumbtack/thumbprint-scss"
+ },
+ "portinari-ui": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {
+   "not_a_component_package": 2,
+   "no_system_name_or_design_system_wording": 4
+  }
+ },
+ "nachos": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "paste": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 7
+  }
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {
+   "not_a_component_package": 1,
+   "no_main_package_name": 1
+  }
+ },
+ "base-web": {
+  "accepted": false,
+  "n_candidates": 33,
+  "why_not": {}
+ },
+ "cms-design-system": {
+  "accepted": false,
+  "n_candidates": 0,
+  "why_not": {}
+ },
+ "uspto-ui-design-library": {
+  "accepted": false,
+  "n_candidates": 0,
+  "why_not": {}
+ },
+ "astro": {
+  "accepted": false,
+  "n_candidates": 32,
+  "why_not": {}
+ },
+ "usa-jobs-design-system": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "geist": {
+  "accepted": false,
+  "review": "denied: the package \"geist\" is the typeface, not the component library",
+  "auto_pick": "geist"
+ },
+ "vimeo-design-system": {
+  "accepted": false,
+  "n_candidates": 34,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 2,
+   "no_main_package_name": 1
+  }
+ },
+ "clarity-design-system": {
+  "accepted": false,
+  "review": "denied: same system as row clarity-vmware",
+  "auto_pick": "@clr/core"
+ },
+ "volvo": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {}
+ },
+ "vtex-styleguide": {
+  "accepted": true,
+  "package": "@vtex/styleguide",
+  "basis": "scope_is_organisation",
+  "downloads_monthly": 11969,
+  "last_publish": "2025-12-18",
+  "description": "> VTEX Styleguide React components ([Docs](https://vtex.github.io/styleguide))",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "vue-design-system": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {}
+ },
+ "washington-post-design-system-wpds": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {
+   "not_a_component_package": 3
+  }
+ },
+ "momentum-design-system": {
+  "accepted": true,
+  "package": "@momentum-ui/core",
+  "basis": "repository",
+  "downloads_monthly": 22172,
+  "last_publish": "2026-11-10",
+  "description": "[![license](https://img.shields.io/github/license/momentum-design/momentum-ui.svg?color=blueviolet)](https://github.com/momentum-design/momentum-ui/blob/main/LI",
+  "alternatives": [
+   "@momentum-ui/core",
+   "@webex/components"
+  ],
+  "check_date": "2026-11-14",
+  "auto_pick": "@momentum-ui/web-components",
+  "review": "replaced: the picked package belongs to Webex widgets"
+ },
+ "gel": {
+  "accepted": true,
+  "package": "@westpac/ui",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 3896,
+  "last_publish": "2026-10-23",
+  "description": "For installation and usage guide please visit [https://gel.westpacgroup.com.au/design-system](https://gel.westpacgroup.com.au/design-system).",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "wise-design-system": {
+  "accepted": false,
+  "review": "denied: ownership of the @wise scope not established; Wise publishes under @transferwise, whose repository is not public",
+  "auto_pick": "@wise/design-system"
+ },
+ "lost-my-name-design-system": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {}
+ },
+ "wonderbly-design-system": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {}
+ },
+ "wanda-design-system": {
+  "accepted": false,
+  "n_candidates": 27,
+  "why_not": {
+   "not_a_component_package": 1
+  }
+ },
+ "workday-canvas": {
+  "accepted": true,
+  "package": "@workday/canvas-kit-react",
+  "basis": "repository+scope_is_organisation",
+  "downloads_monthly": 39417,
+  "last_publish": "2026-11-10",
+  "description": "The parent module that contains all Workday Canvas Kit React components",
+  "alternatives": [
+   "@workday/canvas-kit-popup-stack",
+   "@workday/canvas-kit-preview-react",
+   "@workday/canvas-kit-labs-react",
+   "@workday/canvas-kit-css-page-header",
+   "@workday/canvas-kit-css-core",
+   "@workday/canvas-kit-css-radio",
+   "@workday/canvas-kit-css-text-area"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "yelp-styleguide": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "garden": {
+  "accepted": true,
+  "package": "@zendeskgarden/react-components",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 921,
+  "last_publish": "2026-03-19",
+  "description": "Garden design system React components",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "digital-agency-design-system-dads": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "gov-br-design-system": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {
+   "no_main_package_name": 1,
+   "no_system_name_or_design_system_wording": 1
+  }
+ },
+ "poncho": {
+  "accepted": true,
+  "package": "ar-poncho",
+  "basis": "repository+homepage_mentions_package",
+  "downloads_monthly": 696,
+  "last_publish": "2026-04-29",
+  "description": "Base de html y css para la creación de sitios pertenecientes a la Administración Pública Nacional de la República Argentina.",
+  "alternatives": [
+   "argob-poncho"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "nl-design-system": {
+  "accepted": true,
+  "package": "@utrecht/component-library-react",
+  "basis": "repository",
+  "downloads_monthly": 47800,
+  "last_publish": "2026-11-10",
+  "description": "React component library bundle for the Municipality of Utrecht based on the NL Design System architecture",
+  "alternatives": [
+   "@nl-design-system-candidate/paragraph-react",
+   "@nl-design-system-candidate/link-react",
+   "@nl-design-system-candidate/heading-react",
+   "@nl-design-system-candidate/skip-link-react",
+   "@nl-design-system-candidate/data-badge-react",
+   "@nl-design-system-candidate/code-block-react"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "styleguide-der-bundesregierung": {
+  "accepted": false,
+  "n_candidates": 38,
+  "why_not": {}
+ },
+ "kern-ux-designsystem": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "government-of-ireland-design-system": {
+  "accepted": false,
+  "n_candidates": 37,
+  "why_not": {}
+ },
+ "suomi-fi-design-system": {
+  "accepted": true,
+  "package": "suomifi-ui-components",
+  "basis": "repository",
+  "downloads_monthly": 5164,
+  "last_publish": "2026-10-07",
+  "description": "Suomi.fi UI component library",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "australian-government-design-system": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "mayflower": {
+  "accepted": false,
+  "n_candidates": 30,
+  "why_not": {}
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "guia-de-estilos-y-plantillas": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "utrecht-design-system-wip": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "wfp-design-system": {
+  "accepted": true,
+  "package": "@wfp/react",
+  "basis": "homepage_host",
+  "downloads_monthly": 585,
+  "last_publish": "2026-04-13",
+  "description": "WFP Bridge Design System",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "who-data-design-language": {
+  "accepted": false,
+  "n_candidates": 35,
+  "why_not": {}
+ },
+ "the-loop-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "europa-component-library-ecl": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "hse-design-system-service-manual": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "city-of-chicago-chicago-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "cod-design-system": {
+  "accepted": true,
+  "package": "cod-design-system",
+  "basis": "repository",
+  "downloads_monthly": 137,
+  "last_publish": "2026-02-04",
+  "description": "City of Detroit design system",
+  "alternatives": [
+   "@cityofdetroit/cod-design-system"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "design-system-amsterdam": {
+  "accepted": true,
+  "package": "@amsterdam/design-system-css",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 21189,
+  "last_publish": "2026-10-22",
+  "description": "Stylesheets for all components from the Amsterdam Design System and some general utilities. Use it to apply the visual design of the City of Amsterdam to your H",
+  "alternatives": [
+   "@amsterdam/design-system-react",
+   "amsterdam-stijl"
+  ],
+  "check_date": "2026-11-14"
+ },
+ "web-pattern-library": {
+  "accepted": false,
+  "n_candidates": 40,
+  "why_not": {}
+ },
+ "queensland-design-system": {
+  "accepted": false,
+  "n_candidates": 25,
+  "why_not": {}
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "accepted": true,
+  "package": "dap-design-system",
+  "basis": "homepage_mentions_package",
+  "downloads_monthly": 5844,
+  "last_publish": "2026-11-12",
+  "description": "Official design system for the DÁP (dap.gov.hu)",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "accepted": false,
+  "n_candidates": 33,
+  "why_not": {}
+ },
+ "red-cross-design-system": {
+  "accepted": false,
+  "n_candidates": 33,
+  "why_not": {}
+ },
+ "aon-design-system": {
+  "accepted": false,
+  "n_candidates": 28,
+  "why_not": {}
+ },
+ "nedbank-design-system": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {}
+ },
+ "ucla-brand-design-system": {
+  "accepted": true,
+  "package": "ucla-design-systems",
+  "basis": "homepage_host+repository",
+  "downloads_monthly": 102,
+  "last_publish": "2025-04-11",
+  "description": "Official UCLA Design Systems",
+  "alternatives": [],
+  "check_date": "2026-11-14"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "accepted": false,
+  "n_candidates": 20,
+  "why_not": {
+   "no_system_name_or_design_system_wording": 1,
+   "not_a_component_package": 1
+  }
+ },
+ "nyc-design-system": {
+  "accepted": false,
+  "n_candidates": 31,
+  "why_not": {}
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "accepted": false,
+  "n_candidates": 39,
+  "why_not": {}
+ },
+ "basel-stadt-design-system": {
+  "accepted": false,
+  "n_candidates": 24,
+  "why_not": {}
+ }
+}

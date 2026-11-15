@@ -1,0 +1,2492 @@
+{
+ "mozaic-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "spectrum": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "auro": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "altinn-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "ant-design": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "at-uikit": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "bloom": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "human-interface-guidelines": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "arbetsformedlingen-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "calcite": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "artsy-palette": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "atlassian-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "audi-ui": {
+  "v27_http_status": "404",
+  "v27_scan_status": "403",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/403/404); DNS: resolves"
+ },
+ "agriculture-design-system-agds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "health-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "gold-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "overdrive": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "wordpress-com-design-handbook": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "cloudscape-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "amplify-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "backbase-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "flame-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host bancosantander.invisionapp.com does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "barnardos-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "no_a_record",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: no_a_record"
+ },
+ "global-experience-language-gel": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "skyline": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "biings-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "uai-design-system": {
+  "v27_http_status": "204",
+  "v27_scan_status": "204",
+  "reprobe_status": "204",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 204/204/204)"
+ },
+ "brainly-style-guide": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 403/403/200)"
+ },
+ "design": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "bold-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "brighte-spark-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host spark.brighte.com.au does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "nucleus-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "arc": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "gravity": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "solid-style-guide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "vanilla-framework": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "quantum": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "zen": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "chakra-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "fleet": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "cf-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "cfpb-design-manual": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "forma-36": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "kaizen": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "druids": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "design-system-vitamin": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "decentraland-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "e-trade": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "comet": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host comet.discoveryeducation.com does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "drylus": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "design-guidelines": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "barista": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "ebay-playbook": {
+  "v27_http_status": "200",
+  "v27_scan_status": "403",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/403/200)"
+ },
+ "skin": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "elastic-ui-framework": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "nova": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "fluid": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "boundless": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "eds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "brand-estonia": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "glu": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host style.eurostar.com does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "frontier": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "origami": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "finastra-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host design.fusionfabric.cloud does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "photon-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "latitude": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "foundation": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "foyer-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "futurelearn-pattern-library": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "edison-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "predix-design-system": {
+  "v27_http_status": "403",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 403/200/200)"
+ },
+ "primer": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pajamas-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "asphalt": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "goldman-sachs-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "goodbarber-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "material-2": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "gov-uk-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "aurora-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "canada-ca-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:TimeoutError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:TimeoutError); DNS: resolves"
+ },
+ "workbench": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "yoga": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "halstack-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "pulse": {
+  "v27_http_status": "526",
+  "v27_scan_status": "526",
+  "reprobe_status": "526",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 526/526/526); DNS: resolves"
+ },
+ "hashicorp": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "help-scout-style-guide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "helsinki-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "heroki-design": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "grommet": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "canvas-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "uniform": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "carbon-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "ibm-design-language": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "rivet": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "infor-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "lion": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "snacks": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "instructure-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pebble-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "status_2",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: status_2"
+ },
+ "it-designers-italy": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "jetbrains-web-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pharos": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pie": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "sage": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "kickstartds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "orbit": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "no_a_record",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: no_a_record"
+ },
+ "kolibri-public-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "kontur": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 000ERR/200/200)"
+ },
+ "basis-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "lexicon": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "line-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "duet": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "rizzo": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "no_a_record",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: no_a_record"
+ },
+ "lens": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "manual": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "group-paradigm": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "mailchimp-content-styleguide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "mailchimp-pattern-library": {
+  "v27_http_status": "503",
+  "v27_scan_status": "503",
+  "reprobe_status": "503",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 503/503/503); DNS: resolves"
+ },
+ "mailchimp-patterns": {
+  "v27_http_status": "503",
+  "v27_scan_status": "503",
+  "reprobe_status": "503",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 503/503/503); DNS: resolves"
+ },
+ "mantine": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "mapbox-base": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "marvel-styleguide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "materialize-css": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "swarm-design-system": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "liquid": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "cnvs": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "fluent": {
+  "v27_http_status": "200",
+  "v27_scan_status": "403",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/403/200)"
+ },
+ "mixpanel-ds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "mongodb-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "monzo-tone-of-voice": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "morningstar-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "protocol": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "acorn": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "digital-design-guide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "feelix": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "nasa-web-design-system": {
+  "v27_http_status": "400",
+  "v27_scan_status": "400",
+  "reprobe_status": "400",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 400/400/400); DNS: resolves"
+ },
+ "fuse": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "radius": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "neurodiversity-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "new-york-state-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "newskit": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "service-manual": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "mesh-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "nord-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "tractie": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "nulogy-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "opattern": {
+  "v27_http_status": "503",
+  "v27_scan_status": "503",
+  "reprobe_status": "503",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 503/503/503); DNS: resolves"
+ },
+ "alta-ui": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "redwood": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "blueprint": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "graphite-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "studio": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host studio.patreon.com does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "patternfly": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "bolt-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pega-cosmos": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "gestalt": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pivotal-ui": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "pluralsight-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "priceline-priceline-one": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "priceline-priceline-one-2": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "chameleon": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "quicken-loans-spark-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "no_a_record",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: no_a_record"
+ },
+ "radix-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "rambler": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "ratio": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "react95": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "patternfly-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "cedar": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "rendition": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "reshaped": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "royal-canins-design-language": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "luna": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host luna.sainsburys.co.uk does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: 000ERR/ERR/ERR:URLError"
+ },
+ "lightning-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "tizen-circularui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "fiori": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "403",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 000ERR/403/200)"
+ },
+ "fiori-fundamentals": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "sap-openui": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "tegel": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 403/403/200)"
+ },
+ "scania-digital-design-system": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 403/403/200)"
+ },
+ "braid-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "seek-style-guide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "evergreen": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "semantic-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "semi-design": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "intergalactic": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "servicenow-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "anvil": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "polaris": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "siemens-ix": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "singapore-government-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "pandaui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "intelligence-community-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "sky-toolkit": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "skyscanner-backpack": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "skyscanner-backpack-2": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "sparebank-1-designsystem": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "seeds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "stacks": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "starbucks-style-guide": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "digital-nsw": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "studyportals-styleguide": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "200",
+  "reprobe_status": "ERR:URLError",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 000ERR/200/ERR:URLError)"
+ },
+ "circuitui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "teambition-clarity-design": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "mistica": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "thumbprint": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "portinari-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "transport-for-west-midlands": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "nachos": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "paste": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "u-s-web-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "base-web": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "cms-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "uspto-ui-design-library": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "astro": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "usa-jobs-design-system": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "ustyle": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "geist": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "vimeo-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "clarity-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "volvo": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "vtex-styleguide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "vue-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "washington-post-design-system-wpds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "momentum-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "welcome-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "gel": {
+  "v27_http_status": "429",
+  "v27_scan_status": "429",
+  "reprobe_status": "429",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 429/429/429); DNS: resolves"
+ },
+ "ray": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "wise-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "lost-my-name-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "wonderbly-design-system": {
+  "v27_http_status": "000ERR",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 000ERR/ERR/ERR:URLError); DNS: resolves"
+ },
+ "wanda-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "workday-canvas": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "yelp-styleguide": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "garden": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "designsystemet": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "nordhealth": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "teamleader-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "monday-vibe": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "microsoft-fluent-2": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "wikimedia-codex": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "salesforce-lightning-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "esri-calcite": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "rei-cedar": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "sumup-circuit-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "thumbtack-thumbprint": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "ontario-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "jetbrains-ring-ui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "clarity-vmware": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "dropbox-scooter": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "wunderui": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "hedwig-design-system": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "aegov-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "power-home-remodeling-playbook": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "altinn-components": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "brainly-style-guide-2": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "portinari-ui-portinari-style": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "eos-design-system-eos-ds": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "auth0-styleguide-react-components": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "wedges": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "audi-ui-2": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "alfa-feather-arui-feather": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "foundation-design-system": {
+  "v27_http_status": "403",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403/403); DNS: resolves"
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: not_checked/403/403); DNS: resolves"
+ },
+ "digital-agency-design-system-dads": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "gov-br-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "poncho": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "nl-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "styleguide-der-bundesregierung": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "kern-ux-designsystem": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "agora-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "government-of-ireland-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "suomi-fi-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "gov-gr-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "gov-cz-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "scottish-government-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "australian-government-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "status_2",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: not_checked/ERR/ERR:URLError); DNS: status_2"
+ },
+ "mayflower": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: not_checked/403/403); DNS: resolves"
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "guia-de-estilos-y-plantillas": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "utrecht-design-system-wip": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "reachability": "not_checked",
+  "evidence": "no URL recorded"
+ },
+ "undp-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "unicef-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: not_checked/403/403); DNS: resolves"
+ },
+ "wfp-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "who-data-design-language": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "the-loop-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "ERR",
+  "reprobe_status": "ERR:URLError",
+  "dns": "nxdomain",
+  "reachability": "dead_confirmed",
+  "evidence": "host theloop.worldbank.org does not resolve (NXDOMAIN via dns.google, 2026-11-14); probes: not_checked/ERR/ERR:URLError"
+ },
+ "europa-component-library-ecl": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "hse-design-system-service-manual": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "gov-cy-unified-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "nhs-uk-frontend-react-components": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "ons-design-system": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "b-c-design-system-react-components": {
+  "v27_http_status": "not_checked",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: not_checked/200/200)"
+ },
+ "city-of-chicago-chicago-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "cod-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403); DNS: resolves"
+ },
+ "design-system-amsterdam": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "city-of-toronto-web-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "web-pattern-library": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "queensland-design-system": {
+  "v27_http_status": "403_container",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403_container/403/403); DNS: resolves"
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "red-cross-design-system": {
+  "v27_http_status": "403_container",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403_container/403/403); DNS: resolves"
+ },
+ "aon-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "nedbank-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "california-web-design-system": {
+  "v27_http_status": "404",
+  "v27_scan_status": "404",
+  "reprobe_status": "404",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 404/404/404); DNS: resolves"
+ },
+ "ucla-brand-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200/200)"
+ },
+ "dataviz-styleguide-unhcr": {
+  "v27_http_status": "",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403); DNS: resolves"
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "v27_http_status": "",
+  "v27_scan_status": "200",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "v27_http_status": "",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403); DNS: resolves"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "v27_http_status": "",
+  "v27_scan_status": "403",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403/403); DNS: resolves"
+ },
+ "nyc-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "nys-design-system-nysds-components": {
+  "v27_http_status": "200",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "v27_http_status": "200",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "basel-stadt-design-system": {
+  "v27_http_status": "200",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200/200)"
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "eufemia": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "green-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "salt-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "swedbank-pay-design-guide": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "bank-of-canada-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "taiga-ui": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "plasma": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "core-components": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "vienna-ui": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403); DNS: resolves"
+ },
+ "admiral-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "revolut-ui-kit": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403); DNS: resolves"
+ },
+ "sapphire-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403); DNS: resolves"
+ },
+ "galatea": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "visa-product-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "coinbase-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "porsche-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "skoda-flow": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403); DNS: resolves"
+ },
+ "seat-cupra-ui-kit": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403); DNS: resolves"
+ },
+ "volvo-experience-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "lakefront": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "403",
+  "dns": "resolves",
+  "reachability": "blocked_or_error",
+  "evidence": "no HTTP 2xx on 2026-11-14 (probes: 403); DNS: resolves"
+ },
+ "michelin-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ },
+ "renault-design-system": {
+  "v27_http_status": "",
+  "v27_scan_status": "",
+  "reprobe_status": "200",
+  "reachability": "reachable",
+  "evidence": "HTTP 2xx on 2026-11-14 (probes: 200)"
+ }
+}

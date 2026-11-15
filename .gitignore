@@ -1,0 +1,12 @@
+__pycache__/
+work/clones/
+work/trees/
+work/tarballs/
+work/packages/
+work/raw_cache/
+work/npm_latest/
+work/npm_time/
+work/wikidata_cache/
+work/log_*
+work/*.log
+release/

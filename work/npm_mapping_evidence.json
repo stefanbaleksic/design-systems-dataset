@@ -1,0 +1,1401 @@
+{
+ "mozaic-design-system": {
+  "package": "@mozaic-ds/styles",
+  "version": "2.33.0",
+  "registry_repository": "git+https://github.com/adeo/mozaic-styles.git",
+  "registry_directory": "packages/styles",
+  "registry_matches_repo": "no",
+  "manifest_path": "packages/styles/package.json",
+  "manifest_url": "https://github.com/adeo/mozaic-design-system/blob/276fb7794ea4925d61bcbaa67838f1ddabff40f5/packages/styles/package.json",
+  "evidence": "repository_manifest"
+ },
+ "spectrum": {
+  "package": "@adobe/react-spectrum",
+  "version": "3.47.7",
+  "registry_repository": "git+https://github.com/adobe/react-spectrum.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/@adobe/react-spectrum/package.json",
+  "manifest_url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/%40adobe/react-spectrum/package.json",
+  "evidence": "repository_manifest"
+ },
+ "ant-design": {
+  "package": "antd",
+  "version": "6.7.0",
+  "registry_repository": "git+https://github.com/ant-design/ant-design.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/ant-design/ant-design/blob/a2e2de7dcedcbe8b00189aa710e7249686ae9484/package.json",
+  "evidence": "repository_manifest"
+ },
+ "bloom": {
+  "package": "@appearhere/bloom",
+  "version": "0.29.4",
+  "registry_repository": "git+https://github.com/appearhere/bloom.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/appearhere/bloom/blob/32bcc74fd58d4260d561b11e05643cdf37b01bf8/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "overdrive": {
+  "package": "@autoguru/overdrive",
+  "version": "6.3.0",
+  "registry_repository": "git+https://github.com/autoguru-au/overdrive.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/autoguru-au/overdrive/blob/98325f7984b4f074ae161284f0c4ec4444d069b3/package.json",
+  "evidence": "repository_manifest"
+ },
+ "cloudscape-design-system": {
+  "package": "@cloudscape-design/components",
+  "version": "3.0.1413",
+  "registry_repository": "git+https://github.com/cloudscape-design/components.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/package.json",
+  "evidence": "repository_manifest"
+ },
+ "amplify-ui": {
+  "package": "@aws-amplify/ui-react",
+  "version": "6.15.7",
+  "registry_repository": "git+https://github.com/aws-amplify/amplify-ui.git",
+  "registry_directory": "packages/react",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react/package.json",
+  "manifest_url": "https://github.com/aws-amplify/amplify-ui/blob/07a1df5262ce3c2ec79a22244c582ff38fdb8e6f/packages/react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "gravity": {
+  "package": "@buildit/gravity-ui-web",
+  "version": "3.4.0",
+  "registry_repository": "git+https://github.com/buildit/gravity-ui-web.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/gravity-ui-web/package.json",
+  "manifest_url": "https://github.com/buildit/gravity-ui-web/blob/e12e12fac5860adfdee3f6dc350d642a557a6d06/packages/gravity-ui-web/package.json",
+  "evidence": "repository_manifest"
+ },
+ "solid-style-guide": {
+  "package": "bf-solid",
+  "version": "2.11.2",
+  "registry_repository": "git+https://github.com/buzzfeed/solid.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/buzzfeed/solid/blob/78eaa0f8ce28946706d775204690fb298321a4da/package.json",
+  "evidence": "repository_manifest"
+ },
+ "vanilla-framework": {
+  "package": "vanilla-framework",
+  "version": "4.61.0",
+  "registry_repository": "git+https://github.com/canonical/vanilla-framework.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/canonical/vanilla-framework/blob/6ea29364d07c5105a29efc090ee3bdcbd81764dd/package.json",
+  "evidence": "repository_manifest"
+ },
+ "quantum": {
+  "package": "@catho/quantum",
+  "version": "9.34.0",
+  "registry_repository": "git+ssh://git@github.com/catho/quantum.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/catho/quantum/blob/690cffd4916efd930016864fca3ac37db16a1313/package.json",
+  "evidence": "repository_manifest"
+ },
+ "chakra-ui": {
+  "package": "@chakra-ui/react",
+  "version": "3.38.0",
+  "registry_repository": "https://github.com/chakra-ui/chakra-ui",
+  "registry_directory": "packages/react",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react/package.json",
+  "manifest_url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "cfpb-design-manual": {
+  "package": "@cfpb/cfpb-design-system",
+  "version": "5.10.3",
+  "registry_repository": "git+ssh://git@github.com/cfpb/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/cfpb-design-system/package.json",
+  "manifest_url": "https://github.com/cfpb/design-system/blob/992b6c938dbbbafbb3f6ca70e160dfac4fe38cc6/packages/cfpb-design-system/package.json",
+  "evidence": "repository_manifest"
+ },
+ "forma-36": {
+  "package": "@contentful/f36-components",
+  "version": "6.31.1",
+  "registry_repository": "git+https://github.com/contentful/forma-36.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/forma-36-react-components/package.json",
+  "manifest_url": "https://github.com/contentful/forma-36/blob/1e2d62187e3ba68c4904e642c0a6001869aebac6/packages/forma-36-react-components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "druids": {
+  "package": "@datadog/druids",
+  "version": "0.1.1",
+  "registry_repository": "https://datadoghq.com",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "drylus": {
+  "package": "@drawbotics/react-drylus",
+  "version": "6.2.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "skin": {
+  "package": "@ebay/skin",
+  "version": "19.39.0",
+  "registry_repository": "git+https://github.com/eBay/evo-web.git",
+  "registry_directory": "packages/skin",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/skin/package.json",
+  "manifest_url": "https://github.com/eBay/evo-web/blob/c3f892b4880a1d969708f8d3781d54e143a0e298/packages/skin/package.json",
+  "evidence": "repository_manifest"
+ },
+ "fluid": {
+  "package": "@engie-group/fluid-design-system-react",
+  "version": "6.3.1",
+  "registry_repository": "https://github.com/FluidDesignSystem/fluid-design-system",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "boundless": {
+  "package": "boundless",
+  "version": "1.1.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "eds": {
+  "package": "@equinor/eds-core-react",
+  "version": "2.6.4",
+  "registry_repository": "https://github.com/equinor/design-system",
+  "registry_directory": "packages/eds-core-react",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/eds-core-react/package.json",
+  "manifest_url": "https://github.com/equinor/design-system/blob/18db32359d8bfcb83cc2a68953161705eee7f37a/packages/eds-core-react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "foundation": {
+  "package": "foundation-sites",
+  "version": "6.9.0",
+  "registry_repository": "git+https://github.com/foundation/foundation-sites.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "",
+  "evidence": "registry_repository"
+ },
+ "primer": {
+  "package": "@primer/css",
+  "version": "22.3.3",
+  "registry_repository": "git+https://github.com/primer/css.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/primer/css/blob/d0cdad70d6c936501e9f8520212e00d0c4589f69/package.json",
+  "evidence": "repository_manifest"
+ },
+ "pajamas-design-system": {
+  "package": "@gitlab/ui",
+  "version": "140.1.1",
+  "registry_repository": "git+https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com.git",
+  "registry_directory": "packages/gitlab-ui",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/gitlab-ui/package.json",
+  "manifest_url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/2b27c28963426decd50e75a7e6ab9c2cb5193917/packages/gitlab-ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "gov-uk-design-system": {
+  "package": "govuk-frontend",
+  "version": "6.6.0",
+  "registry_repository": "git+https://github.com/alphagov/govuk-frontend.git",
+  "registry_directory": "packages/govuk-frontend",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/govuk-frontend/package.json",
+  "manifest_url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/package.json",
+  "evidence": "repository_manifest"
+ },
+ "yoga": {
+  "package": "@gympass/yoga",
+  "version": "7.145.3",
+  "registry_repository": "git+https://github.com/gympass/yoga.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/yoga/package.json",
+  "manifest_url": "https://github.com/gympass/yoga/blob/c05f18d3c9640b9a21427dfbf69573aef2b1dd72/packages/yoga/package.json",
+  "evidence": "repository_manifest"
+ },
+ "hashicorp": {
+  "package": "@hashicorp/design-system-components",
+  "version": "7.1.0",
+  "registry_repository": "https://github.com/hashicorp/design-system.git",
+  "registry_directory": "packages/components",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/components/package.json",
+  "manifest_url": "https://github.com/hashicorp/design-system/blob/c154baed65efab69a9497fc0f06c99a25554247f/packages/components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "grommet": {
+  "package": "grommet",
+  "version": "2.58.0",
+  "registry_repository": "git+https://github.com/grommet/grommet.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/grommet/grommet/blob/2cc4284a8d826add870c16273b543e1452041547/package.json",
+  "evidence": "repository_manifest"
+ },
+ "carbon-design-system": {
+  "package": "@carbon/react",
+  "version": "1.120.0",
+  "registry_repository": "git+https://github.com/carbon-design-system/carbon.git",
+  "registry_directory": "packages/react",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react/package.json",
+  "manifest_url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/packages/react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "lion": {
+  "package": "@lion/ui",
+  "version": "0.27.0",
+  "registry_repository": "git+https://github.com/ing-bank/lion.git",
+  "registry_directory": "packages/ui",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/ui/package.json",
+  "manifest_url": "https://github.com/ing-bank/lion/blob/a71e90820e0a56de05b62399e81b035267145e2c/packages/ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "it-designers-italy": {
+  "package": "bootstrap-italia",
+  "version": "2.18.3",
+  "registry_repository": "git+https://github.com/italia/bootstrap-italia.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/italia/bootstrap-italia/blob/9b1a1c02700fb3efa808b040736c9e566a7a5c9c/package.json",
+  "evidence": "repository_manifest"
+ },
+ "pharos": {
+  "package": "@ithaka/pharos",
+  "version": "14.27.1",
+  "registry_repository": "git+https://github.com/ithaka/pharos.git",
+  "registry_directory": "packages/pharos",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/pharos/package.json",
+  "manifest_url": "https://github.com/ithaka/pharos/blob/6c5ba96b8eff49c2ef885c708c98e25e769e8e8d/packages/pharos/package.json",
+  "evidence": "repository_manifest"
+ },
+ "kickstartds": {
+  "package": "@kickstartds/core",
+  "version": "4.1.0",
+  "registry_repository": "git+https://github.com/kickstartDS/kickstartDS.git",
+  "registry_directory": "packages/components/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/components/core/package.json",
+  "manifest_url": "https://github.com/kickstartDS/kickstartDS/blob/3d7c59fcdb23fd65f9d09b856eb3cd3b47633341/packages/components/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "orbit": {
+  "package": "@kiwicom/orbit-components",
+  "version": "27.7.1-alpha.0",
+  "registry_repository": "https://github.com/kiwicom/orbit.git",
+  "registry_directory": "packages/orbit-components",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/orbit-components/package.json",
+  "manifest_url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "kolibri-public-ui": {
+  "package": "@public-ui/components",
+  "version": "4.5.0",
+  "registry_repository": "git+https://github.com/public-ui/kolibri.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/components/package.json",
+  "manifest_url": "https://github.com/public-ui/kolibri/blob/2fd1c21adf77ad239ad248fa34fe29c4dff209bf/packages/components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "basis-design-system": {
+  "package": "basis",
+  "version": "1.71.0",
+  "registry_repository": "git+https://github.com/LatitudeFinancialOSS/basis.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/LatitudeFinancialOSS/basis/blob/a6adc69b7200cadef0c57bbeff01a33cf21a48ac/package.json",
+  "evidence": "repository_manifest"
+ },
+ "lens": {
+  "package": "@loomhq/lens",
+  "version": "13.0.3",
+  "registry_repository": "git+https://github.com/loomhq/lens.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "mantine": {
+  "package": "@mantine/core",
+  "version": "9.8.0",
+  "registry_repository": "git+https://github.com/mantinedev/mantine.git",
+  "registry_directory": "packages/@mantine/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/@mantine/core/package.json",
+  "manifest_url": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/packages/%40mantine/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "protocol": {
+  "package": "@mozilla-protocol/core",
+  "version": "22.0.0",
+  "registry_repository": "git+https://github.com/mozilla/protocol.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "assets/package/package.json",
+  "manifest_url": "https://github.com/mozilla/protocol/blob/3e1047b7cf5e5e9919c058e2ed8904f97a005614/assets/package/package.json",
+  "evidence": "repository_manifest"
+ },
+ "newskit": {
+  "package": "newskit",
+  "version": "10.0.0",
+  "registry_repository": "https://github.com/newscorp-ghfb/newskit.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/newscorp-ghfb/NewsKit/blob/9cb5884f60625bfd45e450fee5e49fb1166ca566/package.json",
+  "evidence": "repository_manifest"
+ },
+ "nulogy-design-system": {
+  "package": "@nulogy/components",
+  "version": "20.0.1",
+  "registry_repository": "git+https://github.com/nulogy/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/nulogy/design-system/blob/9794c199d32794aea19845fcd999d888b2453ad5/package.json",
+  "evidence": "repository_manifest"
+ },
+ "blueprint": {
+  "package": "@blueprintjs/core",
+  "version": "6.23.0",
+  "registry_repository": "git@github.com:palantir/blueprint.git",
+  "registry_directory": "packages/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/palantir/blueprint/blob/cb7f7be93484393fe0ab2c63d8ff0134d46a38d9/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "graphite-design-system": {
+  "package": "@graphiteds/core",
+  "version": "1.9.28",
+  "registry_repository": "git+https://github.com/paqtcom/graphite-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/paqtcom/graphite-design-system/blob/5e9b637ec6632d84ac6bbf7cd8aaa0346b5ed770/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "studio": {
+  "package": "@patreon/studio",
+  "version": "13.0.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "patternfly": {
+  "package": "@patternfly/react-core",
+  "version": "6.7.0",
+  "registry_repository": "https://github.com/patternfly/patternfly-react.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react-core/package.json",
+  "manifest_url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "priceline-priceline-one-2": {
+  "package": "pcln-design-system",
+  "version": "6.29.0",
+  "registry_repository": "git+https://github.com/priceline/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/priceline/design-system/blob/3957274ab04a9f19221817f1124aa53708c64092/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "chameleon": {
+  "package": "pusher-chameleon",
+  "version": "1.4.6",
+  "registry_repository": "git+https://github.com/pusher/chameleon.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/pusher/chameleon/blob/5b5462bf9fab16f399bd55835a1b3fe92e145f2a/package.json",
+  "evidence": "repository_manifest"
+ },
+ "react95": {
+  "package": "@react95/core",
+  "version": "10.4.5",
+  "registry_repository": "git+https://github.com/React95/React95.git",
+  "registry_directory": "packages/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/React95/React95/blob/ee5e4ba7f755123c9761873efde9a3bb4f365f48/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "reshaped": {
+  "package": "reshaped",
+  "version": "4.3.0",
+  "registry_repository": "https://github.com/reshaped-ui/reshaped.git",
+  "registry_directory": "packages/reshaped",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/reshaped/package.json",
+  "manifest_url": "https://github.com/reshaped-ui/reshaped/blob/bca54dc0c0a6b5b0253c21e9a22a3d67c41e3ee3/packages/reshaped/package.json",
+  "evidence": "repository_manifest"
+ },
+ "tegel": {
+  "package": "@scania/tegel",
+  "version": "1.68.0",
+  "registry_repository": "git+https://github.com/scania-digital-design-system/tegel.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/scania-digital-design-system/tegel/blob/3247895a2caa376e1ebc7aa3d0ac1b921e3989cb/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "braid-design-system": {
+  "package": "braid-design-system",
+  "version": "34.11.1",
+  "registry_repository": "https://github.com/seek-oss/braid-design-system.git",
+  "registry_directory": "packages/braid-design-system",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/braid-design-system/package.json",
+  "manifest_url": "https://github.com/seek-oss/braid-design-system/blob/00afd8a6f0ad15b4b3f5e3d86bbfd8598c83d9be/packages/braid-design-system/package.json",
+  "evidence": "repository_manifest"
+ },
+ "seek-style-guide": {
+  "package": "seek-style-guide",
+  "version": "42.0.0",
+  "registry_repository": "git+https://github.com/seek-oss/seek-style-guide.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/seek-oss/seek-style-guide/blob/dc1c26e74ec991d6c2a8d5f2486b70592936beb3/package.json",
+  "evidence": "repository_manifest"
+ },
+ "evergreen": {
+  "package": "evergreen-ui",
+  "version": "7.1.9",
+  "registry_repository": "https://github.com/segmentio/evergreen.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/segmentio/evergreen/blob/9b774aee2d794f6cf2f73a054bd33066ca5898a9/package.json",
+  "evidence": "repository_manifest"
+ },
+ "semantic-ui": {
+  "package": "semantic-ui",
+  "version": "2.5.0",
+  "registry_repository": "git://github.com/Semantic-Org/Semantic-UI.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/Semantic-Org/Semantic-UI/blob/597843ab84d565cccfd8fd7719416350ae73e734/package.json",
+  "evidence": "repository_manifest"
+ },
+ "semi-design": {
+  "package": "@douyinfe/semi-ui",
+  "version": "2.105.0",
+  "registry_repository": "git+https://github.com/DouyinFE/semi-design.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/semi-ui/package.json",
+  "manifest_url": "https://github.com/DouyinFE/semi-design/blob/e3c6fc48163e92dcb81df4619fa44ab3cf7525ea/packages/semi-ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "intergalactic": {
+  "package": "@semcore/ui",
+  "version": "18.1.0",
+  "registry_repository": "git+https://github.com/semrush/intergalactic.git",
+  "registry_directory": "semcore/ui",
+  "registry_matches_repo": "yes",
+  "manifest_path": "semcore/ui/package.json",
+  "manifest_url": "https://github.com/semrush/intergalactic/blob/ab8775f9e206971482beb7e31be1e320f78fe8d2/semcore/ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "anvil": {
+  "package": "@servicetitan/anvil2",
+  "version": "3.19.1",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "polaris": {
+  "package": "@shopify/polaris",
+  "version": "13.9.5",
+  "registry_repository": "git+https://github.com/Shopify/polaris.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "polaris-react/package.json",
+  "manifest_url": "https://github.com/Shopify/polaris/blob/3f7954ae42fabf26d63cee68c23ceebfd7ef0972/polaris-react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "siemens-ix": {
+  "package": "@siemens/ix",
+  "version": "5.3.0",
+  "registry_repository": "git+https://github.com/siemens/ix.git",
+  "registry_directory": "packages/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/siemens/ix/blob/2b6d8b015cfdfb5532771564f04a87a220ee4a2f/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "skyscanner-backpack": {
+  "package": "@skyscanner/backpack-web",
+  "version": "43.19.0",
+  "registry_repository": "git+ssh://git@github.com/Skyscanner/backpack.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/backpack-web/package.json",
+  "manifest_url": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/package.json",
+  "evidence": "repository_manifest"
+ },
+ "sparebank-1-designsystem": {
+  "package": "@sb1/ffe-core-react",
+  "version": "102.0.14",
+  "registry_repository": "git+ssh://git@github.com/SpareBank1/designsystem.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/ffe-core-react/package.json",
+  "manifest_url": "https://github.com/SpareBank1/designsystem/blob/4be6c319bb0e6d5c8039fa225c801b0d7344004b/packages/ffe-core-react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "digital-nsw": {
+  "package": "nsw-design-system",
+  "version": "3.28.2",
+  "registry_repository": "git+https://github.com/NSWGTP/nsw-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/NSWGTP/nsw-design-system/blob/a0eb67151ba8bd4e1f101611e0c53abc80105c41/package.json",
+  "evidence": "repository_manifest"
+ },
+ "studyportals-styleguide": {
+  "package": "@studyportals/styles-components",
+  "version": "3.0.1",
+  "registry_repository": "git+https://github.com/studyportals/styles-components.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "transport-for-west-midlands": {
+  "package": "wmn-design-system",
+  "version": "2.4.0",
+  "registry_repository": "git+https://github.com/wmcadigital/wmn-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/wmcadigital/wmn-design-system/blob/fdffb94b3dee486918240b09e76c637262a11a16/package.json",
+  "evidence": "repository_manifest"
+ },
+ "u-s-web-design-system": {
+  "package": "@uswds/uswds",
+  "version": "3.14.0",
+  "registry_repository": "git+https://github.com/uswds/uswds.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/uswds/uswds/blob/029d6d792241b3b4107a630590a27ee951a152b5/package.json",
+  "evidence": "repository_manifest"
+ },
+ "ustyle": {
+  "package": "ustyle",
+  "version": "2.0.14",
+  "registry_repository": "git+https://github.com/uswitch/ustyle.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/uswitch/ustyle/blob/f0b1011a33fa6241cdc3eece9a7d7c9a577e7c3e/package.json",
+  "evidence": "repository_manifest"
+ },
+ "vtex-styleguide": {
+  "package": "@vtex/styleguide",
+  "version": "5.6.5",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "momentum-design-system": {
+  "package": "@momentum-ui/core",
+  "version": "19.16.1",
+  "registry_repository": "git+https://github.com/momentum-design/momentum-ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "core/package.json",
+  "manifest_url": "https://github.com/momentum-design/momentum-ui/blob/8202b795a02134512ee035ba17c55dbd28bff33b/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "welcome-ui": {
+  "package": "welcome-ui",
+  "version": "10.7.5",
+  "registry_repository": "git+https://github.com/WTTJ/welcome-ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "lib/package.json",
+  "manifest_url": "https://github.com/WTTJ/welcome-ui/blob/c49af3e0282ee228c3f2c16ecee67d21e41e00b9/lib/package.json",
+  "evidence": "repository_manifest"
+ },
+ "gel": {
+  "package": "@westpac/ui",
+  "version": "1.21.0",
+  "registry_repository": "git+https://github.com/WestpacGEL/GEL-next.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/ui/package.json",
+  "manifest_url": "https://github.com/WestpacGEL/GEL-next/blob/1ea229159fa5c42b647730e1dfe8447af9581ee4/packages/ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "ray": {
+  "package": "@wework/ray-core",
+  "version": "1.16.9",
+  "registry_repository": "git+https://github.com/wework/ray.git",
+  "registry_directory": "packages/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/wework/ray/blob/0cb5d6d55100f92567d7432f497eb4a431054665/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "workday-canvas": {
+  "package": "@workday/canvas-kit-react",
+  "version": "16.2.21",
+  "registry_repository": "git+https://github.com/Workday/canvas-kit.git",
+  "registry_directory": "modules/react",
+  "registry_matches_repo": "yes",
+  "manifest_path": "modules/react/package.json",
+  "manifest_url": "https://github.com/Workday/canvas-kit/blob/0bad6046e17e2103e5043f4fc758d03db6dfa394/modules/react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "designsystemet": {
+  "package": "@digdir/designsystemet-react",
+  "version": "1.24.0",
+  "registry_repository": "git+https://github.com/digdir/designsystemet.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react/package.json",
+  "manifest_url": "https://github.com/digdir/designsystemet/blob/c3e7cee486d1120b5ff32ee1168deeda6cf0a6fd/packages/react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "nordhealth": {
+  "package": "@nordhealth/components",
+  "version": "5.5.2",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "teamleader-ui": {
+  "package": "@teamleader/ui",
+  "version": "25.0.4",
+  "registry_repository": "git+https://github.com/teamleadercrm/ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/teamleadercrm/ui/blob/3fbdf35660ef18b161c9f4e7fe47dd5628864c06/package.json",
+  "evidence": "repository_manifest"
+ },
+ "monday-vibe": {
+  "package": "@vibe/core",
+  "version": "4.5.39",
+  "registry_repository": "git+https://github.com/mondaycom/vibe.git",
+  "registry_directory": "packages/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/mondaycom/vibe/blob/38d6c627eb94955ef910f0e63bd4494222477bc6/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "microsoft-fluent-2": {
+  "package": "@fluentui/react-components",
+  "version": "9.75.2",
+  "registry_repository": "git+https://github.com/microsoft/fluentui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react-components/react-components/package.json",
+  "manifest_url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "wikimedia-codex": {
+  "package": "@wikimedia/codex",
+  "version": "2.8.0",
+  "registry_repository": "https://gerrit.wikimedia.org/g/design/codex/",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "packages/codex/package.json",
+  "manifest_url": "https://github.com/wikimedia/design-codex/blob/fdd3c12b7b5d34a0123fd916e60183cbfaf92a99/packages/codex/package.json",
+  "evidence": "repository_manifest"
+ },
+ "salesforce-lightning-design-system": {
+  "package": "@salesforce-ux/design-system",
+  "version": "2.264.3",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "esri-calcite": {
+  "package": "@esri/calcite-components",
+  "version": "5.2.1",
+  "registry_repository": "git+https://github.com/Esri/calcite-design-system.git",
+  "registry_directory": "packages/components",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/components/package.json",
+  "manifest_url": "https://github.com/Esri/calcite-design-system/blob/dafdf3b3ac9c1bbbe7b687580f00edc4d4bfd289/packages/components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "rei-cedar": {
+  "package": "@rei/cedar",
+  "version": "17.1.0",
+  "registry_repository": "git+https://github.com/rei/rei-cedar.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/rei/rei-cedar/blob/cc345ce4c47714379e44aa55143d27846e051733/package.json",
+  "evidence": "repository_manifest"
+ },
+ "sumup-circuit-ui": {
+  "package": "@sumup-oss/circuit-ui",
+  "version": "12.6.0",
+  "registry_repository": "git+https://github.com/sumup-oss/circuit-ui.git",
+  "registry_directory": "packages/circuit-ui",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/circuit-ui/package.json",
+  "manifest_url": "https://github.com/sumup-oss/circuit-ui/blob/4def650d64958a2239038f89c5ba82b5e399294e/packages/circuit-ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "thumbtack-thumbprint": {
+  "package": "@thumbtack/thumbprint-react",
+  "version": "14.18.2",
+  "registry_repository": "git+https://github.com/thumbtack/thumbprint.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/thumbprint-react/package.json",
+  "manifest_url": "https://github.com/thumbtack/thumbprint/blob/349f3c6588ea1df8ea0eeea9a610f6a548fc7bcc/packages/thumbprint-react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "ontario-design-system": {
+  "package": "@ongov/ontario-design-system-component-library",
+  "version": "9.2.2",
+  "registry_repository": "git+https://github.com/ongov/ontario-design-system.git",
+  "registry_directory": "packages/ontario-design-system-component-library",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/ontario-design-system-component-library/package.json",
+  "manifest_url": "https://github.com/ongov/ontario-design-system/blob/5521461a964e4c1108707064707bde98834de6d6/packages/ontario-design-system-component-library/package.json",
+  "evidence": "repository_manifest"
+ },
+ "jetbrains-ring-ui": {
+  "package": "@jetbrains/ring-ui",
+  "version": "7.0.133",
+  "registry_repository": "git+ssh://git@github.com/JetBrains/ring-ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/JetBrains/ring-ui/blob/1abede03c86bea88dae3f76b51c05b49745eefa8/package.json",
+  "evidence": "repository_manifest"
+ },
+ "clarity-vmware": {
+  "package": "@clr/ui",
+  "version": "18.5.1",
+  "registry_repository": "git+https://github.com/vmware-clarity/ng-clarity.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "projects/ui/package.json",
+  "manifest_url": "https://github.com/vmware-clarity/ng-clarity/blob/b4569f56eecef5980d76bd7e23ff4be57f5e5b84/projects/ui/package.json",
+  "evidence": "repository_manifest"
+ },
+ "dropbox-scooter": {
+  "package": "scooter-css",
+  "version": "2.0.0",
+  "registry_repository": "git+https://github.com/dropbox/scooter.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/dropbox/scooter/blob/d906513485e560a7cf6de102f2b69af9ac220c7c/package.json",
+  "evidence": "repository_manifest"
+ },
+ "wunderui": {
+  "package": "@wunderui/react",
+  "version": "0.3.0",
+  "registry_repository": "git+https://github.com/wunder-ui/wunderui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "",
+  "evidence": "registry_repository"
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "package": "@designsystem-se/af",
+  "version": "41.0.0",
+  "registry_repository": "git+https://gitlab.com/arbetsformedlingen/designsystem/digi.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "libs/arbetsformedlingen/package/package.json",
+  "manifest_url": "https://gitlab.com/arbetsformedlingen/designsystem/digi/-/blob/21c88150a2ce32ffab0ed624eb78f9f7fd6c891c/libs/arbetsformedlingen/package/package.json",
+  "evidence": "repository_manifest"
+ },
+ "hedwig-design-system": {
+  "package": "@postenbring/hedwig-css",
+  "version": "4.6.1",
+  "registry_repository": "git+https://github.com/bring/hedwig-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/css/package.json",
+  "manifest_url": "https://github.com/bring/hedwig-design-system/blob/1ad7a92ff8b2c1807108f910dc75bf02002fa74b/packages/css/package.json",
+  "evidence": "repository_manifest"
+ },
+ "aegov-design-system": {
+  "package": "@aegov/design-system",
+  "version": "3.0.7",
+  "registry_repository": "git+https://github.com/TDRA-ae/aegov-dls.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/TDRA-ae/aegov-dls/blob/b413c0485d22a3258a3ec70c8246b79966c380f4/package.json",
+  "evidence": "repository_manifest"
+ },
+ "power-home-remodeling-playbook": {
+  "package": "playbook-ui",
+  "version": "18.3.0",
+  "registry_repository": "git+ssh://git@github.com/powerhome/playbook.git",
+  "registry_directory": "playbook",
+  "registry_matches_repo": "yes",
+  "manifest_path": "playbook/package.json",
+  "manifest_url": "https://github.com/powerhome/playbook/blob/e90a4f31e01e9b70df019a3c44478d18ed4fd112/playbook/package.json",
+  "evidence": "repository_manifest"
+ },
+ "altinn-components": {
+  "package": "@altinn/altinn-components",
+  "version": "0.79.2",
+  "registry_repository": "git+https://github.com/Altinn/altinn-components.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/Altinn/altinn-components/blob/be4971b43107925d8f95db88cc97860b645d37e5/package.json",
+  "evidence": "repository_manifest"
+ },
+ "brainly-style-guide-2": {
+  "package": "brainly-style-guide",
+  "version": "229.0.0",
+  "registry_repository": "git+https://github.com/brainly/style-guide.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/brainly/style-guide/blob/d214e0363773c26fa5b0037d0424a26ef5207055/package.json",
+  "evidence": "repository_manifest"
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "package": "@pluralsight/ps-design-system-core",
+  "version": "10.0.4",
+  "registry_repository": "git+https://github.com/pluralsight/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/pluralsight/design-system/blob/16091f970bf060e181dde8cb9180fab5a87b1320/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "portinari-ui-portinari-style": {
+  "package": "@portinari/style",
+  "version": "1.28.0",
+  "registry_repository": "git+https://github.com/portinariui/portinari-style.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "",
+  "evidence": "registry_repository"
+ },
+ "eos-design-system-eos-ds": {
+  "package": "eos-ds",
+  "version": "5.0.0",
+  "registry_repository": "git+ssh://git@gitlab.com/SUSE-UIUX/eos-ds-npm.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://gitlab.com/SUSE-UIUX/eos-ds-npm/-/blob/0dc99e070b43c5f79c34cd2737db0ae8526929cd/package.json",
+  "evidence": "repository_manifest"
+ },
+ "auth0-styleguide-react-components": {
+  "package": "@auth0/styleguide-react-components",
+  "version": "1.0.4",
+  "registry_repository": "https://github.com/auth0/styleguide/tree/master/packages/react-components",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react-components/package.json",
+  "manifest_url": "https://github.com/auth0/styleguide/blob/069e3f0df69b3ce4f60c9c23a30cb493f3dc69b4/packages/react-components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "wedges": {
+  "package": "@lemonsqueezy/wedges",
+  "version": "1.4.0",
+  "registry_repository": "git+https://github.com/lmsqueezy/wedges.git",
+  "registry_directory": "packages/wedges",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/wedges/package.json",
+  "manifest_url": "https://github.com/lmsqueezy/wedges/blob/3bbfc85a8213d768c90d4f3ba9d9775b8f7e66d7/packages/wedges/package.json",
+  "evidence": "repository_manifest"
+ },
+ "audi-ui-2": {
+  "package": "@audi/audi-ui",
+  "version": "1.0.0-alpha.2",
+  "registry_repository": "git://github.com/audi/audi-ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "alfa-feather-arui-feather": {
+  "package": "arui-feather",
+  "version": "19.2.2",
+  "registry_repository": "git+https://github.com/alfa-laboratory/arui-feather.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/alfa-laboratory/arui-feather/blob/d40f57bd56b9b8836fa84dfdf46913ba098c0724/package.json",
+  "evidence": "repository_manifest"
+ },
+ "foundation-design-system": {
+  "package": "@envato-foundation/foundation-design-system",
+  "version": "2.0.9",
+  "registry_repository": "git+https://github.com/envato/foundation-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "package": "@gouvfr/dsfr",
+  "version": "1.15.4",
+  "registry_repository": "git+ssh://git@github.com/GouvernementFR/dsfr.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/package.json",
+  "evidence": "repository_manifest"
+ },
+ "poncho": {
+  "package": "ar-poncho",
+  "version": "2.1.85",
+  "registry_repository": "git+https://github.com/argob/poncho.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/argob/poncho/blob/de6a86e643ff264b5206cb334787d519daf995d9/package.json",
+  "evidence": "repository_manifest"
+ },
+ "agora-design-system": {
+  "package": "@ama-pt/agora-design-system",
+  "version": "4.0.4",
+  "registry_repository": "https://gitlab.devops.ama.lan/design-system/agora-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "suomi-fi-design-system": {
+  "package": "suomifi-ui-components",
+  "version": "19.0.0",
+  "registry_repository": "git+https://github.com/vrk-kpa/suomifi-ui-components.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/vrk-kpa/suomifi-ui-components/blob/d2871589c46d538dedfaf6090e65d207fb3e5be4/package.json",
+  "evidence": "repository_manifest"
+ },
+ "gov-gr-design-system": {
+  "package": "@digigov/css",
+  "version": "2.7.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "gov-cz-design-system": {
+  "package": "@gov-design-system-ce/styles",
+  "version": "4.7.3",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "scottish-government-design-system": {
+  "package": "@scottish-government/design-system",
+  "version": "4.3.0",
+  "registry_repository": "git+https://github.com/scottish-government-design-system/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/scottish-government-design-system/design-system/blob/dd27eae5834acaa10cdede927c282bcb48566aea/package.json",
+  "evidence": "repository_manifest"
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "package": "@diia-inhouse/design-system",
+  "version": "5.32.4",
+  "registry_repository": "git+https://github.com/diia-open-source/be-pkg-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/diia-open-source/be-pkg-design-system/blob/d17f0b2a11da654d59efedb9c7c7ab31e21a6f8a/package.json",
+  "evidence": "repository_manifest"
+ },
+ "undp-design-system": {
+  "package": "@undp/design-system",
+  "version": "2.0.4",
+  "registry_repository": "git+https://github.com/undp/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/undp/design-system/blob/dd75b2c76b1526293ef12afc05aa8712c6a0c34b/package.json",
+  "evidence": "repository_manifest"
+ },
+ "unicef-design-system": {
+  "package": "@unicef/design-system",
+  "version": "0.1.0",
+  "registry_repository": "git+https://github.com/unicef/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/unicef/design-system/blob/6360bd9fa8d7fbd06fa829d5b96a0867e60d1900/package.json",
+  "evidence": "repository_manifest"
+ },
+ "wfp-design-system": {
+  "package": "@wfp/react",
+  "version": "1.22.6",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "gov-cy-unified-design-system": {
+  "package": "@gov-cy/govcy-frontend-renderer",
+  "version": "1.30.7",
+  "registry_repository": "git+https://github.com/gov-cy/govcy-frontend-renderer.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/gov-cy/govcy-frontend-renderer/blob/ff8eedf2e924568f0607369ef70ee959032f5e2e/package.json",
+  "evidence": "repository_manifest"
+ },
+ "nhs-uk-frontend-react-components": {
+  "package": "nhsuk-react-components",
+  "version": "6.0.1",
+  "registry_repository": "git+https://github.com/NHSDigital/nhsuk-react-components.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/NHSDigital/nhsuk-react-components/blob/f868e754eb94db22c5008b16fda36085c6b4f1e4/package.json",
+  "evidence": "repository_manifest"
+ },
+ "ons-design-system": {
+  "package": "@ons/design-system",
+  "version": "73.13.2",
+  "registry_repository": "git+https://github.com/ONSdigital/design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/ONSdigital/design-system/blob/358b7c997e2a27d04ff5a3e24869d604abcd309e/package.json",
+  "evidence": "repository_manifest"
+ },
+ "b-c-design-system-react-components": {
+  "package": "@bcgov/design-system-react-components",
+  "version": "0.9.1",
+  "registry_repository": "git+https://github.com/bcgov/design-system.git",
+  "registry_directory": "packages/react-components",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react-components/package.json",
+  "manifest_url": "https://github.com/bcgov/design-system/blob/f9de3ffc464c184658f87002b2e0da84dbb4c92e/packages/react-components/package.json",
+  "evidence": "repository_manifest"
+ },
+ "cod-design-system": {
+  "package": "cod-design-system",
+  "version": "3.0.0-alpha.14",
+  "registry_repository": "git+https://github.com/CityOfDetroit/COD-Design-System.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/CityOfDetroit/COD-Design-System/blob/54fcf40caf08be782f63bac16401eafb1dc1b0d5/package.json",
+  "evidence": "repository_manifest"
+ },
+ "design-system-amsterdam": {
+  "package": "@amsterdam/design-system-css",
+  "version": "4.5.0",
+  "registry_repository": "https://github.com/Amsterdam/design-system.git",
+  "registry_directory": "packages/css",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/css/package.json",
+  "manifest_url": "https://github.com/Amsterdam/design-system/blob/720f6f6047943826d78ccbe6df8981e894593548/packages/css/package.json",
+  "evidence": "repository_manifest"
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "package": "dap-design-system",
+  "version": "0.63.2",
+  "registry_repository": "git+https://ghes.idomsoft.hu/idom-green/dap-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "ucla-brand-design-system": {
+  "package": "ucla-design-systems",
+  "version": "2.4.3",
+  "registry_repository": "git+https://github.com/ucla/UCLA-Design-Systems.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/ucla/UCLA-Design-Systems/blob/fb76cea4db9635e2a540328f7a60cee73a63b4ef/package.json",
+  "evidence": "repository_manifest"
+ },
+ "dataviz-styleguide-unhcr": {
+  "package": "dataviz-styleguide",
+  "version": "0.13.0",
+  "registry_repository": "git+https://github.com/unhcr/dataviz-styleguide.git",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "package": "@ilo-org/react",
+  "version": "1.10.2",
+  "registry_repository": "git+https://github.com/international-labour-organization/designsystem.git",
+  "registry_directory": "packages/react",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/react/package.json",
+  "manifest_url": "https://github.com/international-labour-organization/designsystem/blob/05aec2495a3705758dcf65f9006c0743d49b668e/packages/react/package.json",
+  "evidence": "repository_manifest"
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "package": "@undataforum/tokens",
+  "version": "0.6.0",
+  "registry_repository": "https://github.com/UNDataForum/components/tree/master/packages/tokens",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "",
+  "evidence": "registry_repository"
+ },
+ "nys-design-system-nysds-components": {
+  "package": "@nysds/components",
+  "version": "1.23.2",
+  "registry_repository": "git+https://github.com/ITS-HCD/nysds.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/ITS-HCD/nysds/blob/e5f1a02e8f340e053736ed90636b244465eaf82f/package.json",
+  "evidence": "repository_manifest"
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "package": "nhsuk-frontend",
+  "version": "10.7.2",
+  "registry_repository": "git+https://github.com/nhsuk/nhsuk-frontend.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/nhsuk-frontend/package.json",
+  "manifest_url": "https://github.com/nhsuk/nhsuk-frontend/blob/0141fa405afee2a8ff96c75dcbe6e2b59fd740e7/packages/nhsuk-frontend/package.json",
+  "evidence": "repository_manifest"
+ },
+ "eufemia": {
+  "package": "@dnb/eufemia",
+  "version": "11.17.1",
+  "registry_repository": "git+https://github.com/dnbexperience/eufemia.git",
+  "registry_directory": "packages/dnb-eufemia",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/dnb-eufemia/package.json",
+  "manifest_url": "https://github.com/dnbexperience/eufemia/blob/24d02da933565aa08fa6ea0036e7ddc80eac0c36/packages/dnb-eufemia/package.json",
+  "evidence": "repository_manifest"
+ },
+ "green-design-system": {
+  "package": "@sebgroup/green-core",
+  "version": "3.35.1",
+  "registry_repository": "git+https://github.com/seb-oss/green.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "libs/core/package.json",
+  "manifest_url": "https://github.com/seb-oss/green/blob/2747403c378e39de3736223c46cbe8beb2bfc552/libs/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "salt-design-system": {
+  "package": "@salt-ds/core",
+  "version": "1.75.0",
+  "registry_repository": "git+https://github.com/jpmorganchase/salt-ds.git",
+  "registry_directory": "packages/core",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/core/package.json",
+  "manifest_url": "https://github.com/jpmorganchase/salt-ds/blob/e1e38ea4a21aa8ebeada4a68b71f499dd42ae84f/packages/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "swedbank-pay-design-guide": {
+  "package": "@swedbankpay/design-guide",
+  "version": "10.15.0",
+  "registry_repository": "git+https://github.com/swedbankpay/design.swedbankpay.com.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/SwedbankPay/design.swedbankpay.com/blob/bf4928f33357f2222e5251bbb68b78dd94185f11/package.json",
+  "evidence": "repository_manifest"
+ },
+ "taiga-ui": {
+  "package": "@taiga-ui/core",
+  "version": "5.32.0",
+  "registry_repository": "git+https://github.com/taiga-family/taiga-ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "projects/core/package.json",
+  "manifest_url": "https://github.com/taiga-family/taiga-ui/blob/b05ff82eace61051740c380a706d4df87823bb92/projects/core/package.json",
+  "evidence": "repository_manifest"
+ },
+ "plasma": {
+  "package": "@salutejs/plasma-ui",
+  "version": "1.354.0",
+  "registry_repository": "git+ssh://git@github.com/salute-developers/plasma.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "",
+  "evidence": "registry_repository"
+ },
+ "core-components": {
+  "package": "@alfalab/core-components",
+  "version": "50.41.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "packages/root/package.json",
+  "manifest_url": "https://github.com/core-ds/core-components/blob/3ff87638182b9642b8e571e3c2636946991c3f08/packages/root/package.json",
+  "evidence": "repository_manifest"
+ },
+ "vienna-ui": {
+  "package": "vienna-ui",
+  "version": "12.82.0",
+  "registry_repository": "git+https://github.com/Raiffeisen-DGTL/ViennaUI.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/Raiffeisen-DGTL/ViennaUI/blob/fc8324ca0b36be4536d3fb90ea46e0df0b6c9e4c/package.json",
+  "evidence": "repository_manifest"
+ },
+ "admiral-design-system": {
+  "package": "@admiral-ds/react-ui",
+  "version": "8.69.0",
+  "registry_repository": "git+https://github.com/AdmiralDS/react-ui.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "package.json",
+  "manifest_url": "https://github.com/AdmiralDS/react-ui/blob/5750b9abf67bf62c3db06291d1fb6f7c078585a4/package.json",
+  "evidence": "repository_manifest"
+ },
+ "revolut-ui-kit": {
+  "package": "@revolut/ui-kit",
+  "version": "15.0.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "sapphire-design-system": {
+  "package": "@danske/sapphire-react",
+  "version": "5.23.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "visa-product-design-system": {
+  "package": "@visa/nova-react",
+  "version": "3.1.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "coinbase-design-system": {
+  "package": "@coinbase/cds-web",
+  "version": "9.30.1",
+  "registry_repository": "git+ssh://git@github.com/coinbase/cds.git",
+  "registry_directory": "packages/web",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/web/package.json",
+  "manifest_url": "https://github.com/coinbase/cds/blob/fdb195e72ef55c0a34a48dfd8c70539b5ea9fb79/packages/web/package.json",
+  "evidence": "repository_manifest"
+ },
+ "porsche-design-system": {
+  "package": "@porsche-design-system/components-js",
+  "version": "4.10.1",
+  "registry_repository": "git+https://github.com/porsche-design-system/porsche-design-system.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "packages/components-js/projects/components-wrapper/package.json",
+  "manifest_url": "https://github.com/porsche-design-system/porsche-design-system/blob/d0890e9cd6ca8deca0f94e7d72dade17f66e5f57/packages/components-js/projects/components-wrapper/package.json",
+  "evidence": "repository_manifest"
+ },
+ "skoda-flow": {
+  "package": "@skodaflow/web-library",
+  "version": "8.5.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "seat-cupra-ui-kit": {
+  "package": "@cupra/ui-kit",
+  "version": "1.0.0",
+  "registry_repository": "git+https://github.com/seatcode/ds-ui.git",
+  "registry_directory": "packages/ui-kit",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ },
+ "lakefront": {
+  "package": "@toyota-research-institute/lakefront",
+  "version": "5.4.6",
+  "registry_repository": "git+https://github.com/ToyotaResearchInstitute/lakefront.git",
+  "registry_directory": "",
+  "registry_matches_repo": "yes",
+  "manifest_path": "",
+  "evidence": "registry_repository"
+ },
+ "michelin-design-system": {
+  "package": "@michelin/theme",
+  "version": "12.2.0",
+  "registry_repository": "",
+  "registry_directory": "",
+  "registry_matches_repo": "no",
+  "manifest_path": "",
+  "evidence": "registry_record_only"
+ }
+}

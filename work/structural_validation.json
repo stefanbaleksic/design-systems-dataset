@@ -1,0 +1,331 @@
+[
+ {
+  "group": "identity",
+  "check": "slug is unique",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "identity",
+  "check": "slug matches ^[a-z0-9-]+$",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "identity",
+  "check": "no two rows are identical apart from the slug",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "identity",
+  "check": "every duplicate_of names an existing primary row that is not itself a duplicate",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "identity",
+  "check": "every group of rows sharing URL, repository, package or organisation+name is resolved (marked duplicate or recorded as distinct)",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "fields",
+  "check": "required fields are filled (url may be empty only for an out-of-scope row whose notes say no documentation site was found)",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "fields",
+  "check": "integer fields parse as non-negative integers",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "fields",
+  "check": "numeric fields parse as non-negative numbers",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "fields",
+  "check": "date fields are ISO dates",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "fields",
+  "check": "URL fields start with http(s)://",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "fields",
+  "check": "categorical fields hold only allowed values",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "ranges",
+  "check": "release_same_day_share is within 0-1",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "ranges",
+  "check": "release_gap_median_days is within 0-730",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "ranges",
+  "check": "release_count_used does not exceed npm_versions_total",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "ranges",
+  "check": "component_count_package is within 0-500",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "ranges",
+  "check": "site page counts exist only for the two case studies",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "scope = out_of_scope exactly when in_scope = no",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "in-scope rows carry the scope of their batch",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "core rows are in scope, not duplicates, licence confirmed, mapping not rejected",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "license_status = conflict exactly when license_conflict = yes",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "open_source is not_checked unless the licence is confirmed or in conflict",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "a licence identifier is present only with a confirmed or conflicting statement",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "npm_mapping_verified and npm_mapping_evidence are empty exactly when there is no package",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "no npm mapping is left unverified",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "release_gap_eligible = yes exactly when release_count_used >= 10",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "release_automation_signal = signal_detected only with a recorded signal",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "release frequency is never recorded as an automation signal",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "consistency",
+  "check": "component_count_method and component_count_validity agree",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "invalid component counts have no value in component_count_package",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "automatic counts never enter the eligible component subset",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "eligible component counts: manual, medium/high confidence, >= 1, mapping evidenced",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "rejected package mappings keep no dependent values",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "out-of-scope rows are in no eligible subset",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "duplicate listings are in no eligible subset",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "eligible release rows have n >= 10 and a median",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "analytical",
+  "check": "licence-analysis rows have a confirmed, non-conflicting licence",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "evidence",
+  "check": "no evidence link uses the moving /latest tag of a registry",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "evidence",
+  "check": "repository file links are pinned to a 40-character commit",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "evidence",
+  "check": "no evidence link contains raw brackets",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "npm_first_publish <= npm_last_publish <= checked_on",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "repo_last_commit_date <= checked_on",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "release_window_start lies within the 730 days before checked_on",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "release_window_start is not before the first publish",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "checked_on is the single collection date for every row",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "review_date is set exactly for reviewed rows and is not before checked_on",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "dates",
+  "check": "every re-fetch named in evidence_refetched is dated on the review date",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ },
+ {
+  "group": "provenance",
+  "check": "no note says a review was made \"by hand\", \"manually\" or by a human",
+  "violations": 0,
+  "exceptions": [],
+  "note": ""
+ }
+]

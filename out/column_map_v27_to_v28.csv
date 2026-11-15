@@ -1,0 +1,101 @@
+v27_column,action,v28_column,note,v27_filled_rows
+organisation,kept,organisation,,323
+design_system,kept,design_system,"two Serbian annotations translated, one empty name filled",322
+url,kept,url,,322
+http_status_2026_11_14,merged,reachability; reachability_evidence,first HTTP probe,315
+github_links_found,split,source_repo_url; github_candidates_rejected,every candidate confirmed or rejected with a reason,79
+github_primary,verified,source_repo_url; source_repo_basis,kept only when confirmed public and linked to the system,112
+npm_package,kept,npm_package,,70
+npm_latest,recomputed,npm_latest_version,was filled for 61 of 70 packages,61
+npm_versions,recomputed,npm_versions_total,,53
+first_publish,recomputed,npm_first_publish,,53
+last_publish,recomputed,npm_last_publish,was filled for 31 of 70 packages,31
+days_since_last_publish,dropped,,derivable from npm_last_publish and checked_on,53
+versions_last_12m,redefined,release_count_used,"stable versions, 24 months",23
+median_gap_days,redefined,release_gap_median_days,"v27: all versions, all time; v28: stable versions, last 24 months",51
+source_page,recoded,source_list,two controlled values,323
+retrieved,merged,checked_on,same date in every row,323
+lang,dropped,,"HTML lang attribute; low analytic value, kept in v27",195
+category_heuristic,renamed,category; category_basis,"196 unverified labels and 51 ""open_source"" labels became unknown unless a domain rule applies",323
+exclude_reason,merged,row_notes,translated scope reason,16
+in_scope,recoded,in_scope,yes_stale_release became yes plus a note,323
+duplicate_flag,dropped,,empty in v27,0
+license_npm,merged,license,older copy of npm_license,60
+year_started_npm,dropped,,derivable from npm_first_publish,23
+kw_figma,merged,homepage_mentions_figma,,209
+kw_storybook,merged,homepage_mentions_storybook,,209
+kw_accessibility_statement,merged,homepage_mentions_accessibility,,209
+kw_wcag,merged,homepage_mentions_accessibility,,209
+kw_changelog,merged,homepage_mentions_changelog,,209
+kw_dark_mode,merged,homepage_mentions_dark_mode,,209
+kw_design_tokens,merged,homepage_mentions_design_tokens,,209
+kw_github_link,dropped,,superseded by source_repo_url,214
+components_proxy_npm_dirs,dropped,,directory-name heuristic superseded by component_count,23
+components_proxy_npm_version,dropped,,version is stated in component_count_note,23
+components_proxy_note,dropped,,,238
+figma_library_public,dropped,,"constant ""not_verified"" in v27",238
+frontend_hint_homepage,dropped,,"homepage technology heuristic, unvalidated",179
+frontend_hint_npm_peerdeps,recomputed,npm_peer_dependencies,now for all 70 packages,13
+components_auto_estimate,dropped,,"first automatic count, superseded by components_auto_v2",17
+components_auto_status,dropped,,,53
+github_last_commit,recomputed,repo_last_commit_date,,90
+github_read_status,merged,source_repo_url; github_candidates_rejected,,273
+components_manual_count,merged,component_count_package,used when no later manual count exists,4
+components_rule,moved,data dictionary,rule text is in the dictionary,53
+components_auto_v2,merged,component_count_package,used only when no manual count exists; labelled auto_uncalibrated,31
+components_auto_v2_status,merged,component_count_method,,53
+components_manual_status,merged,component_count_method,,4
+color_count_heuristic,dropped,,empty in v27,0
+token_count_heuristic,dropped,,empty in v27,0
+token_tiers_detected,dropped,,empty in v27,0
+font_primary_heuristic,dropped,,empty in v27,0
+font_license_heuristic,dropped,,empty in v27,0
+token_method,merged,token_count_method,,53
+color_count_css,merged,color_count,,53
+css_var_count,merged,css_custom_property_count,,53
+token_method_v2,merged,token_count_method,,53
+font_primary_v2,renamed,font_family_detected,,31
+font_license_v2,merged,font_license_class,used when v3 is empty,53
+font_evidence,dropped,,counts of font files in the tarball; kept in v27,53
+token_companion_package,merged,row_notes; token_count_method,,6
+token_companion_css_colors,merged,color_count; row_notes,,3
+token_companion_css_vars,merged,css_custom_property_count,,2
+token_js_theme_colors,merged,row_notes,regex count quoted next to the validated value,3
+token_js_theme_dims,dropped,,"dimension literal count for 4 rows, unvalidated",4
+token_method_v3,merged,token_count_method,,6
+validated_color_primitive,merged,color_count,,5
+validated_color_semantic,merged,row_notes,,3
+validated_method,merged,row_notes,,5
+validation_status,merged,token_count_confidence; row_notes,,5
+ui_kit_figma_link_homepage,merged,homepage_mentions_figma,,238
+ui_kit_sketch_link_homepage,dropped,,2 of 238 rows were yes; kept in v27,238
+storybook_on_homepage,merged,homepage_mentions_storybook,,238
+docs_link_on_homepage,renamed,homepage_mentions_docs,,238
+dark_mode_on_homepage,merged,homepage_mentions_dark_mode,,238
+ai_mention_homepage,renamed,homepage_mentions_ai,,238
+llms_txt,recoded,llms_txt,yes_verified -> yes; no_html_false_positive -> no,317
+accessibility_mention_homepage,merged,homepage_mentions_accessibility,,238
+homepage_scan_status,merged,reachability; reachability_evidence,second HTTP probe,317
+font_license_v3,merged,font_license_class,preferred over v2,31
+manual_component_count_v2,merged,component_count_package,preferred value,42
+manual_component_method_v2,translated,component_count_note,,44
+manual_count_confidence,recoded,component_count_confidence,visok/srednji/nizak -> high/medium/low,44
+npm_license,merged,license; license_source,,69
+npm_downloads_last_month,kept,npm_downloads_last_month,,70
+last_checked,renamed,checked_on,,323
+slug,kept,slug,three slugs corrected,322
+source_license,merged,license; license_status,,323
+source_license_evidence,replaced,license_evidence_url,free text replaced by a URL,323
+collection_method,moved,data dictionary / README,per-column sources are documented once,323
+unverified_items,replaced,verification_tier; *_status columns; row_notes,,323
+figma_community_status,recoded,figma_search_status,"""zvanicno"" is now search_official_profile_found",323
+figma_community_url,renamed,figma_search_url,,38
+figma_check_date,merged,checked_on,,70
+figma_check_method,moved,data dictionary,,70
+docs_components_documented,replaced,docs_component_docs,homepage summary replaced by repository evidence,70
+docs_changelog,replaced,docs_changelog,homepage summary replaced by repository evidence,70
+docs_live_examples_or_storybook,replaced,docs_storybook,homepage summary replaced by repository evidence,70
+docs_accessibility_guidance,replaced,docs_accessibility,homepage summary replaced by repository evidence,70
+docs_figma_on_homepage,replaced,docs_figma_link,"now the README, not the homepage",70
+docs_check_date,merged,checked_on,,70
+docs_check_note,replaced,docs_evidence_urls,,70

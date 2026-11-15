@@ -1,0 +1,1791 @@
+{
+ "AdmiralDS/react-ui": {
+  "repo": "AdmiralDS/react-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "5750b9abf67bf62c3db06291d1fb6f7c078585a4",
+  "n_files": 1321,
+  "head_commit_date": "2026-10-06",
+  "status": "ok"
+ },
+ "Altinn/altinn-components": {
+  "repo": "Altinn/altinn-components",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "be4971b43107925d8f95db88cc97860b645d37e5",
+  "n_files": 1541,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "Amsterdam/design-system": {
+  "repo": "Amsterdam/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "720f6f6047943826d78ccbe6df8981e894593548",
+  "n_files": 2112,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "CMSgov/design-system": {
+  "repo": "CMSgov/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "269a1abeb3159824800e134064db8a7b35821ccd",
+  "n_files": 6370,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "Chicago/design-cds-bootstrap": {
+  "repo": "Chicago/design-cds-bootstrap",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "5bc35ddfdb57a5efecf71c4a96405068045c8555",
+  "n_files": 940,
+  "head_commit_date": "2020-12-03",
+  "status": "ok"
+ },
+ "Chicago/design.chicago.gov": {
+  "repo": "Chicago/design.chicago.gov",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "a822ca05e2e3c90104d86238f631d6f0204432c3",
+  "n_files": 181,
+  "head_commit_date": "2026-07-20",
+  "status": "ok"
+ },
+ "CityOfBoston/311": {
+  "repo": "CityOfBoston/311",
+  "check_date": "2026-11-14",
+  "default_branch": "production",
+  "head_sha": "3bbe8e428feec9eb57523728e4da5689c7a90b7b",
+  "n_files": 318,
+  "head_commit_date": "2018-10-23",
+  "status": "ok"
+ },
+ "CityOfDetroit/COD-Design-System": {
+  "repo": "CityOfDetroit/COD-Design-System",
+  "check_date": "2026-11-14",
+  "default_branch": "dev",
+  "head_sha": "54fcf40caf08be782f63bac16401eafb1dc1b0d5",
+  "n_files": 1897,
+  "head_commit_date": "2026-07-21",
+  "status": "ok"
+ },
+ "CityOfNewYork/ACCESS-NYC-PATTERNS": {
+  "repo": "CityOfNewYork/ACCESS-NYC-PATTERNS",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "ee3661839da148b6e5f0ef25d2ce545db21c632a",
+  "n_files": 1647,
+  "head_commit_date": "2023-01-03",
+  "status": "ok"
+ },
+ "Dogfalo/materialize": {
+  "repo": "Dogfalo/materialize",
+  "check_date": "2026-11-14",
+  "default_branch": "v1-dev",
+  "head_sha": "824e78248b3de81e383445e76ffb04cc3264fe7d",
+  "n_files": 336,
+  "head_commit_date": "2020-06-01",
+  "status": "ok"
+ },
+ "DouyinFE/semi-design": {
+  "repo": "DouyinFE/semi-design",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "e3c6fc48163e92dcb81df4619fa44ab3cf7525ea",
+  "n_files": 4260,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "Esri/calcite-design-system": {
+  "repo": "Esri/calcite-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "dev",
+  "head_sha": "dafdf3b3ac9c1bbbe7b687580f00edc4d4bfd289",
+  "n_files": 8296,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "FluidDesignSystem/fluid-design-system": {
+  "repo": "FluidDesignSystem/fluid-design-system",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "GOVTNZ/govtnz-design-system": {
+  "repo": "GOVTNZ/govtnz-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "bab97714d1dce781e6921c789c2eb270061145f3",
+  "n_files": 1895,
+  "head_commit_date": "2022-09-07",
+  "status": "ok"
+ },
+ "GouvernementFR/dsfr": {
+  "repo": "GouvernementFR/dsfr",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "f18688f7292dc3c45322a1e203923291b18b7022",
+  "n_files": 4770,
+  "head_commit_date": "2026-10-12",
+  "status": "ok"
+ },
+ "ITS-HCD/nysds": {
+  "repo": "ITS-HCD/nysds",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "e5f1a02e8f340e053736ed90636b244465eaf82f",
+  "n_files": 866,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "ITS-HCD/nysds-fonts": {
+  "repo": "ITS-HCD/nysds-fonts",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "JetBrains/ring-ui": {
+  "repo": "JetBrains/ring-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "1abede03c86bea88dae3f76b51c05b49745eefa8",
+  "n_files": 1424,
+  "head_commit_date": "2026-10-30",
+  "status": "ok"
+ },
+ "Kajabi/sage-lib": {
+  "repo": "Kajabi/sage-lib",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "60cf4dc6a8a309c07a1d38f5ebc88851a6d0a47a",
+  "n_files": 1690,
+  "head_commit_date": "2026-10-29",
+  "status": "ok"
+ },
+ "LatitudeFinancialOSS/basis": {
+  "repo": "LatitudeFinancialOSS/basis",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "a6adc69b7200cadef0c57bbeff01a33cf21a48ac",
+  "n_files": 391,
+  "head_commit_date": "2021-10-21",
+  "status": "ok"
+ },
+ "NHS-digital-website/design-system": {
+  "repo": "NHS-digital-website/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "c008ea4422de8a9386fbef599ed4c3f8c1707bde",
+  "n_files": 414,
+  "head_commit_date": "2026-09-23",
+  "status": "ok"
+ },
+ "NHSDigital/nhsuk-react-components": {
+  "repo": "NHSDigital/nhsuk-react-components",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "f868e754eb94db22c5008b16fda36085c6b4f1e4",
+  "n_files": 391,
+  "head_commit_date": "2026-11-03",
+  "status": "ok"
+ },
+ "NSWGTP/nsw-design-system": {
+  "repo": "NSWGTP/nsw-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "a0eb67151ba8bd4e1f101611e0c53abc80105c41",
+  "n_files": 888,
+  "head_commit_date": "2026-11-06",
+  "status": "ok"
+ },
+ "ONSdigital/design-system": {
+  "repo": "ONSdigital/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "358b7c997e2a27d04ff5a3e24869d604abcd309e",
+  "n_files": 2177,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "Raiffeisen-DGTL/ViennaUI": {
+  "repo": "Raiffeisen-DGTL/ViennaUI",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "fc8324ca0b36be4536d3fb90ea46e0df0b6c9e4c",
+  "n_files": 1323,
+  "head_commit_date": "2025-09-08",
+  "status": "ok"
+ },
+ "React95/React95": {
+  "repo": "React95/React95",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "ee5e4ba7f755123c9761873efde9a3bb4f365f48",
+  "n_files": 6808,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "SAP/fundamental": {
+  "repo": "SAP/fundamental",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "a045fd97f39074144e92b2b171e638a2dbe01275",
+  "n_files": 236,
+  "head_commit_date": "2026-05-23",
+  "status": "ok"
+ },
+ "SAP/fundamental-ngx": {
+  "repo": "SAP/fundamental-ngx",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "35255acc6eef61d5115db31a94a93624dff36a23",
+  "n_files": 9063,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "SAP/fundamental-styles": {
+  "repo": "SAP/fundamental-styles",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "fcf3d35ed1af559e3e520bbed1a3307b1a55a1d1",
+  "n_files": 2014,
+  "head_commit_date": "2026-11-06",
+  "status": "ok"
+ },
+ "SUSE-UIUX/eos": {
+  "repo": "SUSE-UIUX/eos",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "Semantic-Org/Semantic-UI": {
+  "repo": "Semantic-Org/Semantic-UI",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "597843ab84d565cccfd8fd7719416350ae73e734",
+  "n_files": 707,
+  "head_commit_date": "2024-11-27",
+  "status": "ok"
+ },
+ "Shopify/polaris": {
+  "repo": "Shopify/polaris",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3f7954ae42fabf26d63cee68c23ceebfd7ef0972",
+  "n_files": 4655,
+  "head_commit_date": "2026-09-10",
+  "status": "ok"
+ },
+ "Skyscanner/backpack": {
+  "repo": "Skyscanner/backpack",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "2445895e69e4dcff1e2a09d6afb772faf6cb109a",
+  "n_files": 1911,
+  "head_commit_date": "2026-08-05",
+  "status": "ok"
+ },
+ "SpareBank1/designsystem": {
+  "repo": "SpareBank1/designsystem",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "4be6c319bb0e6d5c8039fa225c801b0d7344004b",
+  "n_files": 62072,
+  "head_commit_date": "2026-11-09",
+  "status": "ok"
+ },
+ "StackExchange/Stacks": {
+  "repo": "StackExchange/Stacks",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "58415679bd4ed40c8eb2d353f510dbe7c405808e",
+  "n_files": 11700,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "SwedbankPay/design.swedbankpay.com": {
+  "repo": "SwedbankPay/design.swedbankpay.com",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "bf4928f33357f2222e5251bbb68b78dd94185f11",
+  "n_files": 1921,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "TDRA-ae/aegov-dls": {
+  "repo": "TDRA-ae/aegov-dls",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "b413c0485d22a3258a3ec70c8246b79966c380f4",
+  "n_files": 84,
+  "head_commit_date": "2026-06-02",
+  "status": "ok"
+ },
+ "ToyotaResearchInstitute/lakefront": {
+  "repo": "ToyotaResearchInstitute/lakefront",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "6f8937e374edc93c7b1f5d6b21ca13c85a5f99de",
+  "n_files": 598,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "UNDataForum/components": {
+  "repo": "UNDataForum/components",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "64e3b32f3a88cd9880bf029990ee3321ded59237",
+  "n_files": 131,
+  "head_commit_date": "2021-06-01",
+  "status": "ok"
+ },
+ "WICG/import-maps": {
+  "repo": "WICG/import-maps",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "682519a6aa72366b9042b21c32448ba8adbc0952",
+  "n_files": 9,
+  "head_commit_date": "2025-02-26",
+  "status": "ok"
+ },
+ "WTTJ/welcome-ui": {
+  "repo": "WTTJ/welcome-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "c49af3e0282ee228c3f2c16ecee67d21e41e00b9",
+  "n_files": 999,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "WestpacGEL/GEL-next": {
+  "repo": "WestpacGEL/GEL-next",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "1ea229159fa5c42b647730e1dfe8447af9581ee4",
+  "n_files": 4344,
+  "head_commit_date": "2026-10-23",
+  "status": "ok"
+ },
+ "Workday/canvas-kit": {
+  "repo": "Workday/canvas-kit",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "0bad6046e17e2103e5043f4fc758d03db6dfa394",
+  "n_files": 2401,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "adeo/mozaic-design-system": {
+  "repo": "adeo/mozaic-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "276fb7794ea4925d61bcbaa67838f1ddabff40f5",
+  "n_files": 6560,
+  "head_commit_date": "2026-06-18",
+  "status": "ok"
+ },
+ "adeo/mozaic-styles": {
+  "repo": "adeo/mozaic-styles",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "adobe/react-spectrum": {
+  "repo": "adobe/react-spectrum",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "360e35170568dfc99a2baaa78e6b7bdd36458d91",
+  "n_files": 10201,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "agriculturegovau/agds-next": {
+  "repo": "agriculturegovau/agds-next",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "07dd5a6087362d6cca2caf25d02d5ecb576e523d",
+  "n_files": 1854,
+  "head_commit_date": "2026-10-23",
+  "status": "ok"
+ },
+ "agriculturegovau/agds-starter-kit": {
+  "repo": "agriculturegovau/agds-starter-kit",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "2f9016c1fd7a6492f228e8f718f84964011c2493",
+  "n_files": 39,
+  "head_commit_date": "2023-12-01",
+  "status": "ok"
+ },
+ "alfa-laboratory/arui-feather": {
+  "repo": "alfa-laboratory/arui-feather",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "d40f57bd56b9b8836fa84dfdf46913ba098c0724",
+  "n_files": 10612,
+  "head_commit_date": "2021-12-13",
+  "status": "ok"
+ },
+ "alphagov/govuk-design-system": {
+  "repo": "alphagov/govuk-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "5f31aa7e06a2d9324e6fd4289eeaf815c4a00d46",
+  "n_files": 791,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "alphagov/govuk-frontend": {
+  "repo": "alphagov/govuk-frontend",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "a11bd3316363ab4702fcef81d6ce06a947c464ef",
+  "n_files": 1054,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "ant-design/ant-design": {
+  "repo": "ant-design/ant-design",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "a2e2de7dcedcbe8b00189aa710e7249686ae9484",
+  "n_files": 5069,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "appearhere/bloom": {
+  "repo": "appearhere/bloom",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "32bcc74fd58d4260d561b11e05643cdf37b01bf8",
+  "n_files": 612,
+  "head_commit_date": "2025-03-04",
+  "status": "ok"
+ },
+ "argob/poncho": {
+  "repo": "argob/poncho",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "de6a86e643ff264b5206cb334787d519daf995d9",
+  "n_files": 719,
+  "head_commit_date": "2026-10-27",
+  "status": "ok"
+ },
+ "arielsalminen/vue-design-system": {
+  "repo": "arielsalminen/vue-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "38c4c43613029bddec43fb79316ab582197496ce",
+  "n_files": 113,
+  "head_commit_date": "2023-01-24",
+  "status": "ok"
+ },
+ "audi/audi-ui": {
+  "repo": "audi/audi-ui",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "auth0/styleguide": {
+  "repo": "auth0/styleguide",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "069e3f0df69b3ce4f60c9c23a30cb493f3dc69b4",
+  "n_files": 402,
+  "head_commit_date": "2026-01-14",
+  "status": "ok"
+ },
+ "autoguru-au/overdrive": {
+  "repo": "autoguru-au/overdrive",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "98325f7984b4f074ae161284f0c4ec4444d069b3",
+  "n_files": 822,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "aws-amplify/amplify-ui": {
+  "repo": "aws-amplify/amplify-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "07a1df5262ce3c2ec79a22244c582ff38fdb8e6f",
+  "n_files": 5485,
+  "head_commit_date": "2026-11-06",
+  "status": "ok"
+ },
+ "bcgov/design-system": {
+  "repo": "bcgov/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "f9de3ffc464c184658f87002b2e0da84dbb4c92e",
+  "n_files": 700,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "bcgov/design-system-web-components": {
+  "repo": "bcgov/design-system-web-components",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "ef15c45e107e764d14c496a1419bca1d9cc7fe01",
+  "n_files": 226,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "brainly/style-guide": {
+  "repo": "brainly/style-guide",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "d214e0363773c26fa5b0037d0424a26ef5207055",
+  "n_files": 1254,
+  "head_commit_date": "2026-10-23",
+  "status": "ok"
+ },
+ "bring/hedwig-design-system": {
+  "repo": "bring/hedwig-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "1ad7a92ff8b2c1807108f910dc75bf02002fa74b",
+  "n_files": 688,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "buildit/gravity-particles": {
+  "repo": "buildit/gravity-particles",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "1c7880ae09b944ed02a927fde04c0afc02fdabcf",
+  "n_files": 58,
+  "head_commit_date": "2020-08-05",
+  "status": "ok"
+ },
+ "buildit/gravity-ui-web": {
+  "repo": "buildit/gravity-ui-web",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "e12e12fac5860adfdee3f6dc350d642a557a6d06",
+  "n_files": 527,
+  "head_commit_date": "2020-08-21",
+  "status": "ok"
+ },
+ "buzzfeed/solid": {
+  "repo": "buzzfeed/solid",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "78eaa0f8ce28946706d775204690fb298321a4da",
+  "n_files": 119,
+  "head_commit_date": "2019-09-05",
+  "status": "ok"
+ },
+ "canonical/vanilla-framework": {
+  "repo": "canonical/vanilla-framework",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "6ea29364d07c5105a29efc090ee3bdcbd81764dd",
+  "n_files": 1310,
+  "head_commit_date": "2026-11-09",
+  "status": "ok"
+ },
+ "carbon-design-system/carbon": {
+  "repo": "carbon-design-system/carbon",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef",
+  "n_files": 10928,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "carbon-design-system/carbon-website": {
+  "repo": "carbon-design-system/carbon-website",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "5e9cd1da43c32d3d3b991dc947b427f674da61a8",
+  "n_files": 2903,
+  "head_commit_date": "2026-09-30",
+  "status": "ok"
+ },
+ "catho/quantum": {
+  "repo": "catho/quantum",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "690cffd4916efd930016864fca3ac37db16a1313",
+  "n_files": 580,
+  "head_commit_date": "2026-05-28",
+  "status": "ok"
+ },
+ "centrica-engineering/nucleus-docs": {
+  "repo": "centrica-engineering/nucleus-docs",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "b961a4c9483a42372b5b34965520b22d98a318c8",
+  "n_files": 630,
+  "head_commit_date": "2026-08-13",
+  "status": "ok"
+ },
+ "cfpb/design-system": {
+  "repo": "cfpb/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "992b6c938dbbbafbb3f6ca70e160dfac4fe38cc6",
+  "n_files": 3024,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "chakra-ui/chakra-ui": {
+  "repo": "chakra-ui/chakra-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "4d3fda5dfd956188786a641ba47ec49dbe7dce93",
+  "n_files": 3922,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "cloudflare/cf-ui": {
+  "repo": "cloudflare/cf-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "39c9a7247314286afe7a7202c8717c5c8e981ed5",
+  "n_files": 758,
+  "head_commit_date": "2017-09-25",
+  "status": "ok"
+ },
+ "cloudscape-design/components": {
+  "repo": "cloudscape-design/components",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "6bbfd94e89387d9988fec7a2920d48fbb00035b2",
+  "n_files": 4159,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "coinbase/cds": {
+  "repo": "coinbase/cds",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "fdb195e72ef55c0a34a48dfd8c70539b5ea9fb79",
+  "n_files": 21654,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "contentful/forma-36": {
+  "repo": "contentful/forma-36",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "1e2d62187e3ba68c4904e642c0a6001869aebac6",
+  "n_files": 1932,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "core-ds/core-components": {
+  "repo": "core-ds/core-components",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "3ff87638182b9642b8e571e3c2636946991c3f08",
+  "n_files": 5976,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "cure53/DOMPurify": {
+  "repo": "cure53/DOMPurify",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "027a09f844af3bdc7b5d21f9a97b69635b7c2dfc",
+  "n_files": 118,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "designsystemau/blog-site": {
+  "repo": "designsystemau/blog-site",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "cf86d07cf8575015596deecfaa5c57743ad253a5",
+  "n_files": 51,
+  "head_commit_date": "2021-09-21",
+  "status": "ok"
+ },
+ "designsystemau/gold-design-system": {
+  "repo": "designsystemau/gold-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3b34f6acf6c0a6250f67f5c31e0f2d4ff0ea9b5a",
+  "n_files": 515,
+  "head_commit_date": "2021-09-22",
+  "status": "ok"
+ },
+ "designsystemau/showcase": {
+  "repo": "designsystemau/showcase",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "f51b1f008a45bc503192909d5366dbe9d34defc9",
+  "n_files": 3,
+  "head_commit_date": "2021-08-19",
+  "status": "ok"
+ },
+ "digdir/designsystemet": {
+  "repo": "digdir/designsystemet",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "c3e7cee486d1120b5ff32ee1168deeda6cf0a6fd",
+  "n_files": 1883,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "digitalnsw/nsw-design-system": {
+  "repo": "digitalnsw/nsw-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "a0eb67151ba8bd4e1f101611e0c53abc80105c41",
+  "n_files": 888,
+  "head_commit_date": "2026-11-06",
+  "status": "ok"
+ },
+ "diia-open-source/be-pkg-design-system": {
+  "repo": "diia-open-source/be-pkg-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "d17f0b2a11da654d59efedb9c7c7ab31e21a6f8a",
+  "n_files": 295,
+  "head_commit_date": "2026-11-05",
+  "status": "ok"
+ },
+ "dnbexperience/eufemia": {
+  "repo": "dnbexperience/eufemia",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "24d02da933565aa08fa6ea0036e7ddc80eac0c36",
+  "n_files": 9834,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "dropbox/scooter": {
+  "repo": "dropbox/scooter",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "d906513485e560a7cf6de102f2b69af9ac220c7c",
+  "n_files": 99,
+  "head_commit_date": "2018-06-22",
+  "status": "ok"
+ },
+ "eBay/evo-web": {
+  "repo": "eBay/evo-web",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "c3f892b4880a1d969708f8d3781d54e143a0e298",
+  "n_files": 20270,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "en/free-pro-team": {
+  "repo": "en/free-pro-team",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "envato/foundation-design-system": {
+  "repo": "envato/foundation-design-system",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "equinor/design-system": {
+  "repo": "equinor/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "18db32359d8bfcb83cc2a68953161705eee7f37a",
+  "n_files": 3472,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "facebook/regenerator": {
+  "repo": "facebook/regenerator",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "cb755fd82c648cbc5307a5a2d61cdd598e698fc4",
+  "n_files": 71,
+  "head_commit_date": "2023-12-15",
+  "status": "ok"
+ },
+ "foundation/foundation-sites": {
+  "repo": "foundation/foundation-sites",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "199661d950f0be216ab5c6263dd272e3afdac8bf",
+  "n_files": 660,
+  "head_commit_date": "2026-11-06",
+  "status": "ok"
+ },
+ "gctools-outilsgc/aurora-design-system": {
+  "repo": "gctools-outilsgc/aurora-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "3a6e02bb7b8efe2d13d2789cfe3476931985b3c5",
+  "n_files": 18,
+  "head_commit_date": "2019-06-13",
+  "status": "ok"
+ },
+ "gitlab:SUSE-UIUX/eos-ds-npm": {
+  "repo": "gitlab:SUSE-UIUX/eos-ds-npm",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "0dc99e070b43c5f79c34cd2737db0ae8526929cd",
+  "n_files": 210,
+  "head_commit_date": "2021-11-10",
+  "status": "ok"
+ },
+ "gitlab:arbetsformedlingen/designsystem/digi": {
+  "repo": "gitlab:arbetsformedlingen/designsystem/digi",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "21c88150a2ce32ffab0ed624eb78f9f7fd6c891c",
+  "n_files": 1860,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "gitlab:gitlab-org/gitlab-services/design.gitlab.com": {
+  "repo": "gitlab:gitlab-org/gitlab-services/design.gitlab.com",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "2b27c28963426decd50e75a7e6ab9c2cb5193917",
+  "n_files": 3431,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "google/safevalues": {
+  "repo": "google/safevalues",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "840efbf02b59b7ecce9abebec0a12789ed13373f",
+  "n_files": 147,
+  "head_commit_date": "2026-10-12",
+  "status": "ok"
+ },
+ "gov-cy/govcy-frontend-renderer": {
+  "repo": "gov-cy/govcy-frontend-renderer",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "ff8eedf2e924568f0607369ef70ee959032f5e2e",
+  "n_files": 75,
+  "head_commit_date": "2026-11-02",
+  "status": "ok"
+ },
+ "grommet/grommet": {
+  "repo": "grommet/grommet",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "2cc4284a8d826add870c16273b543e1452041547",
+  "n_files": 1567,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "grommet/grommet-starter-existing-app": {
+  "repo": "grommet/grommet-starter-existing-app",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "37607e8e4a80565cad8fa3458a4b290cda314a51",
+  "n_files": 13,
+  "head_commit_date": "2022-12-20",
+  "status": "ok"
+ },
+ "grommet/grommet-starter-new-app": {
+  "repo": "grommet/grommet-starter-new-app",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "c75a49e668946904c7147f363a710827cc3a134b",
+  "n_files": 11,
+  "head_commit_date": "2024-10-01",
+  "status": "ok"
+ },
+ "gympass/yoga": {
+  "repo": "gympass/yoga",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "c05f18d3c9640b9a21427dfbf69573aef2b1dd72",
+  "n_files": 1699,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "hashicorp/design-system": {
+  "repo": "hashicorp/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "c154baed65efab69a9497fc0f06c99a25554247f",
+  "n_files": 11851,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "heroku/design-systems": {
+  "repo": "heroku/design-systems",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "heroku/malibu": {
+  "repo": "heroku/malibu",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "https://gitlab.com/arbetsformedlingen/designsystem/digi": {
+  "repo": "https://gitlab.com/arbetsformedlingen/designsystem/digi",
+  "check_date": "2026-11-14",
+  "status": "not_a_repo_path"
+ },
+ "ing-bank/lion": {
+  "repo": "ing-bank/lion",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "a71e90820e0a56de05b62399e81b035267145e2c",
+  "n_files": 2247,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "international-labour-organization/designsystem": {
+  "repo": "international-labour-organization/designsystem",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "05aec2495a3705758dcf65f9006c0743d49b668e",
+  "n_files": 1287,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "italia/bootstrap-italia": {
+  "repo": "italia/bootstrap-italia",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "9b1a1c02700fb3efa808b040736c9e566a7a5c9c",
+  "n_files": 1043,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "italia/designers.italia.it": {
+  "repo": "italia/designers.italia.it",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "96ae06936dad41ccecbb38911a118a264a717dae",
+  "n_files": 2317,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "italia/feedback.designers.italia.it": {
+  "repo": "italia/feedback.designers.italia.it",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "079412671bdedb628e6f3b20ba97e705c503a2e3",
+  "n_files": 7,
+  "head_commit_date": "2024-05-21",
+  "status": "ok"
+ },
+ "ithaka/pharos": {
+  "repo": "ithaka/pharos",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "6c5ba96b8eff49c2ef885c708c98e25e769e8e8d",
+  "n_files": 970,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "jpmorganchase/salt-ds": {
+  "repo": "jpmorganchase/salt-ds",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "e1e38ea4a21aa8ebeada4a68b71f499dd42ae84f",
+  "n_files": 6480,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "kickstartDS/kickstartDS": {
+  "repo": "kickstartDS/kickstartDS",
+  "check_date": "2026-11-14",
+  "default_branch": "next",
+  "head_sha": "3d7c59fcdb23fd65f9d09b856eb3cd3b47633341",
+  "n_files": 702,
+  "head_commit_date": "2025-07-21",
+  "status": "ok"
+ },
+ "kiwicom/orbit": {
+  "repo": "kiwicom/orbit",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "126c4060f5897f88dec3c7c96f54675f6bf1af4d",
+  "n_files": 7466,
+  "head_commit_date": "2026-01-23",
+  "status": "ok"
+ },
+ "lmsqueezy/wedges": {
+  "repo": "lmsqueezy/wedges",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3bbfc85a8213d768c90d4f3ba9d9775b8f7e66d7",
+  "n_files": 352,
+  "head_commit_date": "2025-12-12",
+  "status": "ok"
+ },
+ "loomhq/lens": {
+  "repo": "loomhq/lens",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "mailchimp/content-style-guide": {
+  "repo": "mailchimp/content-style-guide",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "c369d8287c21446e86c35dddac6fbd4fdb97b863",
+  "n_files": 21,
+  "head_commit_date": "2022-05-04",
+  "status": "ok"
+ },
+ "mantinedev/mantine": {
+  "repo": "mantinedev/mantine",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+  "n_files": 7200,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "microsoft/fluentui": {
+  "repo": "microsoft/fluentui",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+  "n_files": 20148,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "momentum-design/momentum-ui": {
+  "repo": "momentum-design/momentum-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "8202b795a02134512ee035ba17c55dbd28bff33b",
+  "n_files": 9011,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "mondaycom/vibe": {
+  "repo": "mondaycom/vibe",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "38d6c627eb94955ef910f0e63bd4494222477bc6",
+  "n_files": 3387,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "mongodb/leafygreen-ui": {
+  "repo": "mongodb/leafygreen-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "be0774c73ce70d359d112f3be7790c9ed0dce4a6",
+  "n_files": 4163,
+  "head_commit_date": "2026-10-15",
+  "status": "ok"
+ },
+ "mozilla/protocol": {
+  "repo": "mozilla/protocol",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3e1047b7cf5e5e9919c058e2ed8904f97a005614",
+  "n_files": 453,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "necolas/normalize.css": {
+  "repo": "necolas/normalize.css",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "fc091cce1534909334c1911709a39c22d406977b",
+  "n_files": 12,
+  "head_commit_date": "2018-11-04",
+  "status": "ok"
+ },
+ "newscorp-ghfb/NewsKit": {
+  "repo": "newscorp-ghfb/NewsKit",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "9cb5884f60625bfd45e450fee5e49fb1166ca566",
+  "n_files": 3173,
+  "head_commit_date": "2026-09-02",
+  "status": "ok"
+ },
+ "newscorp-ghfb/newskit": {
+  "repo": "newscorp-ghfb/newskit",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "9cb5884f60625bfd45e450fee5e49fb1166ca566",
+  "n_files": 3173,
+  "head_commit_date": "2026-09-02",
+  "status": "ok"
+ },
+ "nhsuk/nhsuk-frontend": {
+  "repo": "nhsuk/nhsuk-frontend",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "0141fa405afee2a8ff96c75dcbe6e2b59fd740e7",
+  "n_files": 1719,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "ni/design-system": {
+  "repo": "ni/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "ba802556d92191e97671fd1bd8f00e7a1ed68136",
+  "n_files": 1031,
+  "head_commit_date": "2020-10-12",
+  "status": "ok"
+ },
+ "nib-group/design-system": {
+  "repo": "nib-group/design-system",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "nl-design-system": {
+  "repo": "nl-design-system",
+  "check_date": "2026-11-14",
+  "status": "not_a_repo_path"
+ },
+ "nl-design-system/amsterdam": {
+  "repo": "nl-design-system/amsterdam",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "74275dc6bc64e05eab783e4a10c491a06674ab49",
+  "n_files": 1,
+  "head_commit_date": "2023-04-24",
+  "status": "ok"
+ },
+ "nl-design-system/denhaag": {
+  "repo": "nl-design-system/denhaag",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "4a2af61fe867f7f187c01403ac197cfd40bcb90d",
+  "n_files": 1263,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "nl-design-system/lux": {
+  "repo": "nl-design-system/lux",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "4475a6dd001a3241779ae1340c73ae6ee86e86ce",
+  "n_files": 1824,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "nl-design-system/rijkshuisstijl-community": {
+  "repo": "nl-design-system/rijkshuisstijl-community",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3414d125e1ae9829622e92b9d5dfd76c13e23f21",
+  "n_files": 1955,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "nl-design-system/rotterdam": {
+  "repo": "nl-design-system/rotterdam",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "a492c3e1630ceab766bb02b47617be013a95348d",
+  "n_files": 855,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "nl-design-system/rvo": {
+  "repo": "nl-design-system/rvo",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "8a4ae9ad4048f379f6ec5e8fef5fc8ce31d2017d",
+  "n_files": 3274,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "nl-design-system/tilburg": {
+  "repo": "nl-design-system/tilburg",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "58f11ed6cace8a4b4f460ae632275acd2948dd3e",
+  "n_files": 1035,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "nl-design-system/utrecht": {
+  "repo": "nl-design-system/utrecht",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "4deae95ff93e0849bbb931dbb22437eed617ce6f",
+  "n_files": 4077,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "nordhealth-central/design-system": {
+  "repo": "nordhealth-central/design-system",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "nordhealth/nord-design-system": {
+  "repo": "nordhealth/nord-design-system",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "nulogy/design-system": {
+  "repo": "nulogy/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "9794c199d32794aea19845fcd999d888b2453ad5",
+  "n_files": 520,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "ongov/ontario-design-system": {
+  "repo": "ongov/ontario-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "5521461a964e4c1108707064707bde98834de6d6",
+  "n_files": 1960,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "ontario-lrc/ontario-design-system-component-library": {
+  "repo": "ontario-lrc/ontario-design-system-component-library",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "30fc379340014be70bac6c9dec93da3d74a5862f",
+  "n_files": 2806,
+  "head_commit_date": "2024-08-29",
+  "status": "ok"
+ },
+ "orgs/mantinedev": {
+  "repo": "orgs/mantinedev",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "orgs/patternfly": {
+  "repo": "orgs/patternfly",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "pacocoursey/next-themes": {
+  "repo": "pacocoursey/next-themes",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "a7eeabc39cfb37d74ea3d82eac674d0e1851b1cb",
+  "n_files": 66,
+  "head_commit_date": "2025-05-30",
+  "status": "ok"
+ },
+ "palantir/blueprint": {
+  "repo": "palantir/blueprint",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "cb7f7be93484393fe0ab2c63d8ff0134d46a38d9",
+  "n_files": 4217,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "paqtcom/graphite-design-system": {
+  "repo": "paqtcom/graphite-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "5e9b637ec6632d84ac6bbf7cd8aaa0346b5ed770",
+  "n_files": 242,
+  "head_commit_date": "2025-03-24",
+  "status": "ok"
+ },
+ "patternfly/patternfly": {
+  "repo": "patternfly/patternfly",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3a1f4f5431c14fa9cdbd7bc3630104a08182cc3c",
+  "n_files": 40956,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "patternfly/patternfly-react": {
+  "repo": "patternfly/patternfly-react",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "75b6b802bd91ee4bd622bfb0d7986747a2c36110",
+  "n_files": 3428,
+  "head_commit_date": "2026-11-02",
+  "status": "ok"
+ },
+ "pluralsight/design-system": {
+  "repo": "pluralsight/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "16091f970bf060e181dde8cb9180fab5a87b1320",
+  "n_files": 1841,
+  "head_commit_date": "2023-01-19",
+  "status": "ok"
+ },
+ "pluralsight/pando": {
+  "repo": "pluralsight/pando",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "porsche-design-system/porsche-design-system": {
+  "repo": "porsche-design-system/porsche-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "d0890e9cd6ca8deca0f94e7d72dade17f66e5f57",
+  "n_files": 8383,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "portinariui/portinari-style": {
+  "repo": "portinariui/portinari-style",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "bd762f965f19ff2c327fbb9ee0973922d9a84d92",
+  "n_files": 389,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "powerhome/playbook": {
+  "repo": "powerhome/playbook",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "e90a4f31e01e9b70df019a3c44478d18ed4fd112",
+  "n_files": 5705,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "priceline/design-system": {
+  "repo": "priceline/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "3957274ab04a9f19221817f1124aa53708c64092",
+  "n_files": 1178,
+  "head_commit_date": "2026-05-06",
+  "status": "ok"
+ },
+ "priceline/design-system-sketch": {
+  "repo": "priceline/design-system-sketch",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "97b2b322c3176bc163e1ab3e03229c99636a7510",
+  "n_files": 151,
+  "head_commit_date": "2018-02-22",
+  "status": "ok"
+ },
+ "primer/css": {
+  "repo": "primer/css",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "d0cdad70d6c936501e9f8520212e00d0c4589f69",
+  "n_files": 292,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "public-ui/kolibri": {
+  "repo": "public-ui/kolibri",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "2fd1c21adf77ad239ad248fa34fe29c4dff209bf",
+  "n_files": 2825,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "public-ui/template-theme": {
+  "repo": "public-ui/template-theme",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "db075feec8966530c1d12099cb5af494294a3344",
+  "n_files": 167,
+  "head_commit_date": "2026-04-04",
+  "status": "ok"
+ },
+ "pusher/chameleon": {
+  "repo": "pusher/chameleon",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "5b5462bf9fab16f399bd55835a1b3fe92e145f2a",
+  "n_files": 120,
+  "head_commit_date": "2020-06-01",
+  "status": "ok"
+ },
+ "radix-ui/themes": {
+  "repo": "radix-ui/themes",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "1faff10ac26ae17f09944d418c6949b93fc6b566",
+  "n_files": 668,
+  "head_commit_date": "2026-04-11",
+  "status": "ok"
+ },
+ "rei/rei-cedar": {
+  "repo": "rei/rei-cedar",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "cc345ce4c47714379e44aa55143d27846e051733",
+  "n_files": 857,
+  "head_commit_date": "2026-09-29",
+  "status": "ok"
+ },
+ "repos/newscorp-ghfb": {
+  "repo": "repos/newscorp-ghfb",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "reshaped-ui/reshaped": {
+  "repo": "reshaped-ui/reshaped",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "bca54dc0c0a6b5b0253c21e9a22a3d67c41e3ee3",
+  "n_files": 769,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "salesforce-ux/design-system": {
+  "repo": "salesforce-ux/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2",
+  "n_files": 1837,
+  "head_commit_date": "2026-06-02",
+  "status": "ok"
+ },
+ "salute-developers/plasma": {
+  "repo": "salute-developers/plasma",
+  "check_date": "2026-11-14",
+  "default_branch": "dev",
+  "head_sha": "10934a92d279f2c95f5ea2dec2e6c51a53969526",
+  "n_files": 56286,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "samthurman/ca90a195e9d1925b53630bb904d194ce": {
+  "repo": "samthurman/ca90a195e9d1925b53630bb904d194ce",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "scania-digital-design-system/tegel": {
+  "repo": "scania-digital-design-system/tegel",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "3247895a2caa376e1ebc7aa3d0ac1b921e3989cb",
+  "n_files": 3270,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "scottish-government-design-system/design-system": {
+  "repo": "scottish-government-design-system/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "dd27eae5834acaa10cdede927c282bcb48566aea",
+  "n_files": 515,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "scottish-government/design-system": {
+  "repo": "scottish-government/design-system",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "seatcode/ds-ui": {
+  "repo": "seatcode/ds-ui",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "seb-oss/green": {
+  "repo": "seb-oss/green",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "2747403c378e39de3736223c46cbe8beb2bfc552",
+  "n_files": 3938,
+  "head_commit_date": "2026-02-23",
+  "status": "ok"
+ },
+ "seek-oss/braid-design-system": {
+  "repo": "seek-oss/braid-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "00afd8a6f0ad15b4b3f5e3d86bbfd8598c83d9be",
+  "n_files": 1355,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "seek-oss/seek-style-guide": {
+  "repo": "seek-oss/seek-style-guide",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "dc1c26e74ec991d6c2a8d5f2486b70592936beb3",
+  "n_files": 446,
+  "head_commit_date": "2020-08-07",
+  "status": "ok"
+ },
+ "segmentio/evergreen": {
+  "repo": "segmentio/evergreen",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "9b774aee2d794f6cf2f73a054bd33066ca5898a9",
+  "n_files": 1290,
+  "head_commit_date": "2025-06-11",
+  "status": "ok"
+ },
+ "semrush/intergalactic": {
+  "repo": "semrush/intergalactic",
+  "check_date": "2026-11-14",
+  "default_branch": "release/v18",
+  "head_sha": "ab8775f9e206971482beb7e31be1e320f78fe8d2",
+  "n_files": 13419,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "servicetitan/hammer": {
+  "repo": "servicetitan/hammer",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "siemens/ix": {
+  "repo": "siemens/ix",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "2b6d8b015cfdfb5532771564f04a87a220ee4a2f",
+  "n_files": 6096,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "sindresorhus/grunt-sass": {
+  "repo": "sindresorhus/grunt-sass",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "c781e8a1eb26a03d0f0aed8df73e9c276a6c34ad",
+  "n_files": 20,
+  "head_commit_date": "2026-09-19",
+  "status": "ok"
+ },
+ "studyportals/styles-components": {
+  "repo": "studyportals/styles-components",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "sumup-oss/circuit-ui": {
+  "repo": "sumup-oss/circuit-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "4def650d64958a2239038f89c5ba82b5e399294e",
+  "n_files": 2618,
+  "head_commit_date": "2026-11-14",
+  "status": "ok"
+ },
+ "taiga-family/taiga-ui": {
+  "repo": "taiga-family/taiga-ui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "b05ff82eace61051740c380a706d4df87823bb92",
+  "n_files": 6272,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "teamleadercrm/ui": {
+  "repo": "teamleadercrm/ui",
+  "check_date": "2026-11-14",
+  "default_branch": "next-release",
+  "head_sha": "3fbdf35660ef18b161c9f4e7fe47dd5628864c06",
+  "n_files": 629,
+  "head_commit_date": "2024-02-01",
+  "status": "ok"
+ },
+ "thumbtack/thumbprint": {
+  "repo": "thumbtack/thumbprint",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "349f3c6588ea1df8ea0eeea9a610f6a548fc7bcc",
+  "n_files": 1109,
+  "head_commit_date": "2024-09-16",
+  "status": "ok"
+ },
+ "twbs/bootstrap": {
+  "repo": "twbs/bootstrap",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "da71a1044296e82b047419f16a90ee0d6aa23886",
+  "n_files": 998,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "ucla/UCLA-Design-Systems": {
+  "repo": "ucla/UCLA-Design-Systems",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "fb76cea4db9635e2a540328f7a60cee73a63b4ef",
+  "n_files": 787,
+  "head_commit_date": "2026-07-09",
+  "status": "ok"
+ },
+ "undp/design-system": {
+  "repo": "undp/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "dd75b2c76b1526293ef12afc05aa8712c6a0c34b",
+  "n_files": 969,
+  "head_commit_date": "2026-10-30",
+  "status": "ok"
+ },
+ "unhcr/dataviz-styleguide": {
+  "repo": "unhcr/dataviz-styleguide",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "unicef/design-system": {
+  "repo": "unicef/design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "6360bd9fa8d7fbd06fa829d5b96a0867e60d1900",
+  "n_files": 58,
+  "head_commit_date": "2020-12-15",
+  "status": "ok"
+ },
+ "user-attachments/assets": {
+  "repo": "user-attachments/assets",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "users/AnnaTas77": {
+  "repo": "users/AnnaTas77",
+  "check_date": "2026-11-14",
+  "status": "not_readable",
+  "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "uswds/uswds": {
+  "repo": "uswds/uswds",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "029d6d792241b3b4107a630590a27ee951a152b5",
+  "n_files": 1645,
+  "head_commit_date": "2026-10-09",
+  "status": "ok"
+ },
+ "uswitch/ustyle": {
+  "repo": "uswitch/ustyle",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "f0b1011a33fa6241cdc3eece9a7d7c9a577e7c3e",
+  "n_files": 468,
+  "head_commit_date": "2022-09-14",
+  "status": "ok"
+ },
+ "visa/nova-react": {
+  "repo": "visa/nova-react",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "28de0ba59209d383d51d0fd383029b011fbe5448",
+  "n_files": 1535,
+  "head_commit_date": "2026-03-25",
+  "status": "ok"
+ },
+ "vmware-clarity/ng-clarity": {
+  "repo": "vmware-clarity/ng-clarity",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "b4569f56eecef5980d76bd7e23ff4be57f5e5b84",
+  "n_files": 12814,
+  "head_commit_date": "2026-11-13",
+  "status": "ok"
+ },
+ "vmware/clarity": {
+  "repo": "vmware/clarity",
+  "check_date": "2026-11-14",
+  "default_branch": "next",
+  "head_sha": "95c353e0545fb3cc58a6af1fd5852b830fc26e89",
+  "n_files": 2555,
+  "head_commit_date": "2022-05-05",
+  "status": "ok"
+ },
+ "vrk-kpa/suomifi-design-system": {
+  "repo": "vrk-kpa/suomifi-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "e25458a459430265f71a2374b05522ae2b2aa1c4",
+  "n_files": 221,
+  "head_commit_date": "2026-10-08",
+  "status": "ok"
+ },
+ "vrk-kpa/suomifi-ui-components": {
+  "repo": "vrk-kpa/suomifi-ui-components",
+  "check_date": "2026-11-14",
+  "default_branch": "develop",
+  "head_sha": "d2871589c46d538dedfaf6090e65d207fb3e5be4",
+  "n_files": 543,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "websemantics/awesome-ant-design": {
+  "repo": "websemantics/awesome-ant-design",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "7afce368a9a5b871f3f0dc9e8bef71a821f2841b",
+  "n_files": 3,
+  "head_commit_date": "2025-07-29",
+  "status": "ok"
+ },
+ "wework/ray": {
+  "repo": "wework/ray",
+  "check_date": "2026-11-14",
+  "default_branch": "master",
+  "head_sha": "0cb5d6d55100f92567d7432f497eb4a431054665",
+  "n_files": 483,
+  "head_commit_date": "2021-08-24",
+  "status": "ok"
+ },
+ "wikimedia/design-codex": {
+  "repo": "wikimedia/design-codex",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "fdd3c12b7b5d34a0123fd916e60183cbfaf92a99",
+  "n_files": 1304,
+  "head_commit_date": "2026-11-12",
+  "status": "ok"
+ },
+ "wmcadigital/wmn-design-system": {
+  "repo": "wmcadigital/wmn-design-system",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "fdffb94b3dee486918240b09e76c637262a11a16",
+  "n_files": 759,
+  "head_commit_date": "2026-06-01",
+  "status": "ok"
+ },
+ "wonderflow-bv/wanda": {
+  "repo": "wonderflow-bv/wanda",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "1377634c4eab36a2c78e83cf86fc6c0a38361b6d",
+  "n_files": 1472,
+  "head_commit_date": "2026-11-11",
+  "status": "ok"
+ },
+ "wunder-ui/wunderui": {
+  "repo": "wunder-ui/wunderui",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "57259119c43a131074b06f0be7efe86a874f3025",
+  "n_files": 224,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ },
+ "zendeskgarden/react-components": {
+  "repo": "zendeskgarden/react-components",
+  "check_date": "2026-11-14",
+  "default_branch": "main",
+  "head_sha": "2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+  "n_files": 1186,
+  "head_commit_date": "2026-11-10",
+  "status": "ok"
+ }
+}

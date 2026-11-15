@@ -1,0 +1,2255 @@
+{
+ "mozaic-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "spectrum": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "auro": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "altinn-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "ant-design": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "at-uikit": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "bloom": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "human-interface-guidelines": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "arbetsformedlingen-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "calcite": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "artsy-palette": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "atlassian-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "audi-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "agriculture-design-system-agds": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "health-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "gold-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "overdrive": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "wordpress-com-design-handbook": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "cloudscape-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "amplify-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "backbase-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "flame-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "barnardos-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "global-experience-language-gel": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "skyline": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "biings-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "uai-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "brainly-style-guide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "design": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "bold-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "brighte-spark-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nucleus-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "arc": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "gravity": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "solid-style-guide": {
+  "conflict": "yes",
+  "detail": "ISC (npm: https://registry.npmjs.org/bf-solid/latest) vs MIT (repo: https://github.com/buzzfeed/solid/blob/78eaa0f8ce28946706d775204690fb298321a4da/LICENSE.md) vs MIT (tarball: https://registry.npmjs.org/bf-solid/-/bf-solid-2.11.2.tgz#package/LICENSE.md)",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ],
+  "values": [
+   "ISC",
+   "MIT"
+  ]
+ },
+ "vanilla-framework": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "quantum": {
+  "conflict": "yes",
+  "detail": "MIT (npm: https://registry.npmjs.org/@catho/quantum/latest) vs GPL-3.0 (repo: https://github.com/catho/quantum/blob/690cffd4916efd930016864fca3ac37db16a1313/LICENSE)",
+  "sources": [
+   "npm",
+   "repo"
+  ],
+  "values": [
+   "GPL-3.0",
+   "MIT"
+  ]
+ },
+ "zen": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "chakra-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "fleet": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "cf-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "cfpb-design-manual": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "forma-36": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "kaizen": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "druids": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "design-system-vitamin": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "decentraland-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "e-trade": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "comet": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "drylus": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "design-guidelines": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "barista": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "ebay-playbook": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "skin": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "elastic-ui-framework": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nova": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "fluid": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "boundless": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "eds": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "brand-estonia": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "glu": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "frontier": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "origami": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "finastra-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "photon-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "latitude": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "foundation": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "foyer-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "futurelearn-pattern-library": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "edison-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "predix-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "primer": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "pajamas-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "asphalt": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "goldman-sachs-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "goodbarber-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "material-2": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "gov-uk-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "aurora-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "canada-ca-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "workbench": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "yoga": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "halstack-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pulse": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "hashicorp": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "help-scout-style-guide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "helsinki-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "heroki-design": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "grommet": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "canvas-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "uniform": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "carbon-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "ibm-design-language": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "rivet": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "infor-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "lion": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "snacks": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "instructure-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pebble-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "it-designers-italy": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "jetbrains-web-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pharos": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "pie": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "sage": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "kickstartds": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "orbit": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "kolibri-public-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "kontur": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "basis-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "lexicon": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "line-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "duet": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "rizzo": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "lens": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "manual": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "group-paradigm": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mailchimp-content-styleguide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "mailchimp-pattern-library": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mailchimp-patterns": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mantine": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "mapbox-base": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "marvel-styleguide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "materialize-css": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "swarm-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "liquid": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "cnvs": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "fluent": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mixpanel-ds": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mongodb-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "monzo-tone-of-voice": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "morningstar-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "protocol": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "acorn": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "digital-design-guide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "feelix": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nasa-web-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "fuse": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "radius": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "neurodiversity-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "new-york-state-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "newskit": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "service-manual": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mesh-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nord-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "tractie": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nulogy-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "opattern": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "alta-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "redwood": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "blueprint": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "graphite-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "studio": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "patternfly": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "bolt-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pega-cosmos": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "gestalt": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pivotal-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pluralsight-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "priceline-priceline-one": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "priceline-priceline-one-2": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "chameleon": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "quicken-loans-spark-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "radix-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "rambler": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "ratio": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "react95": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "patternfly-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "cedar": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "rendition": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "reshaped": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "royal-canins-design-language": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "luna": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "lightning-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "tizen-circularui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "fiori": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "fiori-fundamentals": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "sap-openui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "tegel": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "scania-digital-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "braid-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "seek-style-guide": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "evergreen": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "semantic-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "semi-design": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "intergalactic": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "servicenow-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "anvil": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "polaris": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "siemens-ix": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "singapore-government-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "pandaui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "intelligence-community-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "sky-toolkit": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "skyscanner-backpack": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "skyscanner-backpack-2": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "sparebank-1-designsystem": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "seeds": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "stacks": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "starbucks-style-guide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "digital-nsw": {
+  "conflict": "yes",
+  "detail": "ISC (npm: https://registry.npmjs.org/nsw-design-system/latest) vs MIT (repo: https://github.com/NSWGTP/nsw-design-system/blob/a0eb67151ba8bd4e1f101611e0c53abc80105c41/LICENSE) vs MIT (tarball: https://registry.npmjs.org/nsw-design-system/-/nsw-design-system-3.28.2.tgz#package/LICENSE)",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ],
+  "values": [
+   "ISC",
+   "MIT"
+  ]
+ },
+ "studyportals-styleguide": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "circuitui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "teambition-clarity-design": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mistica": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "thumbprint": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "portinari-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "transport-for-west-midlands": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nachos": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "paste": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "u-s-web-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "base-web": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "cms-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "uspto-ui-design-library": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "astro": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "usa-jobs-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "ustyle": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "geist": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "vimeo-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "clarity-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "volvo": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "vtex-styleguide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "vue-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "washington-post-design-system-wpds": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "momentum-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "welcome-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "gel": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "ray": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "wise-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "lost-my-name-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "wonderbly-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "wanda-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "workday-canvas": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "yelp-styleguide": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "garden": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "designsystemet": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "nordhealth": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "tarball"
+  ]
+ },
+ "teamleader-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "monday-vibe": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "microsoft-fluent-2": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "wikimedia-codex": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "salesforce-lightning-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "esri-calcite": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "rei-cedar": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "sumup-circuit-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "thumbtack-thumbprint": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "ontario-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "jetbrains-ring-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "clarity-vmware": {
+  "conflict": "yes",
+  "detail": "MIT (npm: https://registry.npmjs.org/@clr/ui/latest) vs OFL-1.1 (repo: https://github.com/vmware-clarity/ng-clarity/blob/b4569f56eecef5980d76bd7e23ff4be57f5e5b84/LICENSE)",
+  "sources": [
+   "npm",
+   "repo"
+  ],
+  "values": [
+   "MIT",
+   "OFL-1.1"
+  ]
+ },
+ "dropbox-scooter": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "wunderui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "hedwig-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "aegov-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "power-home-remodeling-playbook": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "altinn-components": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "brainly-style-guide-2": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "portinari-ui-portinari-style": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "eos-design-system-eos-ds": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "auth0-styleguide-react-components": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "wedges": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "audi-ui-2": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "alfa-feather-arui-feather": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "foundation-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "digital-agency-design-system-dads": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "gov-br-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "poncho": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "nl-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "styleguide-der-bundesregierung": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "kern-ux-designsystem": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "agora-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "government-of-ireland-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "suomi-fi-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "gov-gr-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "gov-cz-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "scottish-government-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "australian-government-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "mayflower": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "guia-de-estilos-y-plantillas": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "utrecht-design-system-wip": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "conflict": "yes",
+  "detail": "MIT (npm: https://registry.npmjs.org/@diia-inhouse/design-system/latest) vs EUPL-1.2 (repo: https://github.com/diia-open-source/be-pkg-design-system/blob/d17f0b2a11da654d59efedb9c7c7ab31e21a6f8a/LICENCE.md) vs EUPL-1.2 (tarball: https://registry.npmjs.org/@diia-inhouse/design-system/-/design-system-5.32.4.tgz#package/LICENCE.md)",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ],
+  "values": [
+   "EUPL-1.2",
+   "MIT"
+  ]
+ },
+ "undp-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "unicef-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "wfp-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "tarball"
+  ]
+ },
+ "who-data-design-language": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "the-loop-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "europa-component-library-ecl": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "hse-design-system-service-manual": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "gov-cy-unified-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nhs-uk-frontend-react-components": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "ons-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "b-c-design-system-react-components": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "city-of-chicago-chicago-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "cod-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "design-system-amsterdam": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "city-of-toronto-web-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "web-pattern-library": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "queensland-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "red-cross-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "aon-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nedbank-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "california-web-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "ucla-brand-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "dataviz-styleguide-unhcr": {
+  "conflict": "yes",
+  "detail": "MIT (npm: https://registry.npmjs.org/dataviz-styleguide/latest) vs BSD-3-Clause (tarball: https://registry.npmjs.org/dataviz-styleguide/-/dataviz-styleguide-0.13.0.tgz#package/LICENSE)",
+  "sources": [
+   "npm",
+   "tarball"
+  ],
+  "values": [
+   "BSD-3-Clause",
+   "MIT"
+  ]
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "nyc-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nys-design-system-nysds-components": {
+  "conflict": "yes",
+  "detail": "MIT (npm: https://registry.npmjs.org/@nysds/components/latest) vs CC0-1.0 (repo: https://github.com/ITS-HCD/nysds/blob/e5f1a02e8f340e053736ed90636b244465eaf82f/LICENSE.md) vs CC0-1.0 (tarball: https://registry.npmjs.org/@nysds/components/-/components-1.23.2.tgz#package/LICENSE.md)",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ],
+  "values": [
+   "CC0-1.0",
+   "MIT"
+  ]
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "basel-stadt-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "eufemia": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "green-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "salt-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "swedbank-pay-design-guide": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "bank-of-canada-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "taiga-ui": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "plasma": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo",
+   "tarball"
+  ]
+ },
+ "core-components": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "repo"
+  ]
+ },
+ "vienna-ui": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "admiral-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "revolut-ui-kit": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "sapphire-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "tarball"
+  ]
+ },
+ "galatea": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "visa-product-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "coinbase-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "repo"
+  ]
+ },
+ "porsche-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "repo",
+   "tarball"
+  ]
+ },
+ "skoda-flow": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "seat-cupra-ui-kit": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "volvo-experience-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ },
+ "lakefront": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": [
+   "npm"
+  ]
+ },
+ "michelin-design-system": {
+  "conflict": "no",
+  "detail": "",
+  "sources": [
+   "npm",
+   "tarball"
+  ]
+ },
+ "renault-design-system": {
+  "conflict": "not_checked",
+  "detail": "",
+  "sources": []
+ }
+}

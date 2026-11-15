@@ -1,0 +1,860 @@
+{
+ "@admiral-ds/react-ui": {
+  "downloads": 2082,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@admiral-ds/react-ui"
+ },
+ "@adobe/react-spectrum": {
+  "downloads": 8130017,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@adobe/react-spectrum"
+ },
+ "@aegov/design-system": {
+  "downloads": 13941,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@aegov/design-system"
+ },
+ "@alfalab/core-components": {
+  "downloads": 38125,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@alfalab/core-components"
+ },
+ "@altinn/altinn-components": {
+  "downloads": 7328,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@altinn/altinn-components"
+ },
+ "@ama-pt/agora-design-system": {
+  "downloads": 5484,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@ama-pt/agora-design-system"
+ },
+ "@amsterdam/design-system-css": {
+  "downloads": 22041,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@amsterdam/design-system-css"
+ },
+ "@appearhere/bloom": {
+  "downloads": 1739,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@appearhere/bloom"
+ },
+ "@audi/audi-ui": {
+  "downloads": 854,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@audi/audi-ui"
+ },
+ "@auth0/styleguide-react-components": {
+  "downloads": 50,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@auth0/styleguide-react-components"
+ },
+ "@autoguru/overdrive": {
+  "downloads": 2489,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@autoguru/overdrive"
+ },
+ "@bcgov/design-system-react-components": {
+  "downloads": 17618,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@bcgov/design-system-react-components"
+ },
+ "@blueprintjs/core": {
+  "downloads": 1482639,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@blueprintjs/core"
+ },
+ "@carbon/react": {
+  "downloads": 693789,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@carbon/react"
+ },
+ "@catho/quantum": {
+  "downloads": 1659,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@catho/quantum"
+ },
+ "@cfpb/cfpb-design-system": {
+  "downloads": 3037,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@cfpb/cfpb-design-system"
+ },
+ "@chakra-ui/react": {
+  "downloads": 8116529,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@chakra-ui/react"
+ },
+ "@cloudscape-design/components": {
+  "downloads": 711368,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@cloudscape-design/components"
+ },
+ "@clr/ui": {
+  "downloads": 118793,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@clr/ui"
+ },
+ "@coinbase/cds-web": {
+  "downloads": 21864,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@coinbase/cds-web"
+ },
+ "@contentful/f36-components": {
+  "downloads": 1434591,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@contentful/f36-components"
+ },
+ "@cupra/ui-kit": {
+  "downloads": 6360,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@cupra/ui-kit"
+ },
+ "@danske/sapphire-react": {
+  "downloads": 1094,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@danske/sapphire-react"
+ },
+ "@datadog/druids": {
+  "downloads": 6143,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@datadog/druids"
+ },
+ "@designsystem-se/af": {
+  "downloads": 3566,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@designsystem-se/af"
+ },
+ "@digdir/designsystemet-react": {
+  "downloads": 72777,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@digdir/designsystemet-react"
+ },
+ "@digigov/css": {
+  "downloads": 4348,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@digigov/css"
+ },
+ "@diia-inhouse/design-system": {
+  "downloads": 10901,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@diia-inhouse/design-system"
+ },
+ "@dnb/eufemia": {
+  "downloads": 280030,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@dnb/eufemia"
+ },
+ "@douyinfe/semi-ui": {
+  "downloads": 106036,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@douyinfe/semi-ui"
+ },
+ "@drawbotics/react-drylus": {
+  "downloads": 137,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@drawbotics/react-drylus"
+ },
+ "@ebay/skin": {
+  "downloads": 10344,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@ebay/skin"
+ },
+ "@engie-group/fluid-design-system-react": {
+  "downloads": 12287,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@engie-group/fluid-design-system-react"
+ },
+ "@envato-foundation/foundation-design-system": {
+  "downloads": 199,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@envato-foundation/foundation-design-system"
+ },
+ "@equinor/eds-core-react": {
+  "downloads": 86141,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@equinor/eds-core-react"
+ },
+ "@esri/calcite-components": {
+  "downloads": 1196248,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@esri/calcite-components"
+ },
+ "@fluentui/react-components": {
+  "downloads": 2304578,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@fluentui/react-components"
+ },
+ "@gitlab/ui": {
+  "downloads": 406302,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@gitlab/ui"
+ },
+ "@gouvfr/dsfr": {
+  "downloads": 146983,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@gouvfr/dsfr"
+ },
+ "@gov-cy/govcy-frontend-renderer": {
+  "downloads": 679,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@gov-cy/govcy-frontend-renderer"
+ },
+ "@gov-design-system-ce/styles": {
+  "downloads": 13400,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@gov-design-system-ce/styles"
+ },
+ "@graphiteds/core": {
+  "downloads": 5306,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@graphiteds/core"
+ },
+ "@gympass/yoga": {
+  "downloads": 2830,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@gympass/yoga"
+ },
+ "@hashicorp/design-system-components": {
+  "downloads": 131532,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@hashicorp/design-system-components"
+ },
+ "@ithaka/pharos": {
+  "downloads": 584,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@ithaka/pharos"
+ },
+ "@jetbrains/ring-ui": {
+  "downloads": 67462,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@jetbrains/ring-ui"
+ },
+ "@kickstartds/core": {
+  "downloads": 5906,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@kickstartds/core"
+ },
+ "@kiwicom/orbit-components": {
+  "downloads": 45642,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@kiwicom/orbit-components"
+ },
+ "@lemonsqueezy/wedges": {
+  "downloads": 2362,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@lemonsqueezy/wedges"
+ },
+ "@lion/ui": {
+  "downloads": 38900,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@lion/ui"
+ },
+ "@loomhq/lens": {
+  "downloads": 58023,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@loomhq/lens"
+ },
+ "@mantine/core": {
+  "downloads": 13791086,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@mantine/core"
+ },
+ "@michelin/theme": {
+  "downloads": 953,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@michelin/theme"
+ },
+ "@momentum-ui/core": {
+  "downloads": 32666,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@momentum-ui/core"
+ },
+ "@mozaic-ds/styles": {
+  "downloads": 8098,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@mozaic-ds/styles"
+ },
+ "@mozilla-protocol/core": {
+  "downloads": 6084,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@mozilla-protocol/core"
+ },
+ "@nordhealth/components": {
+  "downloads": 39824,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@nordhealth/components"
+ },
+ "@nulogy/components": {
+  "downloads": 1318,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@nulogy/components"
+ },
+ "@nysds/components": {
+  "downloads": 3524,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@nysds/components"
+ },
+ "@ons/design-system": {
+  "downloads": 5366,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@ons/design-system"
+ },
+ "@patreon/studio": {
+  "downloads": 1617,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@patreon/studio"
+ },
+ "@patternfly/react-core": {
+  "downloads": 659862,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@patternfly/react-core"
+ },
+ "@pluralsight/ps-design-system-core": {
+  "downloads": 1372,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@pluralsight/ps-design-system-core"
+ },
+ "@porsche-design-system/components-js": {
+  "downloads": 181633,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@porsche-design-system/components-js"
+ },
+ "@portinari/style": {
+  "downloads": 163,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@portinari/style"
+ },
+ "@postenbring/hedwig-css": {
+  "downloads": 7220,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@postenbring/hedwig-css"
+ },
+ "@primer/css": {
+  "downloads": 243112,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@primer/css"
+ },
+ "@public-ui/components": {
+  "downloads": 19341,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@public-ui/components"
+ },
+ "@react95/core": {
+  "downloads": 6660,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@react95/core"
+ },
+ "@rei/cedar": {
+  "downloads": 3756,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@rei/cedar"
+ },
+ "@revolut/ui-kit": {
+  "downloads": 44120,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@revolut/ui-kit"
+ },
+ "@salesforce-ux/design-system": {
+  "downloads": 223473,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@salesforce-ux/design-system"
+ },
+ "@salt-ds/core": {
+  "downloads": 41629,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@salt-ds/core"
+ },
+ "@salutejs/plasma-ui": {
+  "downloads": 6450,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@salutejs/plasma-ui"
+ },
+ "@sb1/ffe-core-react": {
+  "downloads": 3061,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@sb1/ffe-core-react"
+ },
+ "@scania/tegel": {
+  "downloads": 15307,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@scania/tegel"
+ },
+ "@scottish-government/design-system": {
+  "downloads": 5417,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@scottish-government/design-system"
+ },
+ "@sebgroup/green-core": {
+  "downloads": 8330,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@sebgroup/green-core"
+ },
+ "@servicetitan/anvil2": {
+  "downloads": 102166,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@servicetitan/anvil2"
+ },
+ "@shopify/polaris": {
+  "downloads": 1457418,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@shopify/polaris"
+ },
+ "@siemens/ix": {
+  "downloads": 130400,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@siemens/ix"
+ },
+ "@skodaflow/web-library": {
+  "downloads": 1957,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@skodaflow/web-library"
+ },
+ "@skyscanner/backpack-web": {
+  "downloads": 5860,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@skyscanner/backpack-web"
+ },
+ "@studyportals/styles-components": {
+  "downloads": 29432,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@studyportals/styles-components"
+ },
+ "@sumup-oss/circuit-ui": {
+  "downloads": 14242,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@sumup-oss/circuit-ui"
+ },
+ "@swedbankpay/design-guide": {
+  "downloads": 2401,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@swedbankpay/design-guide"
+ },
+ "@taiga-ui/core": {
+  "downloads": 141816,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@taiga-ui/core"
+ },
+ "@teamleader/ui": {
+  "downloads": 329,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@teamleader/ui"
+ },
+ "@thumbtack/thumbprint-react": {
+  "downloads": 2306,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@thumbtack/thumbprint-react"
+ },
+ "@toyota-research-institute/lakefront": {
+  "downloads": 156,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@toyota-research-institute/lakefront"
+ },
+ "@undataforum/tokens": {
+  "downloads": 30,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@undataforum/tokens"
+ },
+ "@undp/design-system": {
+  "downloads": 1140,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@undp/design-system"
+ },
+ "@unicef/design-system": {
+  "downloads": 52,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@unicef/design-system"
+ },
+ "@vibe/core": {
+  "downloads": 692207,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@vibe/core"
+ },
+ "@visa/nova-react": {
+  "downloads": 3223,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@visa/nova-react"
+ },
+ "@vtex/styleguide": {
+  "downloads": 12434,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@vtex/styleguide"
+ },
+ "@westpac/ui": {
+  "downloads": 4407,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@westpac/ui"
+ },
+ "@wework/ray-core": {
+  "downloads": 428,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@wework/ray-core"
+ },
+ "@wfp/react": {
+  "downloads": 763,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@wfp/react"
+ },
+ "@wikimedia/codex": {
+  "downloads": 29469,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@wikimedia/codex"
+ },
+ "@workday/canvas-kit-react": {
+  "downloads": 33340,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@workday/canvas-kit-react"
+ },
+ "@wunderui/react": {
+  "downloads": 845,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@wunderui/react"
+ },
+ "antd": {
+  "downloads": 19235893,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "antd"
+ },
+ "ar-poncho": {
+  "downloads": 724,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "ar-poncho"
+ },
+ "arui-feather": {
+  "downloads": 5923,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "arui-feather"
+ },
+ "basis": {
+  "downloads": 1670,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "basis"
+ },
+ "bf-solid": {
+  "downloads": 9871,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "bf-solid"
+ },
+ "bootstrap-italia": {
+  "downloads": 68249,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "bootstrap-italia"
+ },
+ "boundless": {
+  "downloads": 25336,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "boundless"
+ },
+ "braid-design-system": {
+  "downloads": 40078,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "braid-design-system"
+ },
+ "brainly-style-guide": {
+  "downloads": 4212,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "brainly-style-guide"
+ },
+ "cod-design-system": {
+  "downloads": 157,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "cod-design-system"
+ },
+ "dap-design-system": {
+  "downloads": 6629,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "dap-design-system"
+ },
+ "dataviz-styleguide": {
+  "downloads": 256,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "dataviz-styleguide"
+ },
+ "eos-ds": {
+  "downloads": 507,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "eos-ds"
+ },
+ "evergreen-ui": {
+  "downloads": 54902,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "evergreen-ui"
+ },
+ "foundation-sites": {
+  "downloads": 464690,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "foundation-sites"
+ },
+ "govuk-frontend": {
+  "downloads": 1112797,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "govuk-frontend"
+ },
+ "grommet": {
+  "downloads": 187734,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "grommet"
+ },
+ "newskit": {
+  "downloads": 2827,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "newskit"
+ },
+ "nhsuk-frontend": {
+  "downloads": 141690,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "nhsuk-frontend"
+ },
+ "nhsuk-react-components": {
+  "downloads": 77183,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "nhsuk-react-components"
+ },
+ "nsw-design-system": {
+  "downloads": 9615,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "nsw-design-system"
+ },
+ "pcln-design-system": {
+  "downloads": 65537,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "pcln-design-system"
+ },
+ "playbook-ui": {
+  "downloads": 10642,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "playbook-ui"
+ },
+ "pusher-chameleon": {
+  "downloads": 84,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "pusher-chameleon"
+ },
+ "reshaped": {
+  "downloads": 158037,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "reshaped"
+ },
+ "scooter-css": {
+  "downloads": 39,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "scooter-css"
+ },
+ "seek-style-guide": {
+  "downloads": 1234,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "seek-style-guide"
+ },
+ "semantic-ui": {
+  "downloads": 16181,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "semantic-ui"
+ },
+ "suomifi-ui-components": {
+  "downloads": 7105,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "suomifi-ui-components"
+ },
+ "ucla-design-systems": {
+  "downloads": 117,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "ucla-design-systems"
+ },
+ "ustyle": {
+  "downloads": 173,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "ustyle"
+ },
+ "vanilla-framework": {
+  "downloads": 77357,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "vanilla-framework"
+ },
+ "vienna-ui": {
+  "downloads": 175,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "vienna-ui"
+ },
+ "welcome-ui": {
+  "downloads": 6315,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "welcome-ui"
+ },
+ "wmn-design-system": {
+  "downloads": 1281,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "wmn-design-system"
+ },
+ "@aws-amplify/ui-react": {
+  "downloads": 1943950,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@aws-amplify/ui-react"
+ },
+ "@buildit/gravity-ui-web": {
+  "downloads": 146,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@buildit/gravity-ui-web"
+ },
+ "@ilo-org/react": {
+  "downloads": 835,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@ilo-org/react"
+ },
+ "@ongov/ontario-design-system-component-library": {
+  "downloads": 6666,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@ongov/ontario-design-system-component-library"
+ },
+ "@semcore/ui": {
+  "downloads": 26474,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@semcore/ui"
+ },
+ "@uswds/uswds": {
+  "downloads": 336379,
+  "start": "2026-10-15",
+  "end": "2026-11-13",
+  "package": "@uswds/uswds"
+ }
+}

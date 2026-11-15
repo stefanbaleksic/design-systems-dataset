@@ -1,0 +1,13 @@
+subset,rule,n,n_core,n_original_323,n_banking_extension,n_automotive_extension,n_out_of_scope
+full_catalog,every record,345,145,307,15,7,16
+in_scope,in_scope = yes,329,145,307,15,7,0
+in_scope_primary,in_scope = yes AND duplicate_of is empty (each system counted once),314,145,292,15,7,0
+original_323_in_scope_primary,scope = original_323 AND duplicate_of is empty (base set without the targeted extensions),292,129,292,0,0,0
+verified_core,"verification_tier = core (identity, scope, code location and licence verified; not every measure)",145,145,129,13,3,0
+eligible_component_count,"eligible_component_count = yes: in scope, not a duplicate, npm mapping reviewed with repository or registry evidence, component_count_validity = manual, confidence medium or high, count >= 1. Unit: component families of one npm package",37,34,35,2,0,0
+eligible_component_count_list_saved,eligible_component_count = yes AND component_count_review = ai_assisted_list_saved (the counted names can be checked again),17,16,15,2,0,0
+eligible_release_cadence,"eligible_release_cadence = yes: in scope, not a duplicate, npm mapping reviewed with repository or registry evidence, release_count_used >= 10 (operational inclusion rule), median present",78,75,68,9,1,0
+eligible_license_analysis,"eligible_license_analysis = yes: in scope, not a duplicate, license_status = confirmed (conflicts excluded)",146,145,130,13,3,0
+license_conflicts,"in scope, not a duplicate, license_conflict = yes (reported separately, not resolved)",6,0,6,0,0,0
+site_page_counts,component_count_site_pages present (documentation pages; a different unit from package counts),2,2,2,0,0,0
+case_studies,the two thesis case studies,2,2,2,0,0,0

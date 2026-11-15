@@ -1,0 +1,2810 @@
+{
+ "rule": {
+  "stable_regex": "^\\d+\\.\\d+\\.\\d+$",
+  "window_days": 730,
+  "min_n_reliable": 10,
+  "stale_days": 365,
+  "cut_off": "2026-11-14T23:59:59+00:00"
+ },
+ "packages": {
+  "@mozaic-ds/styles": {
+   "release_count_used": 47,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.13,
+   "last_stable_publish": "2026-10-29",
+   "release_status": "active"
+  },
+  "@adobe/react-spectrum": {
+   "release_count_used": 25,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-09",
+   "release_status": "active"
+  },
+  "antd": {
+   "release_count_used": 87,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.06,
+   "last_stable_publish": "2026-11-04",
+   "release_status": "active"
+  },
+  "@appearhere/bloom": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2018-03-07",
+   "release_status": "stale"
+  },
+  "@autoguru/overdrive": {
+   "release_count_used": 79,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.13,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "@cloudscape-design/components": {
+   "release_count_used": 584,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.61,
+   "last_stable_publish": "2026-11-11",
+   "release_status": "active"
+  },
+  "@aws-amplify/ui-react": {
+   "release_count_used": 30,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-02",
+   "release_status": "active"
+  },
+  "@buildit/gravity-ui-web": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2020-08-13",
+   "release_status": "stale"
+  },
+  "bf-solid": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2019-09-05",
+   "release_status": "stale"
+  },
+  "vanilla-framework": {
+   "release_count_used": 58,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.07,
+   "last_stable_publish": "2026-10-16",
+   "release_status": "active"
+  },
+  "@catho/quantum": {
+   "release_count_used": 5,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-05-28",
+   "release_status": "active"
+  },
+  "@chakra-ui/react": {
+   "release_count_used": 67,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.19,
+   "last_stable_publish": "2026-11-03",
+   "release_status": "active"
+  },
+  "@cfpb/cfpb-design-system": {
+   "release_count_used": 59,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.34,
+   "last_stable_publish": "2026-10-09",
+   "release_status": "active"
+  },
+  "@contentful/f36-components": {
+   "release_count_used": 90,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.29,
+   "last_stable_publish": "2026-11-13",
+   "release_status": "active"
+  },
+  "@datadog/druids": {
+   "release_count_used": 9,
+   "release_gap_eligible": "no",
+   "release_window_start": "2026-05-11",
+   "same_day_share": 0.22,
+   "last_stable_publish": "2026-11-06",
+   "release_status": "active"
+  },
+  "@drawbotics/react-drylus": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2020-03-20",
+   "release_status": "stale"
+  },
+  "@ebay/skin": {
+   "release_count_used": 69,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.06,
+   "last_stable_publish": "2026-10-30",
+   "release_status": "active"
+  },
+  "@engie-group/fluid-design-system-react": {
+   "release_count_used": 15,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-08",
+   "release_status": "active"
+  },
+  "boundless": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2017-06-06",
+   "release_status": "stale"
+  },
+  "@equinor/eds-core-react": {
+   "release_count_used": 34,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.12,
+   "last_stable_publish": "2026-10-19",
+   "release_status": "active"
+  },
+  "foundation-sites": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2024-09-27",
+   "release_status": "stale"
+  },
+  "@primer/css": {
+   "release_count_used": 11,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-29",
+   "release_status": "active"
+  },
+  "@gitlab/ui": {
+   "release_count_used": 369,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.46,
+   "last_stable_publish": "2026-11-14",
+   "release_status": "active"
+  },
+  "govuk-frontend": {
+   "release_count_used": 21,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.19,
+   "last_stable_publish": "2026-10-15",
+   "release_status": "active"
+  },
+  "@gympass/yoga": {
+   "release_count_used": 75,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.16,
+   "last_stable_publish": "2026-11-13",
+   "release_status": "active"
+  },
+  "@hashicorp/design-system-components": {
+   "release_count_used": 34,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.06,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "grommet": {
+   "release_count_used": 19,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-22",
+   "release_status": "active"
+  },
+  "@carbon/react": {
+   "release_count_used": 63,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.03,
+   "last_stable_publish": "2026-11-04",
+   "release_status": "active"
+  },
+  "@lion/ui": {
+   "release_count_used": 42,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-11-07",
+   "release_status": "active"
+  },
+  "bootstrap-italia": {
+   "release_count_used": 24,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-08-04",
+   "release_status": "active"
+  },
+  "@ithaka/pharos": {
+   "release_count_used": 34,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.24,
+   "last_stable_publish": "2026-10-23",
+   "release_status": "active"
+  },
+  "@kickstartds/core": {
+   "release_count_used": 1,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-07-07",
+   "release_status": "stale"
+  },
+  "@kiwicom/orbit-components": {
+   "release_count_used": 39,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.15,
+   "last_stable_publish": "2025-10-31",
+   "release_status": "stale"
+  },
+  "@public-ui/components": {
+   "release_count_used": 53,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.51,
+   "last_stable_publish": "2026-10-09",
+   "release_status": "active"
+  },
+  "basis": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2021-10-21",
+   "release_status": "stale"
+  },
+  "@loomhq/lens": {
+   "release_count_used": 42,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.1,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "@mantine/core": {
+   "release_count_used": 83,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.07,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "@mozilla-protocol/core": {
+   "release_count_used": 5,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-10-03",
+   "release_status": "stale"
+  },
+  "newskit": {
+   "release_count_used": 3,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-04-01",
+   "release_status": "active"
+  },
+  "@nulogy/components": {
+   "release_count_used": 84,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.4,
+   "last_stable_publish": "2026-07-20",
+   "release_status": "active"
+  },
+  "@blueprintjs/core": {
+   "release_count_used": 57,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.14,
+   "last_stable_publish": "2026-11-13",
+   "release_status": "active"
+  },
+  "@graphiteds/core": {
+   "release_count_used": 6,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.67,
+   "last_stable_publish": "2025-03-24",
+   "release_status": "stale"
+  },
+  "@patreon/studio": {
+   "release_count_used": 59,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.22,
+   "last_stable_publish": "2026-07-15",
+   "release_status": "active"
+  },
+  "@patternfly/react-core": {
+   "release_count_used": 23,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-15",
+   "release_status": "active"
+  },
+  "pcln-design-system": {
+   "release_count_used": 17,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-09-17",
+   "release_status": "stale"
+  },
+  "pusher-chameleon": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2020-06-01",
+   "release_status": "stale"
+  },
+  "@react95/core": {
+   "release_count_used": 44,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.64,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "reshaped": {
+   "release_count_used": 56,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.29,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "@scania/tegel": {
+   "release_count_used": 64,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.31,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "braid-design-system": {
+   "release_count_used": 49,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.12,
+   "last_stable_publish": "2026-11-13",
+   "release_status": "active"
+  },
+  "seek-style-guide": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2020-07-29",
+   "release_status": "stale"
+  },
+  "evergreen-ui": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2023-06-21",
+   "release_status": "stale"
+  },
+  "semantic-ui": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2022-10-06",
+   "release_status": "stale"
+  },
+  "@douyinfe/semi-ui": {
+   "release_count_used": 76,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.2,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "@semcore/ui": {
+   "release_count_used": 54,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.13,
+   "last_stable_publish": "2026-11-02",
+   "release_status": "active"
+  },
+  "@servicetitan/anvil2": {
+   "release_count_used": 197,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.3,
+   "last_stable_publish": "2026-11-06",
+   "release_status": "active"
+  },
+  "@shopify/polaris": {
+   "release_count_used": 4,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-03-26",
+   "release_status": "stale"
+  },
+  "@siemens/ix": {
+   "release_count_used": 17,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-12",
+   "release_status": "active"
+  },
+  "@skyscanner/backpack-web": {
+   "release_count_used": 177,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.38,
+   "last_stable_publish": "2026-08-04",
+   "release_status": "active"
+  },
+  "@sb1/ffe-core-react": {
+   "release_count_used": 102,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.22,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "nsw-design-system": {
+   "release_count_used": 60,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.1,
+   "last_stable_publish": "2026-11-06",
+   "release_status": "active"
+  },
+  "@studyportals/styles-components": {
+   "release_count_used": 3,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-01-20",
+   "release_status": "active"
+  },
+  "wmn-design-system": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2021-12-09",
+   "release_status": "stale"
+  },
+  "@uswds/uswds": {
+   "release_count_used": 4,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-08-18",
+   "release_status": "active"
+  },
+  "ustyle": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2020-03-24",
+   "release_status": "stale"
+  },
+  "@vtex/styleguide": {
+   "release_count_used": 1,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-12-18",
+   "release_status": "active"
+  },
+  "@momentum-ui/core": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2024-07-10",
+   "release_status": "stale"
+  },
+  "welcome-ui": {
+   "release_count_used": 87,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.29,
+   "last_stable_publish": "2026-11-10",
+   "release_status": "active"
+  },
+  "@westpac/ui": {
+   "release_count_used": 85,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.14,
+   "last_stable_publish": "2026-10-23",
+   "release_status": "active"
+  },
+  "@wework/ray-core": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2021-04-05",
+   "release_status": "stale"
+  },
+  "@workday/canvas-kit-react": {
+   "release_count_used": 362,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.73,
+   "last_stable_publish": "2026-11-10",
+   "release_status": "active"
+  },
+  "@digdir/designsystemet-react": {
+   "release_count_used": 60,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.18,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "@nordhealth/components": {
+   "release_count_used": 68,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.19,
+   "last_stable_publish": "2026-11-05",
+   "release_status": "active"
+  },
+  "@teamleader/ui": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2024-01-09",
+   "release_status": "stale"
+  },
+  "@vibe/core": {
+   "release_count_used": 228,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-24",
+   "same_day_share": 0.45,
+   "last_stable_publish": "2026-11-05",
+   "release_status": "active"
+  },
+  "@fluentui/react-components": {
+   "release_count_used": 81,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.12,
+   "last_stable_publish": "2026-11-10",
+   "release_status": "active"
+  },
+  "@wikimedia/codex": {
+   "release_count_used": 28,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.14,
+   "last_stable_publish": "2026-11-13",
+   "release_status": "active"
+  },
+  "@salesforce-ux/design-system": {
+   "release_count_used": 26,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.15,
+   "last_stable_publish": "2026-10-22",
+   "release_status": "active"
+  },
+  "@esri/calcite-components": {
+   "release_count_used": 19,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.11,
+   "last_stable_publish": "2026-11-04",
+   "release_status": "active"
+  },
+  "@rei/cedar": {
+   "release_count_used": 19,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-07-31",
+   "release_status": "active"
+  },
+  "@sumup-oss/circuit-ui": {
+   "release_count_used": 120,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.28,
+   "last_stable_publish": "2026-10-29",
+   "release_status": "active"
+  },
+  "@thumbtack/thumbprint-react": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2024-04-03",
+   "release_status": "stale"
+  },
+  "@ongov/ontario-design-system-component-library": {
+   "release_count_used": 9,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-19",
+   "release_status": "active"
+  },
+  "@jetbrains/ring-ui": {
+   "release_count_used": 148,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.32,
+   "last_stable_publish": "2026-10-30",
+   "release_status": "active"
+  },
+  "@clr/ui": {
+   "release_count_used": 39,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.18,
+   "last_stable_publish": "2026-11-13",
+   "release_status": "active"
+  },
+  "scooter-css": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2016-05-11",
+   "release_status": "stale"
+  },
+  "@wunderui/react": {
+   "release_count_used": 3,
+   "release_gap_eligible": "no",
+   "release_window_start": "2026-10-21",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-23",
+   "release_status": "active"
+  },
+  "@designsystem-se/af": {
+   "release_count_used": 46,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2025-09-04",
+   "same_day_share": 0.13,
+   "last_stable_publish": "2026-11-11",
+   "release_status": "active"
+  },
+  "@postenbring/hedwig-css": {
+   "release_count_used": 38,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.21,
+   "last_stable_publish": "2026-11-05",
+   "release_status": "active"
+  },
+  "@aegov/design-system": {
+   "release_count_used": 14,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.57,
+   "last_stable_publish": "2026-04-21",
+   "release_status": "active"
+  },
+  "playbook-ui": {
+   "release_count_used": 48,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.08,
+   "last_stable_publish": "2026-11-04",
+   "release_status": "active"
+  },
+  "@altinn/altinn-components": {
+   "release_count_used": 398,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.6,
+   "last_stable_publish": "2026-11-03",
+   "release_status": "active"
+  },
+  "brainly-style-guide": {
+   "release_count_used": 15,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-11-17",
+   "release_status": "active"
+  },
+  "@pluralsight/ps-design-system-core": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2022-03-31",
+   "release_status": "stale"
+  },
+  "@portinari/style": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2020-03-06",
+   "release_status": "stale"
+  },
+  "eos-ds": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2021-10-25",
+   "release_status": "stale"
+  },
+  "@auth0/styleguide-react-components": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2018-12-21",
+   "release_status": "stale"
+  },
+  "@lemonsqueezy/wedges": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2024-08-23",
+   "release_status": "stale"
+  },
+  "@audi/audi-ui": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "",
+   "same_day_share": null,
+   "last_stable_publish": "",
+   "release_status": "unknown"
+  },
+  "arui-feather": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2021-12-13",
+   "release_status": "stale"
+  },
+  "@envato-foundation/foundation-design-system": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2016-11-21",
+   "release_status": "stale"
+  },
+  "@gouvfr/dsfr": {
+   "release_count_used": 13,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-12",
+   "release_status": "active"
+  },
+  "ar-poncho": {
+   "release_count_used": 97,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.73,
+   "last_stable_publish": "2026-04-29",
+   "release_status": "active"
+  },
+  "@ama-pt/agora-design-system": {
+   "release_count_used": 41,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.05,
+   "last_stable_publish": "2026-11-06",
+   "release_status": "active"
+  },
+  "suomifi-ui-components": {
+   "release_count_used": 7,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-07",
+   "release_status": "active"
+  },
+  "@digigov/css": {
+   "release_count_used": 25,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.24,
+   "last_stable_publish": "2026-10-22",
+   "release_status": "active"
+  },
+  "@gov-design-system-ce/styles": {
+   "release_count_used": 16,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.25,
+   "last_stable_publish": "2026-10-21",
+   "release_status": "active"
+  },
+  "@scottish-government/design-system": {
+   "release_count_used": 18,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-09-29",
+   "release_status": "active"
+  },
+  "@diia-inhouse/design-system": {
+   "release_count_used": 168,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2026-02-03",
+   "same_day_share": 0.56,
+   "last_stable_publish": "2026-11-05",
+   "release_status": "active"
+  },
+  "@undp/design-system": {
+   "release_count_used": 31,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.13,
+   "last_stable_publish": "2026-10-15",
+   "release_status": "active"
+  },
+  "@unicef/design-system": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2019-07-26",
+   "release_status": "stale"
+  },
+  "@wfp/react": {
+   "release_count_used": 22,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.18,
+   "last_stable_publish": "2026-04-13",
+   "release_status": "active"
+  },
+  "@gov-cy/govcy-frontend-renderer": {
+   "release_count_used": 60,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-28",
+   "same_day_share": 0.2,
+   "last_stable_publish": "2026-11-02",
+   "release_status": "active"
+  },
+  "nhsuk-react-components": {
+   "release_count_used": 2,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-05-18",
+   "release_status": "active"
+  },
+  "@ons/design-system": {
+   "release_count_used": 46,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.17,
+   "last_stable_publish": "2026-11-05",
+   "release_status": "active"
+  },
+  "@bcgov/design-system-react-components": {
+   "release_count_used": 10,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-29",
+   "release_status": "active"
+  },
+  "cod-design-system": {
+   "release_count_used": 1,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-03-24",
+   "release_status": "stale"
+  },
+  "@amsterdam/design-system-css": {
+   "release_count_used": 21,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-10-22",
+   "release_status": "active"
+  },
+  "dap-design-system": {
+   "release_count_used": 285,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.54,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "ucla-design-systems": {
+   "release_count_used": 1,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-04-11",
+   "release_status": "stale"
+  },
+  "dataviz-styleguide": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2017-10-13",
+   "release_status": "stale"
+  },
+  "@ilo-org/react": {
+   "release_count_used": 53,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.15,
+   "last_stable_publish": "2026-11-05",
+   "release_status": "active"
+  },
+  "@undataforum/tokens": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2019-10-24",
+   "release_status": "stale"
+  },
+  "@nysds/components": {
+   "release_count_used": 62,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2025-02-12",
+   "same_day_share": 0.19,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "nhsuk-frontend": {
+   "release_count_used": 30,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.13,
+   "last_stable_publish": "2026-11-09",
+   "release_status": "active"
+  },
+  "@dnb/eufemia": {
+   "release_count_used": 143,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.19,
+   "last_stable_publish": "2026-11-10",
+   "release_status": "active"
+  },
+  "@sebgroup/green-core": {
+   "release_count_used": 218,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.34,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "@salt-ds/core": {
+   "release_count_used": 55,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-11-11",
+   "release_status": "active"
+  },
+  "@swedbankpay/design-guide": {
+   "release_count_used": 14,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-11-11",
+   "release_status": "active"
+  },
+  "@taiga-ui/core": {
+   "release_count_used": 156,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.63,
+   "last_stable_publish": "2026-11-12",
+   "release_status": "active"
+  },
+  "@salutejs/plasma-ui": {
+   "release_count_used": 40,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-07-08",
+   "release_status": "active"
+  },
+  "@alfalab/core-components": {
+   "release_count_used": 147,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.18,
+   "last_stable_publish": "2026-11-06",
+   "release_status": "active"
+  },
+  "vienna-ui": {
+   "release_count_used": 1,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-08-01",
+   "release_status": "stale"
+  },
+  "@admiral-ds/react-ui": {
+   "release_count_used": 64,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.19,
+   "last_stable_publish": "2026-10-06",
+   "release_status": "active"
+  },
+  "@revolut/ui-kit": {
+   "release_count_used": 9,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-02-25",
+   "release_status": "stale"
+  },
+  "@danske/sapphire-react": {
+   "release_count_used": 52,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.17,
+   "last_stable_publish": "2026-09-21",
+   "release_status": "active"
+  },
+  "@visa/nova-react": {
+   "release_count_used": 5,
+   "release_gap_eligible": "no",
+   "release_window_start": "2025-03-24",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-03-20",
+   "release_status": "active"
+  },
+  "@coinbase/cds-web": {
+   "release_count_used": 219,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2025-09-30",
+   "same_day_share": 0.63,
+   "last_stable_publish": "2026-11-10",
+   "release_status": "active"
+  },
+  "@porsche-design-system/components-js": {
+   "release_count_used": 32,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.06,
+   "last_stable_publish": "2026-10-23",
+   "release_status": "active"
+  },
+  "@skodaflow/web-library": {
+   "release_count_used": 21,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2026-11-10",
+   "release_status": "active"
+  },
+  "@cupra/ui-kit": {
+   "release_count_used": 2,
+   "release_gap_eligible": "no",
+   "release_window_start": "2025-11-06",
+   "same_day_share": 0.0,
+   "last_stable_publish": "2025-12-18",
+   "release_status": "active"
+  },
+  "@toyota-research-institute/lakefront": {
+   "release_count_used": 0,
+   "release_gap_eligible": "no",
+   "release_window_start": "2024-11-15",
+   "same_day_share": null,
+   "last_stable_publish": "2024-05-30",
+   "release_status": "stale"
+  },
+  "@michelin/theme": {
+   "release_count_used": 46,
+   "release_gap_eligible": "yes",
+   "release_window_start": "2024-11-15",
+   "same_day_share": 0.22,
+   "last_stable_publish": "2026-11-04",
+   "release_status": "active"
+  }
+ },
+ "rows": {
+  "mozaic-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "spectrum": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "auro": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "altinn-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "ant-design": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release-dingtalk.yml"
+   ]
+  },
+  "at-uikit": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "bloom": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "human-interface-guidelines": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "arbetsformedlingen-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "calcite": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "artsy-palette": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "atlassian-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "audi-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "agriculture-design-system-agds": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/publish.yml"
+   ]
+  },
+  "health-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "gold-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/publish.yml"
+   ]
+  },
+  "overdrive": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/prerelease.yml",
+    "version 6.3.0 published by CI with provenance"
+   ]
+  },
+  "wordpress-com-design-handbook": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "cloudscape-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release-gh-notes.yml",
+    "version 3.0.1413 published by account awsui-ci"
+   ]
+  },
+  "amplify-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/publish-hotfix.yml"
+   ]
+  },
+  "backbase-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "flame-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "barnardos-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "global-experience-language-gel": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "skyline": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "biings-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "uai-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "brainly-style-guide": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "design": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "bold-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "brighte-spark-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nucleus-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "arc": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "gravity": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "solid-style-guide": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "vanilla-framework": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish-on-release.yml",
+    "version 4.61.0 published by CI with provenance"
+   ]
+  },
+  "quantum": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/actions-publish.yml"
+   ]
+  },
+  "zen": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "chakra-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "fleet": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "cf-ui": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "cfpb-design-manual": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "forma-36": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "version 6.31.1 published by CI with provenance"
+   ]
+  },
+  "kaizen": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "druids": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 0.1.1 published by CI with provenance"
+   ]
+  },
+  "design-system-vitamin": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "decentraland-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "e-trade": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "comet": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "drylus": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "design-guidelines": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "barista": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "ebay-playbook": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "skin": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "version 19.39.0 published by CI with provenance"
+   ]
+  },
+  "elastic-ui-framework": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nova": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "fluid": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "boundless": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "eds": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/build_release_ios.yaml",
+    "version 2.6.4 published by CI with provenance"
+   ]
+  },
+  "brand-estonia": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "glu": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "frontier": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "origami": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "finastra-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "photon-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "latitude": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "foundation": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "foyer-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "futurelearn-pattern-library": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "edison-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "predix-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "primer": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml",
+    "version 22.3.3 published by CI with provenance"
+   ]
+  },
+  "pajamas-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "version 140.1.1 published by CI with provenance"
+   ]
+  },
+  "asphalt": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "goldman-sachs-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "goodbarber-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "material-2": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "gov-uk-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/build-release.yml",
+    "version 6.6.0 published by CI with provenance"
+   ]
+  },
+  "aurora-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "canada-ca-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "workbench": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "yoga": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/npmpublish.yml",
+    "version 7.145.3 published by CI with provenance"
+   ]
+  },
+  "halstack-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pulse": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "hashicorp": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release-candidate.yml"
+   ]
+  },
+  "help-scout-style-guide": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "helsinki-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "heroki-design": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "grommet": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/generate-release-notes.yml",
+    "version 2.58.0 published by CI with provenance"
+   ]
+  },
+  "canvas-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "uniform": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "carbon-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/next-release.yml",
+    "version 1.120.0 published by CI with provenance"
+   ]
+  },
+  "ibm-design-language": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "rivet": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "infor-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "lion": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "snacks": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "instructure-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pebble-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "it-designers-italy": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish-release.yml"
+   ]
+  },
+  "jetbrains-web-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pharos": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml",
+    "version 14.27.1 published by CI with provenance"
+   ]
+  },
+  "pie": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "sage": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "release-please config",
+    "workflow .github/workflows/publish.yml"
+   ]
+  },
+  "kickstartds": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "auto (.autorc)"
+   ]
+  },
+  "orbit": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish.yml"
+   ]
+  },
+  "kolibri-public-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/pr-release-label-automation.yml",
+    "version 4.5.0 published by CI with provenance"
+   ]
+  },
+  "kontur": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "basis-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "lexicon": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "line-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "duet": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "rizzo": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "lens": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "manual": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "group-paradigm": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mailchimp-content-styleguide": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "mailchimp-pattern-library": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mailchimp-patterns": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mantine": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish.yml",
+    "version 9.8.0 published by CI with provenance"
+   ]
+  },
+  "mapbox-base": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "marvel-styleguide": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "materialize-css": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "swarm-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "liquid": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "cnvs": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "fluent": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mixpanel-ds": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mongodb-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "monzo-tone-of-voice": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "morningstar-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "protocol": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "acorn": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "digital-design-guide": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "feelix": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nasa-web-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "fuse": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "radius": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "neurodiversity-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "new-york-state-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "row_https://design-system-alpha.digital.govt.nz/": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "new-zealand-ministry-of-education-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "newskit": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "service-manual": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mesh-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nord-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "tractie": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nulogy-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "semantic-release config",
+    "workflow .github/workflows/release.yml",
+    "version 20.0.1 published by CI with provenance"
+   ]
+  },
+  "opattern": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "alta-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "redwood": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "blueprint": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 6.23.0 published by CI with provenance"
+   ]
+  },
+  "graphite-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "studio": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "patternfly": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "bolt-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pega-cosmos": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "gestalt": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pivotal-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pluralsight-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "priceline-priceline-one": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "priceline-priceline-one-2": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/npm-publish-beta.yaml"
+   ]
+  },
+  "chameleon": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "quicken-loans-spark-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "radix-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish.yml"
+   ]
+  },
+  "rambler": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "ratio": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "react95": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/build_and_publish.yml",
+    "version 10.4.5 published by CI with provenance"
+   ]
+  },
+  "patternfly-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "semantic-release config",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "cedar": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "rendition": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "reshaped": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "royal-canins-design-language": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "luna": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "lightning-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "tizen-circularui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "fiori": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "fiori-fundamentals": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "sap-openui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "tegel": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/beta-release.yml"
+   ]
+  },
+  "scania-digital-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "braid-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml",
+    "version 34.11.1 published by CI with provenance"
+   ]
+  },
+  "seek-style-guide": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 42.0.0 published by account seek-oss-ci"
+   ]
+  },
+  "evergreen": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "semantic-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 2.5.0 published by account semantic-bot"
+   ]
+  },
+  "semi-design": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish-specified-version.yml",
+    "version 2.105.0 published by account semi-bot"
+   ]
+  },
+  "intergalactic": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/init-icon-prerelease.yml"
+   ]
+  },
+  "servicenow-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "anvil": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 3.19.1 published by CI with provenance"
+   ]
+  },
+  "polaris": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release-vscode.yml",
+    "version 13.9.5 published by CI with provenance"
+   ]
+  },
+  "siemens-ix": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml",
+    "version 5.3.0 published by CI with provenance"
+   ]
+  },
+  "singapore-government-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "pandaui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "intelligence-community-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "sky-toolkit": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "skyscanner-backpack": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/backpack-adoption-guard-release.yml"
+   ]
+  },
+  "skyscanner-backpack-2": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "sparebank-1-designsystem": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish.yml",
+    "version 102.0.14 published by CI with provenance"
+   ]
+  },
+  "seeds": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "stacks": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets"
+   ]
+  },
+  "starbucks-style-guide": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "digital-nsw": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish-package.yml",
+    "version 3.28.2 published by CI with provenance"
+   ]
+  },
+  "studyportals-styleguide": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "circuitui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "teambition-clarity-design": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mistica": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "thumbprint": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "portinari-ui": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "transport-for-west-midlands": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release-notes-preview.yml"
+   ]
+  },
+  "nachos": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "paste": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "u-s-department-of-veterans-affairs-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "u-s-web-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release-prep.yml",
+    "version 3.14.0 published by CI with provenance"
+   ]
+  },
+  "base-web": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "cms-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "uspto-ui-design-library": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "astro": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "usa-jobs-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "ustyle": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "geist": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "vimeo-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "clarity-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "volvo": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "vtex-styleguide": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "vue-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "washington-post-design-system-wpds": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "momentum-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish_web-components.yml",
+    "version 19.16.1 published by account collab-ui-bot"
+   ]
+  },
+  "welcome-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 10.7.5 published by CI with provenance"
+   ]
+  },
+  "gel": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml",
+    "version 1.21.0 published by CI with provenance"
+   ]
+  },
+  "ray": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "wise-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "lost-my-name-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "wonderbly-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "wanda-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "workday-canvas": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/complete-unpublished.yml",
+    "version 16.2.21 published by CI with provenance"
+   ]
+  },
+  "yelp-styleguide": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "garden": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "designsystemet": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml",
+    "version 1.24.0 published by CI with provenance"
+   ]
+  },
+  "nordhealth": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "teamleader-ui": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "monday-vibe": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/prerelease.yml",
+    "version 4.5.39 published by account vibe-publisher"
+   ]
+  },
+  "microsoft-fluent-2": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/docsite-publish-ghpages.yml"
+   ]
+  },
+  "wikimedia-codex": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "salesforce-lightning-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "version 2.264.3 published by CI with provenance"
+   ]
+  },
+  "esri-calcite": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "release-please config",
+    "workflow .github/workflows/deploy-prerelease.yaml",
+    "version 5.2.1 published by CI with provenance"
+   ]
+  },
+  "rei-cedar": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "sumup-circuit-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "version 12.6.0 published by CI with provenance"
+   ]
+  },
+  "thumbtack-thumbprint": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "ontario-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "semantic-release config",
+    "workflow .github/workflows/predict-release-tag.yml",
+    "version 9.2.2 published by CI with provenance"
+   ]
+  },
+  "jetbrains-ring-ui": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "clarity-vmware": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/figma-publish.yml"
+   ]
+  },
+  "dropbox-scooter": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "wunderui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish-cli.yml",
+    "version 0.3.0 published by CI with provenance"
+   ]
+  },
+  "arbetsformedlingen-digi-designsystem-se-af": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "hedwig-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "aegov-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "power-home-remodeling-playbook": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release-drafter.yml"
+   ]
+  },
+  "altinn-components": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "release-please config",
+    "version 0.79.2 published by CI with provenance"
+   ]
+  },
+  "brainly-style-guide-2": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "pluralsight-design-system-ps-design-system-core": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/docs_release.yml"
+   ]
+  },
+  "portinari-ui-portinari-style": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish_style_cd-19.yml"
+   ]
+  },
+  "eos-design-system-eos-ds": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "auth0-styleguide-react-components": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "wedges": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "audi-ui-2": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "alfa-feather-arui-feather": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "semantic-release config",
+    "workflow .github/workflows/npm-publish.yml"
+   ]
+  },
+  "foundation-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "systeme-de-design-de-l-etat-dsfr": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "digital-agency-design-system-dads": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "gov-br-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "poncho": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "nl-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "rijkshuisstijl-central-government-visual-identity": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "styleguide-der-bundesregierung": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "kern-ux-designsystem": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "designsystem-der-berliner-verwaltung": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "agora-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "government-of-ireland-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "suomi-fi-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "gov-gr-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "gov-cz-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "scottish-government-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/npm-publish.yml",
+    "version 4.3.0 published by CI with provenance"
+   ]
+  },
+  "australian-government-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "mayflower": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "united-states-city-of-chicago-chicago-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "guia-de-estilos-y-plantillas": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "utrecht-design-system-wip": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "diia-javni-ui-sistem-nije-potvren": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "undp-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish-assets-package.yml",
+    "version 2.0.4 published by CI with provenance"
+   ]
+  },
+  "unicef-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "wfp-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "who-data-design-language": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "the-loop-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "europa-component-library-ecl": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "hse-design-system-service-manual": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "gov-cy-unified-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/tag-and-publish-on-version-change.yml",
+    "version 1.30.7 published by CI with provenance"
+   ]
+  },
+  "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nhs-uk-frontend-react-components": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml",
+    "version 6.0.1 published by CI with provenance"
+   ]
+  },
+  "ons-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml",
+    "version 73.13.2 published by CI with provenance"
+   ]
+  },
+  "b-c-design-system-react-components": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish.yaml",
+    "version 0.9.1 published by CI with provenance"
+   ]
+  },
+  "city-of-chicago-chicago-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "cod-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "design-system-amsterdam": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "release-please config",
+    "workflow .github/workflows/publish-packages.yml",
+    "version 4.5.0 published by CI with provenance"
+   ]
+  },
+  "city-of-toronto-web-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "web-pattern-library": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "queensland-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "hungarian-gov-design-system-web-components-dev": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "st-paul-confluence-design-system-tokens": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "red-cross-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "aon-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nedbank-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "california-web-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "ucla-brand-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "semantic-release config"
+   ]
+  },
+  "dataviz-styleguide-unhcr": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "ilo-design-system-ilo-org-designsystem": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "undataforum-tokens-undataforum-tokens": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "b-c-web-components-bcgov-design-system-web-components": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "nyc-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nys-design-system-nysds-components": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "sistema-de-diseno-zaragoza-componentes": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "basel-stadt-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "nhs-uk-frontend-nhsuk-frontend": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml",
+    "version 10.7.2 published by CI with provenance"
+   ]
+  },
+  "eufemia": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release-sbom-check.yml",
+    "version 11.17.1 published by CI with provenance"
+   ]
+  },
+  "green-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "semantic-release config",
+    "workflow .github/workflows/publish-rc-snapshot.yml"
+   ]
+  },
+  "salt-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/publish-storybook.yml",
+    "version 1.75.0 published by CI with provenance"
+   ]
+  },
+  "swedbank-pay-design-guide": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "bank-of-canada-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "taiga-ui": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/create-release.yml",
+    "version 5.32.0 published by CI with provenance"
+   ]
+  },
+  "plasma": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/create-release-pr.yml"
+   ]
+  },
+  "core-components": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "changesets",
+    "workflow .github/workflows/npm-beta-publish.yml",
+    "version 50.41.0 published by account core-ds-bot"
+   ]
+  },
+  "vienna-ui": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "admiral-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/npm_release.yaml",
+    "version 8.69.0 published by CI with provenance"
+   ]
+  },
+  "revolut-ui-kit": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "sapphire-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "galatea": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "visa-product-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "coinbase-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/publish.yml",
+    "version 9.30.1 published by CI with provenance"
+   ]
+  },
+  "porsche-design-system": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/notify-release-published.yml",
+    "version 4.10.1 published by CI with provenance"
+   ]
+  },
+  "skoda-flow": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "seat-cupra-ui-kit": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "volvo-experience-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  },
+  "lakefront": {
+   "release_automation_signal": "signal_detected",
+   "signals": [
+    "workflow .github/workflows/release.yml"
+   ]
+  },
+  "michelin-design-system": {
+   "release_automation_signal": "no_signal_found",
+   "signals": []
+  },
+  "renault-design-system": {
+   "release_automation_signal": "unknown",
+   "signals": []
+  }
+ }
+}

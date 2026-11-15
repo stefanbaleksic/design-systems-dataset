@@ -1,0 +1,3788 @@
+{
+ "mozaic-design-system": {
+  "v27_primary": "adeo/mozaic-design-system",
+  "v27_links_found": "adeo/mozaic-design-system",
+  "npm_repository": "adeo/mozaic-styles",
+  "github_repo": "adeo/mozaic-design-system",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [
+   [
+    "adeo/mozaic-styles",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "276fb7794ea4925d61bcbaa67838f1ddabff40f5",
+  "head_commit_date": "2026-06-18"
+ },
+ "spectrum": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "adobe/react-spectrum",
+  "github_repo": "adobe/react-spectrum",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "360e35170568dfc99a2baaa78e6b7bdd36458d91",
+  "head_commit_date": "2026-11-13"
+ },
+ "auro": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "altinn-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ant-design": {
+  "v27_primary": "ant-design/ant-design",
+  "v27_links_found": "ant-design/ant-design,websemantics/awesome-ant-design",
+  "npm_repository": "ant-design/ant-design",
+  "github_repo": "ant-design/ant-design",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "websemantics/awesome-ant-design",
+    "third_party_or_superseded_repo"
+   ]
+  ],
+  "head_sha": "a2e2de7dcedcbe8b00189aa710e7249686ae9484",
+  "head_commit_date": "2026-11-12"
+ },
+ "at-uikit": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "bloom": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "appearhere/bloom",
+  "github_repo": "appearhere/bloom",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "32bcc74fd58d4260d561b11e05643cdf37b01bf8",
+  "head_commit_date": "2025-03-04"
+ },
+ "human-interface-guidelines": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "arbetsformedlingen-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "calcite": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "artsy-palette": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "atlassian-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "audi-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "agriculture-design-system-agds": {
+  "v27_primary": "agriculturegovau/agds-next",
+  "v27_links_found": "agriculturegovau/agds-next,agriculturegovau/agds-starter-kit",
+  "npm_repository": "",
+  "github_repo": "agriculturegovau/agds-next",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [
+   [
+    "agriculturegovau/agds-starter-kit",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "07dd5a6087362d6cca2caf25d02d5ecb576e523d",
+  "head_commit_date": "2026-10-23"
+ },
+ "health-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gold-design-system": {
+  "v27_primary": "designsystemau/gold-design-system",
+  "v27_links_found": "designsystemau/blog-site,designsystemau/gold-design-system,designsystemau/showcase",
+  "npm_repository": "",
+  "github_repo": "designsystemau/gold-design-system",
+  "github_repo_basis": "homepage_links_repo_and_name_match",
+  "rejected": [
+   [
+    "designsystemau/blog-site",
+    "related_repo_same_owner"
+   ],
+   [
+    "designsystemau/showcase",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "3b34f6acf6c0a6250f67f5c31e0f2d4ff0ea9b5a",
+  "head_commit_date": "2021-09-22"
+ },
+ "overdrive": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "autoguru-au/overdrive",
+  "github_repo": "autoguru-au/overdrive",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "98325f7984b4f074ae161284f0c4ec4444d069b3",
+  "head_commit_date": "2026-11-12"
+ },
+ "wordpress-com-design-handbook": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "cloudscape-design-system": {
+  "v27_primary": "cloudscape-design/components",
+  "v27_links_found": "cloudscape-design/components",
+  "npm_repository": "cloudscape-design/components",
+  "github_repo": "cloudscape-design/components",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "6bbfd94e89387d9988fec7a2920d48fbb00035b2",
+  "head_commit_date": "2026-11-13"
+ },
+ "amplify-ui": {
+  "v27_primary": "aws-amplify/amplify-ui",
+  "v27_links_found": "aws-amplify/amplify-ui",
+  "npm_repository": "aws-amplify/amplify-ui",
+  "github_repo": "aws-amplify/amplify-ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "07a1df5262ce3c2ec79a22244c582ff38fdb8e6f",
+  "head_commit_date": "2026-11-06"
+ },
+ "backbase-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "flame-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "barnardos-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "global-experience-language-gel": {
+  "v27_primary": "",
+  "v27_links_found": "WICG/import-maps,facebook/regenerator",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "WICG/import-maps",
+    "no_reference_to_system"
+   ],
+   [
+    "facebook/regenerator",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "skyline": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "biings-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "uai-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "brainly-style-guide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "design": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "bold-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "brighte-spark-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nucleus-design-system": {
+  "v27_primary": "centrica-engineering/nucleus-docs",
+  "v27_links_found": "centrica-engineering/nucleus-docs",
+  "npm_repository": "",
+  "github_repo": "centrica-engineering/nucleus-docs",
+  "github_repo_basis": "homepage_links_repo_and_name_match",
+  "rejected": [],
+  "head_sha": "b961a4c9483a42372b5b34965520b22d98a318c8",
+  "head_commit_date": "2026-08-13"
+ },
+ "arc": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gravity": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "buildit/gravity-ui-web",
+  "github_repo": "buildit/gravity-ui-web",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "e12e12fac5860adfdee3f6dc350d642a557a6d06",
+  "head_commit_date": "2020-08-21"
+ },
+ "solid-style-guide": {
+  "v27_primary": "buzzfeed/solid",
+  "v27_links_found": "buzzfeed/solid,samthurman/ca90a195e9d1925b53630bb904d194ce,sindresorhus/grunt-sass",
+  "npm_repository": "buzzfeed/solid",
+  "github_repo": "buzzfeed/solid",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "samthurman/ca90a195e9d1925b53630bb904d194ce",
+    "not_a_repository_path"
+   ],
+   [
+    "sindresorhus/grunt-sass",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "78eaa0f8ce28946706d775204690fb298321a4da",
+  "head_commit_date": "2019-09-05"
+ },
+ "vanilla-framework": {
+  "v27_primary": "canonical/vanilla-framework",
+  "v27_links_found": "canonical/vanilla-framework",
+  "npm_repository": "canonical/vanilla-framework",
+  "github_repo": "canonical/vanilla-framework",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "6ea29364d07c5105a29efc090ee3bdcbd81764dd",
+  "head_commit_date": "2026-11-09"
+ },
+ "quantum": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "catho/quantum",
+  "github_repo": "catho/quantum",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "690cffd4916efd930016864fca3ac37db16a1313",
+  "head_commit_date": "2026-05-28"
+ },
+ "zen": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "chakra-ui": {
+  "v27_primary": "chakra-ui/chakra-ui",
+  "v27_links_found": "chakra-ui/chakra-ui",
+  "npm_repository": "chakra-ui/chakra-ui",
+  "github_repo": "chakra-ui/chakra-ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "4d3fda5dfd956188786a641ba47ec49dbe7dce93",
+  "head_commit_date": "2026-11-11"
+ },
+ "fleet": {
+  "v27_primary": "",
+  "v27_links_found": "CityOfBoston/311",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "CityOfBoston/311",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "cf-ui": {
+  "v27_primary": "cloudflare/cf-ui",
+  "v27_links_found": "cloudflare/cf-ui",
+  "npm_repository": "",
+  "github_repo": "cloudflare/cf-ui",
+  "github_repo_basis": "pages_host",
+  "rejected": [],
+  "head_sha": "39c9a7247314286afe7a7202c8717c5c8e981ed5",
+  "head_commit_date": "2017-09-25"
+ },
+ "cfpb-design-manual": {
+  "v27_primary": "cfpb/design-system",
+  "v27_links_found": "cfpb/design-system",
+  "npm_repository": "cfpb/design-system",
+  "github_repo": "cfpb/design-system",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "992b6c938dbbbafbb3f6ca70e160dfac4fe38cc6",
+  "head_commit_date": "2026-11-13"
+ },
+ "forma-36": {
+  "v27_primary": "contentful/forma-36",
+  "v27_links_found": "contentful/forma-36",
+  "npm_repository": "contentful/forma-36",
+  "github_repo": "contentful/forma-36",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "1e2d62187e3ba68c4904e642c0a6001869aebac6",
+  "head_commit_date": "2026-11-14"
+ },
+ "kaizen": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "druids": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "design-system-vitamin": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "decentraland-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "e-trade": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "comet": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "drylus": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "design-guidelines": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "barista": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ebay-playbook": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "skin": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "eBay/evo-web",
+  "github_repo": "eBay/evo-web",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "c3f892b4880a1d969708f8d3781d54e143a0e298",
+  "head_commit_date": "2026-11-13"
+ },
+ "elastic-ui-framework": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nova": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "fluid": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "FluidDesignSystem/fluid-design-system",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "FluidDesignSystem/fluid-design-system",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "boundless": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "eds": {
+  "v27_primary": "equinor/design-system",
+  "v27_links_found": "equinor/design-system",
+  "npm_repository": "equinor/design-system",
+  "github_repo": "equinor/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "18db32359d8bfcb83cc2a68953161705eee7f37a",
+  "head_commit_date": "2026-11-13"
+ },
+ "brand-estonia": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "glu": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "frontier": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "origami": {
+  "v27_primary": "",
+  "v27_links_found": "google/safevalues",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "google/safevalues",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "finastra-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "photon-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "latitude": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "foundation": {
+  "v27_primary": "foundation/foundation-sites",
+  "v27_links_found": "foundation/foundation-sites",
+  "npm_repository": "foundation/foundation-sites",
+  "github_repo": "foundation/foundation-sites",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "199661d950f0be216ab5c6263dd272e3afdac8bf",
+  "head_commit_date": "2026-11-06"
+ },
+ "foyer-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "futurelearn-pattern-library": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "edison-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "predix-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "primer": {
+  "v27_primary": "",
+  "v27_links_found": "user-attachments/assets",
+  "npm_repository": "primer/css",
+  "github_repo": "primer/css",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "user-attachments/assets",
+    "not_a_repository_path"
+   ]
+  ],
+  "head_sha": "d0cdad70d6c936501e9f8520212e00d0c4589f69",
+  "head_commit_date": "2026-11-10"
+ },
+ "pajamas-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "gitlab:gitlab-org/gitlab-services/design.gitlab.com",
+  "github_repo": "gitlab:gitlab-org/gitlab-services/design.gitlab.com",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "2b27c28963426decd50e75a7e6ab9c2cb5193917",
+  "head_commit_date": "2026-11-14"
+ },
+ "asphalt": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "goldman-sachs-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "goodbarber-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "material-2": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gov-uk-design-system": {
+  "v27_primary": "alphagov/govuk-frontend",
+  "v27_links_found": "alphagov/govuk-frontend",
+  "npm_repository": "alphagov/govuk-frontend",
+  "github_repo": "alphagov/govuk-frontend",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "a11bd3316363ab4702fcef81d6ce06a947c464ef",
+  "head_commit_date": "2026-11-12"
+ },
+ "aurora-design-system": {
+  "v27_primary": "gctools-outilsgc/aurora-design-system",
+  "v27_links_found": "gctools-outilsgc/aurora-design-system,twbs/bootstrap",
+  "npm_repository": "",
+  "github_repo": "gctools-outilsgc/aurora-design-system",
+  "github_repo_basis": "homepage_links_repo_and_name_match",
+  "rejected": [
+   [
+    "twbs/bootstrap",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "3a6e02bb7b8efe2d13d2789cfe3476931985b3c5",
+  "head_commit_date": "2019-06-13"
+ },
+ "canada-ca-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "workbench": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "yoga": {
+  "v27_primary": "gympass/yoga",
+  "v27_links_found": "gympass/yoga",
+  "npm_repository": "gympass/yoga",
+  "github_repo": "gympass/yoga",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "c05f18d3c9640b9a21427dfbf69573aef2b1dd72",
+  "head_commit_date": "2026-11-13"
+ },
+ "halstack-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pulse": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "hashicorp": {
+  "v27_primary": "hashicorp/design-system",
+  "v27_links_found": "hashicorp/design-system",
+  "npm_repository": "hashicorp/design-system",
+  "github_repo": "hashicorp/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "c154baed65efab69a9497fc0f06c99a25554247f",
+  "head_commit_date": "2026-11-13"
+ },
+ "help-scout-style-guide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "helsinki-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "heroki-design": {
+  "v27_primary": "heroku/design-systems",
+  "v27_links_found": "heroku/design-systems,heroku/malibu",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "heroku/design-systems",
+    "not_readable_anonymously"
+   ],
+   [
+    "heroku/malibu",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "grommet": {
+  "v27_primary": "grommet/grommet",
+  "v27_links_found": "grommet/grommet,grommet/grommet-starter-existing-app,grommet/grommet-starter-new-app",
+  "npm_repository": "grommet/grommet",
+  "github_repo": "grommet/grommet",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "grommet/grommet-starter-existing-app",
+    "related_repo_same_owner"
+   ],
+   [
+    "grommet/grommet-starter-new-app",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "2cc4284a8d826add870c16273b543e1452041547",
+  "head_commit_date": "2026-11-13"
+ },
+ "canvas-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "uniform": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "carbon-design-system": {
+  "v27_primary": "carbon-design-system/carbon",
+  "v27_links_found": "carbon-design-system/carbon",
+  "npm_repository": "carbon-design-system/carbon",
+  "github_repo": "carbon-design-system/carbon",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef",
+  "head_commit_date": "2026-11-13"
+ },
+ "ibm-design-language": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "rivet": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "infor-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "lion": {
+  "v27_primary": "ing-bank/lion",
+  "v27_links_found": "ing-bank/lion",
+  "npm_repository": "ing-bank/lion",
+  "github_repo": "ing-bank/lion",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "a71e90820e0a56de05b62399e81b035267145e2c",
+  "head_commit_date": "2026-11-13"
+ },
+ "snacks": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "instructure-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pebble-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "it-designers-italy": {
+  "v27_primary": "italia/bootstrap-italia",
+  "v27_links_found": "italia/bootstrap-italia,italia/designers.italia.it,italia/feedback.designers.italia.it,twbs/bootstrap",
+  "npm_repository": "italia/bootstrap-italia",
+  "github_repo": "italia/bootstrap-italia",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "twbs/bootstrap",
+    "no_reference_to_system"
+   ],
+   [
+    "italia/designers.italia.it",
+    "related_repo_same_owner"
+   ],
+   [
+    "italia/feedback.designers.italia.it",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "9b1a1c02700fb3efa808b040736c9e566a7a5c9c",
+  "head_commit_date": "2026-11-12"
+ },
+ "jetbrains-web-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pharos": {
+  "v27_primary": "ithaka/pharos",
+  "v27_links_found": "ithaka/pharos",
+  "npm_repository": "ithaka/pharos",
+  "github_repo": "ithaka/pharos",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "6c5ba96b8eff49c2ef885c708c98e25e769e8e8d",
+  "head_commit_date": "2026-11-11"
+ },
+ "pie": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "sage": {
+  "v27_primary": "Kajabi/sage-lib",
+  "v27_links_found": "Kajabi/sage-lib",
+  "npm_repository": "",
+  "github_repo": "Kajabi/sage-lib",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "60cf4dc6a8a309c07a1d38f5ebc88851a6d0a47a",
+  "head_commit_date": "2026-10-29"
+ },
+ "kickstartds": {
+  "v27_primary": "kickstartDS/kickstartDS",
+  "v27_links_found": "kickstartDS/kickstartDS,necolas/normalize.css",
+  "npm_repository": "kickstartDS/kickstartDS",
+  "github_repo": "kickstartDS/kickstartDS",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "necolas/normalize.css",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "3d7c59fcdb23fd65f9d09b856eb3cd3b47633341",
+  "head_commit_date": "2025-07-21"
+ },
+ "orbit": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "kiwicom/orbit",
+  "github_repo": "kiwicom/orbit",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "126c4060f5897f88dec3c7c96f54675f6bf1af4d",
+  "head_commit_date": "2026-01-23"
+ },
+ "kolibri-public-ui": {
+  "v27_primary": "public-ui/kolibri",
+  "v27_links_found": "public-ui/kolibri,public-ui/template-theme",
+  "npm_repository": "public-ui/kolibri",
+  "github_repo": "public-ui/kolibri",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [
+   [
+    "public-ui/template-theme",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "2fd1c21adf77ad239ad248fa34fe29c4dff209bf",
+  "head_commit_date": "2026-11-14"
+ },
+ "kontur": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "basis-design-system": {
+  "v27_primary": "LatitudeFinancialOSS/basis",
+  "v27_links_found": "LatitudeFinancialOSS/basis",
+  "npm_repository": "LatitudeFinancialOSS/basis",
+  "github_repo": "LatitudeFinancialOSS/basis",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "a6adc69b7200cadef0c57bbeff01a33cf21a48ac",
+  "head_commit_date": "2021-10-21"
+ },
+ "lexicon": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "line-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "duet": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "rizzo": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "lens": {
+  "v27_primary": "loomhq/lens",
+  "v27_links_found": "loomhq/lens",
+  "npm_repository": "loomhq/lens",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "loomhq/lens",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "manual": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "group-paradigm": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mailchimp-content-styleguide": {
+  "v27_primary": "mailchimp/content-style-guide",
+  "v27_links_found": "mailchimp/content-style-guide",
+  "npm_repository": "",
+  "github_repo": "mailchimp/content-style-guide",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "c369d8287c21446e86c35dddac6fbd4fdb97b863",
+  "head_commit_date": "2022-05-04"
+ },
+ "mailchimp-pattern-library": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mailchimp-patterns": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mantine": {
+  "v27_primary": "mantinedev/mantine",
+  "v27_links_found": "mantinedev/mantine,orgs/mantinedev",
+  "npm_repository": "mantinedev/mantine",
+  "github_repo": "mantinedev/mantine",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "orgs/mantinedev",
+    "not_a_repository_path"
+   ]
+  ],
+  "head_sha": "17172b23e8f1b7d201e4e77a3e1e58ba361858f9",
+  "head_commit_date": "2026-11-12"
+ },
+ "mapbox-base": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "marvel-styleguide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "materialize-css": {
+  "v27_primary": "Dogfalo/materialize",
+  "v27_links_found": "Dogfalo/materialize",
+  "npm_repository": "",
+  "github_repo": "Dogfalo/materialize",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "824e78248b3de81e383445e76ffb04cc3264fe7d",
+  "head_commit_date": "2020-06-01"
+ },
+ "swarm-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "liquid": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "cnvs": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "fluent": {
+  "v27_primary": "",
+  "v27_links_found": "cure53/DOMPurify",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "cure53/DOMPurify",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mixpanel-ds": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mongodb-design-system": {
+  "v27_primary": "mongodb/leafygreen-ui",
+  "v27_links_found": "mongodb/leafygreen-ui",
+  "npm_repository": "",
+  "github_repo": "mongodb/leafygreen-ui",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "be0774c73ce70d359d112f3be7790c9ed0dce4a6",
+  "head_commit_date": "2026-10-15"
+ },
+ "monzo-tone-of-voice": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "morningstar-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "protocol": {
+  "v27_primary": "mozilla/protocol",
+  "v27_links_found": "mozilla/protocol",
+  "npm_repository": "mozilla/protocol",
+  "github_repo": "mozilla/protocol",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "3e1047b7cf5e5e9919c058e2ed8904f97a005614",
+  "head_commit_date": "2026-11-13"
+ },
+ "acorn": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "digital-design-guide": {
+  "v27_primary": "",
+  "v27_links_found": "necolas/normalize.css",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "necolas/normalize.css",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "feelix": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nasa-web-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "fuse": {
+  "v27_primary": "ni/design-system",
+  "v27_links_found": "ni/design-system",
+  "npm_repository": "",
+  "github_repo": "ni/design-system",
+  "github_repo_basis": "pages_host",
+  "rejected": [],
+  "head_sha": "ba802556d92191e97671fd1bd8f00e7a1ed68136",
+  "head_commit_date": "2020-10-12"
+ },
+ "radius": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "neurodiversity-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "new-york-state-design-system": {
+  "v27_primary": "ITS-HCD/nysds",
+  "v27_links_found": "ITS-HCD/nysds,ITS-HCD/nysds-fonts",
+  "npm_repository": "",
+  "github_repo": "ITS-HCD/nysds",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [
+   [
+    "ITS-HCD/nysds-fonts",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "e5f1a02e8f340e053736ed90636b244465eaf82f",
+  "head_commit_date": "2026-11-13"
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "v27_primary": "GOVTNZ/govtnz-design-system",
+  "v27_links_found": "GOVTNZ/govtnz-design-system",
+  "npm_repository": "",
+  "github_repo": "GOVTNZ/govtnz-design-system",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "bab97714d1dce781e6921c789c2eb270061145f3",
+  "head_commit_date": "2022-09-07"
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "newskit": {
+  "v27_primary": "newscorp-ghfb/NewsKit",
+  "v27_links_found": "newscorp-ghfb/NewsKit,newscorp-ghfb/newskit,repos/newscorp-ghfb,users/AnnaTas77",
+  "npm_repository": "newscorp-ghfb/newskit",
+  "github_repo": "newscorp-ghfb/NewsKit",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "repos/newscorp-ghfb",
+    "not_a_repository_path"
+   ],
+   [
+    "users/AnnaTas77",
+    "not_a_repository_path"
+   ],
+   [
+    "newscorp-ghfb/newskit",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "9cb5884f60625bfd45e450fee5e49fb1166ca566",
+  "head_commit_date": "2026-09-02"
+ },
+ "service-manual": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mesh-design-system": {
+  "v27_primary": "nib-group/design-system",
+  "v27_links_found": "nib-group/design-system",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "nib-group/design-system",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nord-design-system": {
+  "v27_primary": "nordhealth-central/design-system",
+  "v27_links_found": "nordhealth-central/design-system",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "nordhealth-central/design-system",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "tractie": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nulogy-design-system": {
+  "v27_primary": "nulogy/design-system",
+  "v27_links_found": "nulogy/design-system",
+  "npm_repository": "nulogy/design-system",
+  "github_repo": "nulogy/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "9794c199d32794aea19845fcd999d888b2453ad5",
+  "head_commit_date": "2026-11-10"
+ },
+ "opattern": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "alta-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "redwood": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "blueprint": {
+  "v27_primary": "palantir/blueprint",
+  "v27_links_found": "palantir/blueprint",
+  "npm_repository": "palantir/blueprint",
+  "github_repo": "palantir/blueprint",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "cb7f7be93484393fe0ab2c63d8ff0134d46a38d9",
+  "head_commit_date": "2026-11-13"
+ },
+ "graphite-design-system": {
+  "v27_primary": "paqtcom/graphite-design-system",
+  "v27_links_found": "paqtcom/graphite-design-system",
+  "npm_repository": "paqtcom/graphite-design-system",
+  "github_repo": "paqtcom/graphite-design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "5e9b637ec6632d84ac6bbf7cd8aaa0346b5ed770",
+  "head_commit_date": "2025-03-24"
+ },
+ "studio": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "patternfly": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "patternfly/patternfly-react",
+  "github_repo": "patternfly/patternfly-react",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "75b6b802bd91ee4bd622bfb0d7986747a2c36110",
+  "head_commit_date": "2026-11-02"
+ },
+ "bolt-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pega-cosmos": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gestalt": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pivotal-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pluralsight-design-system": {
+  "v27_primary": "pluralsight/pando",
+  "v27_links_found": "pluralsight/pando",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "pluralsight/pando",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "priceline-priceline-one": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "priceline-priceline-one-2": {
+  "v27_primary": "priceline/design-system",
+  "v27_links_found": "priceline/design-system,priceline/design-system-sketch",
+  "npm_repository": "priceline/design-system",
+  "github_repo": "priceline/design-system",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [
+   [
+    "priceline/design-system-sketch",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "3957274ab04a9f19221817f1124aa53708c64092",
+  "head_commit_date": "2026-05-06"
+ },
+ "chameleon": {
+  "v27_primary": "pusher/chameleon",
+  "v27_links_found": "pusher/chameleon",
+  "npm_repository": "pusher/chameleon",
+  "github_repo": "pusher/chameleon",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "5b5462bf9fab16f399bd55835a1b3fe92e145f2a",
+  "head_commit_date": "2020-06-01"
+ },
+ "quicken-loans-spark-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "radix-ui": {
+  "v27_primary": "radix-ui/themes",
+  "v27_links_found": "radix-ui/themes",
+  "npm_repository": "",
+  "github_repo": "radix-ui/themes",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "1faff10ac26ae17f09944d418c6949b93fc6b566",
+  "head_commit_date": "2026-04-11"
+ },
+ "rambler": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ratio": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "react95": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "React95/React95",
+  "github_repo": "React95/React95",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "ee5e4ba7f755123c9761873efde9a3bb4f365f48",
+  "head_commit_date": "2026-11-12"
+ },
+ "patternfly-design-system": {
+  "v27_primary": "patternfly/patternfly",
+  "v27_links_found": "orgs/patternfly,patternfly/patternfly",
+  "npm_repository": "",
+  "github_repo": "patternfly/patternfly",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [
+   [
+    "orgs/patternfly",
+    "not_a_repository_path"
+   ]
+  ],
+  "head_sha": "3a1f4f5431c14fa9cdbd7bc3630104a08182cc3c",
+  "head_commit_date": "2026-11-12"
+ },
+ "cedar": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "rendition": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "reshaped": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "reshaped-ui/reshaped",
+  "github_repo": "reshaped-ui/reshaped",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "bca54dc0c0a6b5b0253c21e9a22a3d67c41e3ee3",
+  "head_commit_date": "2026-11-14"
+ },
+ "royal-canins-design-language": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "luna": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "lightning-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "tizen-circularui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "fiori": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "fiori-fundamentals": {
+  "v27_primary": "SAP/fundamental",
+  "v27_links_found": "SAP/fundamental,SAP/fundamental-ngx,SAP/fundamental-styles",
+  "npm_repository": "",
+  "github_repo": "SAP/fundamental",
+  "github_repo_basis": "pages_host",
+  "rejected": [
+   [
+    "SAP/fundamental-ngx",
+    "related_repo_same_owner"
+   ],
+   [
+    "SAP/fundamental-styles",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "a045fd97f39074144e92b2b171e638a2dbe01275",
+  "head_commit_date": "2026-05-23"
+ },
+ "sap-openui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "tegel": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "scania-digital-design-system/tegel",
+  "github_repo": "scania-digital-design-system/tegel",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "3247895a2caa376e1ebc7aa3d0ac1b921e3989cb",
+  "head_commit_date": "2026-11-12"
+ },
+ "scania-digital-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "braid-design-system": {
+  "v27_primary": "seek-oss/braid-design-system",
+  "v27_links_found": "seek-oss/braid-design-system",
+  "npm_repository": "seek-oss/braid-design-system",
+  "github_repo": "seek-oss/braid-design-system",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "00afd8a6f0ad15b4b3f5e3d86bbfd8598c83d9be",
+  "head_commit_date": "2026-11-13"
+ },
+ "seek-style-guide": {
+  "v27_primary": "seek-oss/seek-style-guide",
+  "v27_links_found": "seek-oss/seek-style-guide",
+  "npm_repository": "seek-oss/seek-style-guide",
+  "github_repo": "seek-oss/seek-style-guide",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "dc1c26e74ec991d6c2a8d5f2486b70592936beb3",
+  "head_commit_date": "2020-08-07"
+ },
+ "evergreen": {
+  "v27_primary": "segmentio/evergreen",
+  "v27_links_found": "segmentio/evergreen",
+  "npm_repository": "segmentio/evergreen",
+  "github_repo": "segmentio/evergreen",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "9b774aee2d794f6cf2f73a054bd33066ca5898a9",
+  "head_commit_date": "2025-06-11"
+ },
+ "semantic-ui": {
+  "v27_primary": "Semantic-Org/Semantic-UI",
+  "v27_links_found": "Semantic-Org/Semantic-UI",
+  "npm_repository": "Semantic-Org/Semantic-UI",
+  "github_repo": "Semantic-Org/Semantic-UI",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "597843ab84d565cccfd8fd7719416350ae73e734",
+  "head_commit_date": "2024-11-27"
+ },
+ "semi-design": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "DouyinFE/semi-design",
+  "github_repo": "DouyinFE/semi-design",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "e3c6fc48163e92dcb81df4619fa44ab3cf7525ea",
+  "head_commit_date": "2026-11-12"
+ },
+ "intergalactic": {
+  "v27_primary": "semrush/intergalactic",
+  "v27_links_found": "semrush/intergalactic",
+  "npm_repository": "semrush/intergalactic",
+  "github_repo": "semrush/intergalactic",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "ab8775f9e206971482beb7e31be1e320f78fe8d2",
+  "head_commit_date": "2026-11-13"
+ },
+ "servicenow-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "anvil": {
+  "v27_primary": "servicetitan/hammer",
+  "v27_links_found": "pacocoursey/next-themes,servicetitan/hammer",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "servicetitan/hammer",
+    "not_readable_anonymously"
+   ],
+   [
+    "pacocoursey/next-themes",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "polaris": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "Shopify/polaris",
+  "github_repo": "Shopify/polaris",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "3f7954ae42fabf26d63cee68c23ceebfd7ef0972",
+  "head_commit_date": "2026-09-10"
+ },
+ "siemens-ix": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "siemens/ix",
+  "github_repo": "siemens/ix",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "2b6d8b015cfdfb5532771564f04a87a220ee4a2f",
+  "head_commit_date": "2026-11-13"
+ },
+ "singapore-government-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "pandaui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "intelligence-community-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "necolas/normalize.css",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "necolas/normalize.css",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "sky-toolkit": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "skyscanner-backpack": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "Skyscanner/backpack",
+  "github_repo": "Skyscanner/backpack",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "2445895e69e4dcff1e2a09d6afb772faf6cb109a",
+  "head_commit_date": "2026-08-05"
+ },
+ "skyscanner-backpack-2": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "sparebank-1-designsystem": {
+  "v27_primary": "SpareBank1/designsystem",
+  "v27_links_found": "SpareBank1/designsystem,necolas/normalize.css",
+  "npm_repository": "SpareBank1/designsystem",
+  "github_repo": "SpareBank1/designsystem",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "necolas/normalize.css",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "4be6c319bb0e6d5c8039fa225c801b0d7344004b",
+  "head_commit_date": "2026-11-09"
+ },
+ "seeds": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "stacks": {
+  "v27_primary": "StackExchange/Stacks",
+  "v27_links_found": "StackExchange/Stacks",
+  "npm_repository": "",
+  "github_repo": "StackExchange/Stacks",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "58415679bd4ed40c8eb2d353f510dbe7c405808e",
+  "head_commit_date": "2026-11-12"
+ },
+ "starbucks-style-guide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "digital-nsw": {
+  "v27_primary": "digitalnsw/nsw-design-system",
+  "v27_links_found": "digitalnsw/nsw-design-system",
+  "npm_repository": "NSWGTP/nsw-design-system",
+  "github_repo": "NSWGTP/nsw-design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "digitalnsw/nsw-design-system",
+    "third_party_or_superseded_repo"
+   ]
+  ],
+  "head_sha": "a0eb67151ba8bd4e1f101611e0c53abc80105c41",
+  "head_commit_date": "2026-11-06"
+ },
+ "studyportals-styleguide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "studyportals/styles-components",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "studyportals/styles-components",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "circuitui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "teambition-clarity-design": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mistica": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "thumbprint": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "portinari-ui": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "transport-for-west-midlands": {
+  "v27_primary": "wmcadigital/wmn-design-system",
+  "v27_links_found": "en/free-pro-team,wmcadigital/wmn-design-system",
+  "npm_repository": "wmcadigital/wmn-design-system",
+  "github_repo": "wmcadigital/wmn-design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "en/free-pro-team",
+    "not_a_repository_path"
+   ]
+  ],
+  "head_sha": "fdffb94b3dee486918240b09e76c637262a11a16",
+  "head_commit_date": "2026-06-01"
+ },
+ "nachos": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "paste": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "u-s-web-design-system": {
+  "v27_primary": "uswds/uswds",
+  "v27_links_found": "uswds/uswds",
+  "npm_repository": "uswds/uswds",
+  "github_repo": "uswds/uswds",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "029d6d792241b3b4107a630590a27ee951a152b5",
+  "head_commit_date": "2026-10-09"
+ },
+ "base-web": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "cms-design-system": {
+  "v27_primary": "CMSgov/design-system",
+  "v27_links_found": "CMSgov/design-system",
+  "npm_repository": "",
+  "github_repo": "CMSgov/design-system",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "269a1abeb3159824800e134064db8a7b35821ccd",
+  "head_commit_date": "2026-11-10"
+ },
+ "uspto-ui-design-library": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "astro": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "usa-jobs-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ustyle": {
+  "v27_primary": "uswitch/ustyle",
+  "v27_links_found": "uswitch/ustyle",
+  "npm_repository": "uswitch/ustyle",
+  "github_repo": "uswitch/ustyle",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "f0b1011a33fa6241cdc3eece9a7d7c9a577e7c3e",
+  "head_commit_date": "2022-09-14"
+ },
+ "geist": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "vimeo-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "clarity-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "volvo": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "vtex-styleguide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "vue-design-system": {
+  "v27_primary": "arielsalminen/vue-design-system",
+  "v27_links_found": "arielsalminen/vue-design-system",
+  "npm_repository": "",
+  "github_repo": "arielsalminen/vue-design-system",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "38c4c43613029bddec43fb79316ab582197496ce",
+  "head_commit_date": "2023-01-24"
+ },
+ "washington-post-design-system-wpds": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "momentum-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "momentum-design/momentum-ui",
+  "github_repo": "momentum-design/momentum-ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "8202b795a02134512ee035ba17c55dbd28bff33b",
+  "head_commit_date": "2026-11-10"
+ },
+ "welcome-ui": {
+  "v27_primary": "WTTJ/welcome-ui",
+  "v27_links_found": "WTTJ/welcome-ui",
+  "npm_repository": "WTTJ/welcome-ui",
+  "github_repo": "WTTJ/welcome-ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "c49af3e0282ee228c3f2c16ecee67d21e41e00b9",
+  "head_commit_date": "2026-11-10"
+ },
+ "gel": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "WestpacGEL/GEL-next",
+  "github_repo": "WestpacGEL/GEL-next",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "1ea229159fa5c42b647730e1dfe8447af9581ee4",
+  "head_commit_date": "2026-10-23"
+ },
+ "ray": {
+  "v27_primary": "wework/ray",
+  "v27_links_found": "necolas/normalize.css,wework/ray",
+  "npm_repository": "wework/ray",
+  "github_repo": "wework/ray",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "necolas/normalize.css",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "0cb5d6d55100f92567d7432f497eb4a431054665",
+  "head_commit_date": "2021-08-24"
+ },
+ "wise-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "lost-my-name-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "wonderbly-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "wanda-design-system": {
+  "v27_primary": "wonderflow-bv/wanda",
+  "v27_links_found": "wonderflow-bv/wanda",
+  "npm_repository": "",
+  "github_repo": "wonderflow-bv/wanda",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "1377634c4eab36a2c78e83cf86fc6c0a38361b6d",
+  "head_commit_date": "2026-11-11"
+ },
+ "workday-canvas": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "Workday/canvas-kit",
+  "github_repo": "Workday/canvas-kit",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "0bad6046e17e2103e5043f4fc758d03db6dfa394",
+  "head_commit_date": "2026-11-10"
+ },
+ "yelp-styleguide": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "garden": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "zendeskgarden/react-components",
+  "github_repo_basis": "manual_review",
+  "rejected": [],
+  "head_sha": "2bdc8f86f0eb1db10f97c252f14dee353a0a842c",
+  "head_commit_date": "2026-11-10"
+ },
+ "designsystemet": {
+  "v27_primary": "digdir/designsystemet",
+  "v27_links_found": "digdir/designsystemet",
+  "npm_repository": "digdir/designsystemet",
+  "github_repo": "digdir/designsystemet",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "c3e7cee486d1120b5ff32ee1168deeda6cf0a6fd",
+  "head_commit_date": "2026-11-13"
+ },
+ "nordhealth": {
+  "v27_primary": "nordhealth/nord-design-system",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "nordhealth/nord-design-system",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "teamleader-ui": {
+  "v27_primary": "teamleadercrm/ui",
+  "v27_links_found": "",
+  "npm_repository": "teamleadercrm/ui",
+  "github_repo": "teamleadercrm/ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "3fbdf35660ef18b161c9f4e7fe47dd5628864c06",
+  "head_commit_date": "2024-02-01"
+ },
+ "monday-vibe": {
+  "v27_primary": "mondaycom/vibe",
+  "v27_links_found": "",
+  "npm_repository": "mondaycom/vibe",
+  "github_repo": "mondaycom/vibe",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "38d6c627eb94955ef910f0e63bd4494222477bc6",
+  "head_commit_date": "2026-11-10"
+ },
+ "microsoft-fluent-2": {
+  "v27_primary": "microsoft/fluentui",
+  "v27_links_found": "",
+  "npm_repository": "microsoft/fluentui",
+  "github_repo": "microsoft/fluentui",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+  "head_commit_date": "2026-11-12"
+ },
+ "wikimedia-codex": {
+  "v27_primary": "wikimedia/design-codex",
+  "v27_links_found": "wikimedia/design-codex",
+  "npm_repository": "",
+  "github_repo": "wikimedia/design-codex",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "fdd3c12b7b5d34a0123fd916e60183cbfaf92a99",
+  "head_commit_date": "2026-11-12"
+ },
+ "salesforce-lightning-design-system": {
+  "v27_primary": "salesforce-ux/design-system",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "salesforce-ux/design-system",
+  "github_repo_basis": "readme_links_homepage",
+  "rejected": [],
+  "head_sha": "9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2",
+  "head_commit_date": "2026-06-02"
+ },
+ "esri-calcite": {
+  "v27_primary": "Esri/calcite-design-system",
+  "v27_links_found": "",
+  "npm_repository": "Esri/calcite-design-system",
+  "github_repo": "Esri/calcite-design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "dafdf3b3ac9c1bbbe7b687580f00edc4d4bfd289",
+  "head_commit_date": "2026-11-14"
+ },
+ "rei-cedar": {
+  "v27_primary": "rei/rei-cedar",
+  "v27_links_found": "",
+  "npm_repository": "rei/rei-cedar",
+  "github_repo": "rei/rei-cedar",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "cc345ce4c47714379e44aa55143d27846e051733",
+  "head_commit_date": "2026-09-29"
+ },
+ "sumup-circuit-ui": {
+  "v27_primary": "sumup-oss/circuit-ui",
+  "v27_links_found": "",
+  "npm_repository": "sumup-oss/circuit-ui",
+  "github_repo": "sumup-oss/circuit-ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "4def650d64958a2239038f89c5ba82b5e399294e",
+  "head_commit_date": "2026-11-14"
+ },
+ "thumbtack-thumbprint": {
+  "v27_primary": "thumbtack/thumbprint",
+  "v27_links_found": "",
+  "npm_repository": "thumbtack/thumbprint",
+  "github_repo": "thumbtack/thumbprint",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "349f3c6588ea1df8ea0eeea9a610f6a548fc7bcc",
+  "head_commit_date": "2024-09-16"
+ },
+ "ontario-design-system": {
+  "v27_primary": "ontario-lrc/ontario-design-system-component-library",
+  "v27_links_found": "",
+  "npm_repository": "ongov/ontario-design-system",
+  "github_repo": "ongov/ontario-design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "ontario-lrc/ontario-design-system-component-library",
+    "third_party_or_superseded_repo"
+   ]
+  ],
+  "head_sha": "5521461a964e4c1108707064707bde98834de6d6",
+  "head_commit_date": "2026-11-12"
+ },
+ "jetbrains-ring-ui": {
+  "v27_primary": "JetBrains/ring-ui",
+  "v27_links_found": "",
+  "npm_repository": "JetBrains/ring-ui",
+  "github_repo": "JetBrains/ring-ui",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "1abede03c86bea88dae3f76b51c05b49745eefa8",
+  "head_commit_date": "2026-10-30"
+ },
+ "clarity-vmware": {
+  "v27_primary": "vmware/clarity",
+  "v27_links_found": "",
+  "npm_repository": "vmware-clarity/ng-clarity",
+  "github_repo": "vmware-clarity/ng-clarity",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "vmware/clarity",
+    "third_party_or_superseded_repo"
+   ]
+  ],
+  "head_sha": "b4569f56eecef5980d76bd7e23ff4be57f5e5b84",
+  "head_commit_date": "2026-11-13"
+ },
+ "dropbox-scooter": {
+  "v27_primary": "dropbox/scooter",
+  "v27_links_found": "dropbox/scooter",
+  "npm_repository": "dropbox/scooter",
+  "github_repo": "dropbox/scooter",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "d906513485e560a7cf6de102f2b69af9ac220c7c",
+  "head_commit_date": "2018-06-22"
+ },
+ "wunderui": {
+  "v27_primary": "wunder-ui/wunderui",
+  "v27_links_found": "wunder-ui/wunderui",
+  "npm_repository": "wunder-ui/wunderui",
+  "github_repo": "wunder-ui/wunderui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "57259119c43a131074b06f0be7efe86a874f3025",
+  "head_commit_date": "2026-11-10"
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "v27_primary": "https://gitlab.com/arbetsformedlingen/designsystem/digi",
+  "v27_links_found": "",
+  "npm_repository": "gitlab:arbetsformedlingen/designsystem/digi",
+  "github_repo": "gitlab:arbetsformedlingen/designsystem/digi",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "21c88150a2ce32ffab0ed624eb78f9f7fd6c891c",
+  "head_commit_date": "2026-11-11"
+ },
+ "hedwig-design-system": {
+  "v27_primary": "bring/hedwig-design-system",
+  "v27_links_found": "",
+  "npm_repository": "bring/hedwig-design-system",
+  "github_repo": "bring/hedwig-design-system",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "1ad7a92ff8b2c1807108f910dc75bf02002fa74b",
+  "head_commit_date": "2026-11-13"
+ },
+ "aegov-design-system": {
+  "v27_primary": "TDRA-ae/aegov-dls",
+  "v27_links_found": "TDRA-ae/aegov-dls",
+  "npm_repository": "TDRA-ae/aegov-dls",
+  "github_repo": "TDRA-ae/aegov-dls",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "b413c0485d22a3258a3ec70c8246b79966c380f4",
+  "head_commit_date": "2026-06-02"
+ },
+ "power-home-remodeling-playbook": {
+  "v27_primary": "powerhome/playbook",
+  "v27_links_found": "",
+  "npm_repository": "powerhome/playbook",
+  "github_repo": "powerhome/playbook",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "e90a4f31e01e9b70df019a3c44478d18ed4fd112",
+  "head_commit_date": "2026-11-13"
+ },
+ "altinn-components": {
+  "v27_primary": "Altinn/altinn-components",
+  "v27_links_found": "",
+  "npm_repository": "Altinn/altinn-components",
+  "github_repo": "Altinn/altinn-components",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "be4971b43107925d8f95db88cc97860b645d37e5",
+  "head_commit_date": "2026-11-11"
+ },
+ "brainly-style-guide-2": {
+  "v27_primary": "brainly/style-guide",
+  "v27_links_found": "",
+  "npm_repository": "brainly/style-guide",
+  "github_repo": "brainly/style-guide",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "d214e0363773c26fa5b0037d0424a26ef5207055",
+  "head_commit_date": "2026-10-23"
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "v27_primary": "pluralsight/design-system",
+  "v27_links_found": "pluralsight/pando",
+  "npm_repository": "pluralsight/design-system",
+  "github_repo": "pluralsight/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "pluralsight/pando",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "16091f970bf060e181dde8cb9180fab5a87b1320",
+  "head_commit_date": "2023-01-19"
+ },
+ "portinari-ui-portinari-style": {
+  "v27_primary": "portinariui/portinari-style",
+  "v27_links_found": "",
+  "npm_repository": "portinariui/portinari-style",
+  "github_repo": "portinariui/portinari-style",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "bd762f965f19ff2c327fbb9ee0973922d9a84d92",
+  "head_commit_date": "2026-11-10"
+ },
+ "eos-design-system-eos-ds": {
+  "v27_primary": "SUSE-UIUX/eos",
+  "v27_links_found": "",
+  "npm_repository": "gitlab:SUSE-UIUX/eos-ds-npm",
+  "github_repo": "gitlab:SUSE-UIUX/eos-ds-npm",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [
+   [
+    "SUSE-UIUX/eos",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "0dc99e070b43c5f79c34cd2737db0ae8526929cd",
+  "head_commit_date": "2021-11-10"
+ },
+ "auth0-styleguide-react-components": {
+  "v27_primary": "auth0/styleguide",
+  "v27_links_found": "",
+  "npm_repository": "auth0/styleguide",
+  "github_repo": "auth0/styleguide",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "069e3f0df69b3ce4f60c9c23a30cb493f3dc69b4",
+  "head_commit_date": "2026-01-14"
+ },
+ "wedges": {
+  "v27_primary": "lmsqueezy/wedges",
+  "v27_links_found": "lmsqueezy/wedges",
+  "npm_repository": "lmsqueezy/wedges",
+  "github_repo": "lmsqueezy/wedges",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "3bbfc85a8213d768c90d4f3ba9d9775b8f7e66d7",
+  "head_commit_date": "2025-12-12"
+ },
+ "audi-ui-2": {
+  "v27_primary": "audi/audi-ui",
+  "v27_links_found": "",
+  "npm_repository": "audi/audi-ui",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "audi/audi-ui",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "alfa-feather-arui-feather": {
+  "v27_primary": "alfa-laboratory/arui-feather",
+  "v27_links_found": "",
+  "npm_repository": "alfa-laboratory/arui-feather",
+  "github_repo": "alfa-laboratory/arui-feather",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "d40f57bd56b9b8836fa84dfdf46913ba098c0724",
+  "head_commit_date": "2021-12-13"
+ },
+ "foundation-design-system": {
+  "v27_primary": "envato/foundation-design-system",
+  "v27_links_found": "",
+  "npm_repository": "envato/foundation-design-system",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "envato/foundation-design-system",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "v27_primary": "GouvernementFR/dsfr",
+  "v27_links_found": "",
+  "npm_repository": "GouvernementFR/dsfr",
+  "github_repo": "GouvernementFR/dsfr",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "f18688f7292dc3c45322a1e203923291b18b7022",
+  "head_commit_date": "2026-10-12"
+ },
+ "digital-agency-design-system-dads": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gov-br-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "poncho": {
+  "v27_primary": "argob/poncho",
+  "v27_links_found": "argob/poncho",
+  "npm_repository": "argob/poncho",
+  "github_repo": "argob/poncho",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "de6a86e643ff264b5206cb334787d519daf995d9",
+  "head_commit_date": "2026-10-27"
+ },
+ "nl-design-system": {
+  "v27_primary": "nl-design-system",
+  "v27_links_found": "nl-design-system/utrecht,nl-design-system/denhaag,nl-design-system/amsterdam,nl-design-system/rotterdam,nl-design-system/tilburg,nl-design-system/rvo,nl-design-system/lux,nl-design-system/rijkshuisstijl-community",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "nl-design-system",
+    "not_a_repository_path"
+   ],
+   [
+    "nl-design-system/utrecht",
+    "no_reference_to_system"
+   ],
+   [
+    "nl-design-system/denhaag",
+    "no_reference_to_system"
+   ],
+   [
+    "nl-design-system/amsterdam",
+    "no_reference_to_system"
+   ],
+   [
+    "nl-design-system/rvo",
+    "no_reference_to_system"
+   ],
+   [
+    "nl-design-system/rotterdam",
+    "manual_review_municipal_or_community_implementation_not_the_system"
+   ],
+   [
+    "nl-design-system/tilburg",
+    "manual_review_municipal_or_community_implementation_not_the_system"
+   ],
+   [
+    "nl-design-system/lux",
+    "manual_review_municipal_or_community_implementation_not_the_system"
+   ],
+   [
+    "nl-design-system/rijkshuisstijl-community",
+    "manual_review_municipal_or_community_implementation_not_the_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "styleguide-der-bundesregierung": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "kern-ux-designsystem": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "agora-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "government-of-ireland-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "suomi-fi-design-system": {
+  "v27_primary": "vrk-kpa/suomifi-design-system",
+  "v27_links_found": "vrk-kpa/suomifi-ui-components",
+  "npm_repository": "vrk-kpa/suomifi-ui-components",
+  "github_repo": "vrk-kpa/suomifi-ui-components",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [
+   [
+    "vrk-kpa/suomifi-design-system",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "d2871589c46d538dedfaf6090e65d207fb3e5be4",
+  "head_commit_date": "2026-11-10"
+ },
+ "gov-gr-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gov-cz-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "scottish-government-design-system": {
+  "v27_primary": "scottish-government/design-system",
+  "v27_links_found": "scottish-government-design-system/design-system",
+  "npm_repository": "scottish-government-design-system/design-system",
+  "github_repo": "scottish-government-design-system/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "scottish-government/design-system",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "dd27eae5834acaa10cdede927c282bcb48566aea",
+  "head_commit_date": "2026-11-12"
+ },
+ "australian-government-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "mayflower": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "guia-de-estilos-y-plantillas": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "utrecht-design-system-wip": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "diia-open-source/be-pkg-design-system",
+  "github_repo": "diia-open-source/be-pkg-design-system",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "d17f0b2a11da654d59efedb9c7c7ab31e21a6f8a",
+  "head_commit_date": "2026-11-05"
+ },
+ "undp-design-system": {
+  "v27_primary": "undp/design-system",
+  "v27_links_found": "",
+  "npm_repository": "undp/design-system",
+  "github_repo": "undp/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "dd75b2c76b1526293ef12afc05aa8712c6a0c34b",
+  "head_commit_date": "2026-10-30"
+ },
+ "unicef-design-system": {
+  "v27_primary": "unicef/design-system",
+  "v27_links_found": "",
+  "npm_repository": "unicef/design-system",
+  "github_repo": "unicef/design-system",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "6360bd9fa8d7fbd06fa829d5b96a0867e60d1900",
+  "head_commit_date": "2020-12-15"
+ },
+ "wfp-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "who-data-design-language": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "the-loop-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "europa-component-library-ecl": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "hse-design-system-service-manual": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "gov-cy-unified-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "gov-cy/govcy-frontend-renderer",
+  "github_repo": "gov-cy/govcy-frontend-renderer",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "ff8eedf2e924568f0607369ef70ee959032f5e2e",
+  "head_commit_date": "2026-11-02"
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nhs-uk-frontend-react-components": {
+  "v27_primary": "NHSDigital/nhsuk-react-components",
+  "v27_links_found": "NHSDigital/nhsuk-react-components",
+  "npm_repository": "NHSDigital/nhsuk-react-components",
+  "github_repo": "NHSDigital/nhsuk-react-components",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "f868e754eb94db22c5008b16fda36085c6b4f1e4",
+  "head_commit_date": "2026-11-03"
+ },
+ "ons-design-system": {
+  "v27_primary": "ONSdigital/design-system",
+  "v27_links_found": "ONSdigital/design-system",
+  "npm_repository": "ONSdigital/design-system",
+  "github_repo": "ONSdigital/design-system",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "358b7c997e2a27d04ff5a3e24869d604abcd309e",
+  "head_commit_date": "2026-11-13"
+ },
+ "b-c-design-system-react-components": {
+  "v27_primary": "bcgov/design-system",
+  "v27_links_found": "bcgov/design-system",
+  "npm_repository": "bcgov/design-system",
+  "github_repo": "bcgov/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "f9de3ffc464c184658f87002b2e0da84dbb4c92e",
+  "head_commit_date": "2026-11-12"
+ },
+ "city-of-chicago-chicago-design-system": {
+  "v27_primary": "Chicago/design.chicago.gov",
+  "v27_links_found": "Chicago/design.chicago.gov,Chicago/design-cds-bootstrap",
+  "npm_repository": "",
+  "github_repo": "Chicago/design.chicago.gov",
+  "github_repo_basis": "homepage_links_repo_and_name_match",
+  "rejected": [
+   [
+    "Chicago/design-cds-bootstrap",
+    "related_repo_same_owner"
+   ]
+  ],
+  "head_sha": "a822ca05e2e3c90104d86238f631d6f0204432c3",
+  "head_commit_date": "2026-07-20"
+ },
+ "cod-design-system": {
+  "v27_primary": "CityOfDetroit/COD-Design-System",
+  "v27_links_found": "CityOfDetroit/COD-Design-System",
+  "npm_repository": "CityOfDetroit/COD-Design-System",
+  "github_repo": "CityOfDetroit/COD-Design-System",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "54fcf40caf08be782f63bac16401eafb1dc1b0d5",
+  "head_commit_date": "2026-07-21"
+ },
+ "design-system-amsterdam": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "Amsterdam/design-system",
+  "github_repo": "Amsterdam/design-system",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "720f6f6047943826d78ccbe6df8981e894593548",
+  "head_commit_date": "2026-11-13"
+ },
+ "city-of-toronto-web-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "web-pattern-library": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "queensland-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "red-cross-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "aon-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nedbank-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "california-web-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ucla-brand-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "ucla/UCLA-Design-Systems",
+  "github_repo": "ucla/UCLA-Design-Systems",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "fb76cea4db9635e2a540328f7a60cee73a63b4ef",
+  "head_commit_date": "2026-07-09"
+ },
+ "dataviz-styleguide-unhcr": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "unhcr/dataviz-styleguide",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "unhcr/dataviz-styleguide",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "international-labour-organization/designsystem",
+  "github_repo": "international-labour-organization/designsystem",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "05aec2495a3705758dcf65f9006c0743d49b668e",
+  "head_commit_date": "2026-11-11"
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "UNDataForum/components",
+  "github_repo": "UNDataForum/components",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "64e3b32f3a88cd9880bf029990ee3321ded59237",
+  "head_commit_date": "2021-06-01"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "v27_primary": "bcgov/design-system-web-components",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "bcgov/design-system-web-components",
+  "github_repo_basis": "url_is_repo",
+  "rejected": [],
+  "head_sha": "ef15c45e107e764d14c496a1419bca1d9cc7fe01",
+  "head_commit_date": "2026-11-10"
+ },
+ "nyc-design-system": {
+  "v27_primary": "CityOfNewYork/ACCESS-NYC-PATTERNS",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "CityOfNewYork/ACCESS-NYC-PATTERNS",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nys-design-system-nysds-components": {
+  "v27_primary": "",
+  "v27_links_found": "ITS-HCD/nysds,ITS-HCD/nysds-fonts",
+  "npm_repository": "ITS-HCD/nysds",
+  "github_repo": "ITS-HCD/nysds",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "ITS-HCD/nysds-fonts",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "e5f1a02e8f340e053736ed90636b244465eaf82f",
+  "head_commit_date": "2026-11-13"
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "basel-stadt-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "v27_primary": "NHS-digital-website/design-system",
+  "v27_links_found": "",
+  "npm_repository": "nhsuk/nhsuk-frontend",
+  "github_repo": "nhsuk/nhsuk-frontend",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [
+   [
+    "NHS-digital-website/design-system",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "0141fa405afee2a8ff96c75dcbe6e2b59fd740e7",
+  "head_commit_date": "2026-11-12"
+ },
+ "eufemia": {
+  "v27_primary": "dnbexperience/eufemia",
+  "v27_links_found": "dnbexperience/eufemia",
+  "npm_repository": "dnbexperience/eufemia",
+  "github_repo": "dnbexperience/eufemia",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "24d02da933565aa08fa6ea0036e7ddc80eac0c36",
+  "head_commit_date": "2026-11-13"
+ },
+ "green-design-system": {
+  "v27_primary": "seb-oss/green",
+  "v27_links_found": "",
+  "npm_repository": "seb-oss/green",
+  "github_repo": "seb-oss/green",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "2747403c378e39de3736223c46cbe8beb2bfc552",
+  "head_commit_date": "2026-02-23"
+ },
+ "salt-design-system": {
+  "v27_primary": "jpmorganchase/salt-ds",
+  "v27_links_found": "jpmorganchase/salt-ds",
+  "npm_repository": "jpmorganchase/salt-ds",
+  "github_repo": "jpmorganchase/salt-ds",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "e1e38ea4a21aa8ebeada4a68b71f499dd42ae84f",
+  "head_commit_date": "2026-11-13"
+ },
+ "swedbank-pay-design-guide": {
+  "v27_primary": "SwedbankPay/design.swedbankpay.com",
+  "v27_links_found": "",
+  "npm_repository": "swedbankpay/design.swedbankpay.com",
+  "github_repo": "SwedbankPay/design.swedbankpay.com",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "bf4928f33357f2222e5251bbb68b78dd94185f11",
+  "head_commit_date": "2026-11-11"
+ },
+ "bank-of-canada-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "taiga-ui": {
+  "v27_primary": "taiga-family/taiga-ui",
+  "v27_links_found": "",
+  "npm_repository": "taiga-family/taiga-ui",
+  "github_repo": "taiga-family/taiga-ui",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "b05ff82eace61051740c380a706d4df87823bb92",
+  "head_commit_date": "2026-11-13"
+ },
+ "plasma": {
+  "v27_primary": "salute-developers/plasma",
+  "v27_links_found": "",
+  "npm_repository": "salute-developers/plasma",
+  "github_repo": "salute-developers/plasma",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "10934a92d279f2c95f5ea2dec2e6c51a53969526",
+  "head_commit_date": "2026-11-13"
+ },
+ "core-components": {
+  "v27_primary": "core-ds/core-components",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "core-ds/core-components",
+  "github_repo_basis": "pages_host",
+  "rejected": [],
+  "head_sha": "3ff87638182b9642b8e571e3c2636946991c3f08",
+  "head_commit_date": "2026-11-13"
+ },
+ "vienna-ui": {
+  "v27_primary": "Raiffeisen-DGTL/ViennaUI",
+  "v27_links_found": "",
+  "npm_repository": "Raiffeisen-DGTL/ViennaUI",
+  "github_repo": "Raiffeisen-DGTL/ViennaUI",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "fc8324ca0b36be4536d3fb90ea46e0df0b6c9e4c",
+  "head_commit_date": "2025-09-08"
+ },
+ "admiral-design-system": {
+  "v27_primary": "AdmiralDS/react-ui",
+  "v27_links_found": "",
+  "npm_repository": "AdmiralDS/react-ui",
+  "github_repo": "AdmiralDS/react-ui",
+  "github_repo_basis": "pages_host+npm_repository_field",
+  "rejected": [],
+  "head_sha": "5750b9abf67bf62c3db06291d1fb6f7c078585a4",
+  "head_commit_date": "2026-10-06"
+ },
+ "revolut-ui-kit": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "sapphire-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "galatea": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "visa-product-design-system": {
+  "v27_primary": "visa/nova-react",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "visa/nova-react",
+    "no_reference_to_system"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "coinbase-design-system": {
+  "v27_primary": "coinbase/cds",
+  "v27_links_found": "coinbase/cds",
+  "npm_repository": "coinbase/cds",
+  "github_repo": "coinbase/cds",
+  "github_repo_basis": "npm_repository_field+readme_links_homepage",
+  "rejected": [],
+  "head_sha": "fdb195e72ef55c0a34a48dfd8c70539b5ea9fb79",
+  "head_commit_date": "2026-11-13"
+ },
+ "porsche-design-system": {
+  "v27_primary": "porsche-design-system/porsche-design-system",
+  "v27_links_found": "porsche-design-system/porsche-design-system",
+  "npm_repository": "porsche-design-system/porsche-design-system",
+  "github_repo": "porsche-design-system/porsche-design-system",
+  "github_repo_basis": "npm_repository_field",
+  "rejected": [],
+  "head_sha": "d0890e9cd6ca8deca0f94e7d72dade17f66e5f57",
+  "head_commit_date": "2026-11-13"
+ },
+ "skoda-flow": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "seat-cupra-ui-kit": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "seatcode/ds-ui",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [
+   [
+    "seatcode/ds-ui",
+    "not_readable_anonymously"
+   ]
+  ],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "volvo-experience-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "lakefront": {
+  "v27_primary": "ToyotaResearchInstitute/lakefront",
+  "v27_links_found": "",
+  "npm_repository": "ToyotaResearchInstitute/lakefront",
+  "github_repo": "ToyotaResearchInstitute/lakefront",
+  "github_repo_basis": "url_is_repo+npm_repository_field",
+  "rejected": [],
+  "head_sha": "6f8937e374edc93c7b1f5d6b21ca13c85a5f99de",
+  "head_commit_date": "2026-11-11"
+ },
+ "michelin-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ },
+ "renault-design-system": {
+  "v27_primary": "",
+  "v27_links_found": "",
+  "npm_repository": "",
+  "github_repo": "",
+  "github_repo_basis": "",
+  "rejected": [],
+  "head_sha": "",
+  "head_commit_date": ""
+ }
+}

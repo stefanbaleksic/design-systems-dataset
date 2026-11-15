@@ -1,0 +1,2731 @@
+{
+ "mozaic-design-system": {
+  "organisation": "Adeo",
+  "entity": "Q2941497",
+  "entity_label": "Adeo",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "organization"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "auro": {
+  "organisation": "Alaska Airlines",
+  "entity": "Q822614",
+  "entity_label": "Alaska Airlines",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "airline",
+   "public company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "altinn-design-system": {
+  "organisation": "Altinn",
+  "entity": "Q11957606",
+  "entity_label": "Altinn",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "web portal",
+   "website",
+   "data system"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "ant-design": {
+  "organisation": "Ant Financial",
+  "status": "no_entity_qualified"
+ },
+ "at-uikit": {
+  "organisation": "AOTU Labs",
+  "status": "no_entity_found"
+ },
+ "bloom": {
+  "organisation": "Appear here",
+  "status": "no_entity_qualified"
+ },
+ "calcite": {
+  "organisation": "ArcGIS",
+  "entity": "Q104843097",
+  "entity_label": "ArcGIS Pro",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "computer program",
+   "ESRI product"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "artsy-palette": {
+  "organisation": "Arts",
+  "entity": "Q37538774",
+  "entity_label": "Arts",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "family name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "audi-ui": {
+  "organisation": "Audi",
+  "entity": "Q23317",
+  "entity_label": "Audi AG",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "automobile manufacturer",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "gold-design-system": {
+  "organisation": "Australian Open Source Community",
+  "status": "no_entity_found"
+ },
+ "overdrive": {
+  "organisation": "AutoGuru",
+  "status": "no_entity_found"
+ },
+ "wordpress-com-design-handbook": {
+  "organisation": "Automattic",
+  "entity": "Q2872634",
+  "entity_label": "Automattic",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "cloudscape-design-system": {
+  "organisation": "AWS",
+  "status": "no_entity_qualified"
+ },
+ "amplify-ui": {
+  "organisation": "AWS Amplify",
+  "status": "no_entity_qualified"
+ },
+ "backbase-design-system": {
+  "organisation": "Backbase",
+  "entity": "Q2689579",
+  "entity_label": "Backbase",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "flame-design-system": {
+  "organisation": "Banco Santander",
+  "entity": "Q6496310",
+  "entity_label": "Banco Santander",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "large bank",
+   "public company",
+   "bank",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "barnardos-design-system": {
+  "organisation": "Barnardo’s",
+  "entity": "Q2884670",
+  "entity_label": "Barnardo's",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "organization",
+   "charitable organization"
+  ],
+  "category": "nonprofit",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "global-experience-language-gel": {
+  "organisation": "BBC",
+  "entity": "Q9531",
+  "entity_label": "British Broadcasting Corporation",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "public broadcaster",
+   "online newspaper without paywall"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "skyline": {
+  "organisation": "Benevity",
+  "entity": "Q92498647",
+  "entity_label": "Benevity",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "biings-design-system": {
+  "organisation": "Biings",
+  "status": "no_entity_found"
+ },
+ "uai-design-system": {
+  "organisation": "BLiP",
+  "status": "no_entity_found"
+ },
+ "brainly-style-guide": {
+  "organisation": "Brainly",
+  "entity": "Q16971795",
+  "entity_label": "Brainly",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "dot-com company",
+   "question-and-answer site",
+   "knowledge market",
+   "social networking service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "design": {
+  "organisation": "Brainly",
+  "entity": "Q16971795",
+  "entity_label": "Brainly",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "dot-com company",
+   "question-and-answer site",
+   "knowledge market",
+   "social networking service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "bold-design-system": {
+  "organisation": "Bridge",
+  "entity": "Q12280",
+  "entity_label": "bridge",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "type of structure"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "ui": {
+  "organisation": "Brightcore",
+  "status": "no_entity_found"
+ },
+ "brighte-spark-design-system": {
+  "organisation": "Brighte",
+  "status": "no_entity_qualified"
+ },
+ "nucleus-design-system": {
+  "organisation": "British Gas",
+  "status": "no_entity_qualified"
+ },
+ "arc": {
+  "organisation": "BT",
+  "status": "no_entity_qualified"
+ },
+ "gravity": {
+  "organisation": "Buildit",
+  "status": "no_entity_found"
+ },
+ "solid-style-guide": {
+  "organisation": "BuzzFeed",
+  "entity": "Q5003490",
+  "entity_label": "BuzzFeed",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "media company",
+   "website"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "vanilla-framework": {
+  "organisation": "Canonical",
+  "status": "no_entity_qualified"
+ },
+ "quantum": {
+  "organisation": "Catho",
+  "status": "no_entity_qualified"
+ },
+ "zen": {
+  "organisation": "censhare GmbH",
+  "status": "no_entity_found"
+ },
+ "chakra-ui": {
+  "organisation": "Chakra team",
+  "status": "no_entity_found"
+ },
+ "cf-ui": {
+  "organisation": "Cloudflare",
+  "entity": "Q4778915",
+  "entity_label": "Cloudflare",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "technology company",
+   "online service",
+   "public company",
+   "content delivery network"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "cfpb-design-manual": {
+  "organisation": "Consumer Financial Protection Bureau",
+  "entity": "Q1091543",
+  "entity_label": "Consumer Financial Protection Bureau",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "independent agency of the United States government",
+   "financial regulatory agency"
+  ],
+  "category": "public_sector",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "forma-36": {
+  "organisation": "Contentful",
+  "entity": "Q18348837",
+  "entity_label": "Contentful",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "content management system",
+   "business",
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "kaizen": {
+  "organisation": "Culture Amp",
+  "entity": "Q116927551",
+  "entity_label": "Culture Amp",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "druids": {
+  "organisation": "Datadog",
+  "entity": "Q16248637",
+  "entity_label": "Datadog",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "design-system-vitamin": {
+  "organisation": "Decathlon",
+  "entity": "Q509349",
+  "entity_label": "Decathlon",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "Wikidata item that needs to be split",
+   "sporting goods manufacturer",
+   "Wikipedia overview article"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "decentraland-ui": {
+  "organisation": "Decentraland UI",
+  "status": "no_entity_found"
+ },
+ "e-trade": {
+  "organisation": "Design Language",
+  "entity": "Q1437680",
+  "entity_label": "design language",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "concept",
+   "saying"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "comet": {
+  "organisation": "Discovery Education",
+  "status": "no_entity_qualified"
+ },
+ "drylus": {
+  "organisation": "Drawbotics",
+  "status": "no_entity_found"
+ },
+ "design-guidelines": {
+  "organisation": "Duolingo",
+  "entity": "Q2918660",
+  "entity_label": "Duolingo",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "website",
+   "mobile app",
+   "educational technology",
+   "Esperanto learning tool",
+   "computer-assisted language learning",
+   "Crowdsourcing in Human-Machine Translation",
+   "educational video game"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "barista": {
+  "organisation": "Dynatrace",
+  "entity": "Q25048844",
+  "entity_label": "Dynatrace",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "software company",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "ebay-playbook": {
+  "organisation": "eBay",
+  "entity": "Q58024",
+  "entity_label": "eBay",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "online marketplace",
+   "online community",
+   "classified advertising website",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "skin": {
+  "organisation": "eBay",
+  "entity": "Q58024",
+  "entity_label": "eBay",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "online marketplace",
+   "online community",
+   "classified advertising website",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "elastic-ui-framework": {
+  "organisation": "Elastic UI",
+  "status": "no_entity_found"
+ },
+ "nova": {
+  "organisation": "Elia Group",
+  "entity": "Q1131131",
+  "entity_label": "Elia Group",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "public company",
+   "transmission system operator for electricity"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "fluid": {
+  "organisation": "ENGIE",
+  "entity": "Q13416787",
+  "entity_label": "Engie",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "energy company",
+   "organization",
+   "multinational corporation"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "boundless": {
+  "organisation": "Enigma",
+  "entity": "Q603040",
+  "entity_label": "Enigma",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "open-source video game"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "eds": {
+  "organisation": "Equinor",
+  "entity": "Q1776022",
+  "entity_label": "Equinor ASA",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "commercial organization",
+   "state-owned enterprise",
+   "public company",
+   "oil company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "glu": {
+  "organisation": "Eurostar",
+  "entity": "Q156013",
+  "entity_label": "Eurostar",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "rail brand",
+   "train service",
+   "passenger train service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "frontier": {
+  "organisation": "Family Search",
+  "entity": "Q3066228",
+  "entity_label": "FamilySearch",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "nonprofit organization",
+   "website",
+   "genealogy database"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "origami": {
+  "organisation": "Financial Times",
+  "entity": "Q183399",
+  "entity_label": "Financial Times",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "daily newspaper",
+   "newspaper",
+   "web service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "finastra-design-system": {
+  "organisation": "Finastra",
+  "status": "no_entity_found"
+ },
+ "photon-design-system": {
+  "organisation": "Firefox",
+  "entity": "Q698",
+  "entity_label": "Mozilla Firefox",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "news aggregator",
+   "VoIP software",
+   "web browser",
+   "FTP client",
+   "mobile browser",
+   "free software"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "latitude": {
+  "organisation": "Flexport",
+  "entity": "Q23016856",
+  "entity_label": "Flexport",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "foundation": {
+  "organisation": "Foundation",
+  "entity": "Q157031",
+  "entity_label": "foundation",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "legal term or legal concept",
+   "legal form"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "foyer-design-system": {
+  "organisation": "Foyer",
+  "entity": "Q64831170",
+  "entity_label": "Foyer",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "organization"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "futurelearn-pattern-library": {
+  "organisation": "FutureLearn",
+  "entity": "Q15732971",
+  "entity_label": "FutureLearn",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "website",
+   "massive open online course provider",
+   "education company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "edison-design-system": {
+  "organisation": "GE",
+  "status": "no_entity_qualified"
+ },
+ "predix-design-system": {
+  "organisation": "General Electric",
+  "entity": "Q54173",
+  "entity_label": "General Electric",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "multinational corporation"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "primer": {
+  "organisation": "Github",
+  "entity": "Q364",
+  "entity_label": "GitHub",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "service on Internet",
+   "forge",
+   "data library",
+   "identity provider",
+   "web application",
+   "repository hosting service",
+   "repository web interface",
+   "social networking service",
+   "crowdsourced project",
+   "website",
+   "issue tracking system",
+   "code reviewing software"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "pajamas-design-system": {
+  "organisation": "GitLab",
+  "entity": "Q16639197",
+  "entity_label": "GitLab",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "open science tool",
+   "service on Internet",
+   "forge",
+   "build automation",
+   "bug tracking system",
+   "continuous integration",
+   "free and open-source software",
+   "repository hosting service",
+   "repository web interface",
+   "website",
+   "online community"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "asphalt": {
+  "organisation": "GO-JEK",
+  "status": "no_entity_qualified"
+ },
+ "goldman-sachs-design-system": {
+  "organisation": "Goldman Sachs",
+  "entity": "Q193326",
+  "entity_label": "Goldman Sachs",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "credit institution",
+   "investment bank",
+   "public company",
+   "stock exchange",
+   "bank",
+   "business",
+   "global systemically important bank"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "goodbarber-design-system": {
+  "organisation": "GoodBarber",
+  "entity": "Q105691175",
+  "entity_label": "GoodBarber",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "enterprise",
+   "business",
+   "brand",
+   "mobile app builder platform",
+   "no-code development platform"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "aurora-design-system": {
+  "organisation": "Government of Canada",
+  "entity": "Q422404",
+  "entity_label": "Government of Canada",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "federal government",
+   "executive branch"
+  ],
+  "category": "public_sector",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "canada-ca-design-system": {
+  "organisation": "Government of Canada",
+  "entity": "Q422404",
+  "entity_label": "Government of Canada",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "federal government",
+   "executive branch"
+  ],
+  "category": "public_sector",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "workbench": {
+  "organisation": "Gusto",
+  "entity": "Q20540697",
+  "entity_label": "Gusto",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "unicorn"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "yoga": {
+  "organisation": "Gympass",
+  "entity": "Q99622088",
+  "entity_label": "Gympass",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "enterprise",
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "halstack-design-system": {
+  "organisation": "Halstack",
+  "status": "no_entity_found"
+ },
+ "pulse": {
+  "organisation": "Heartbeat",
+  "entity": "Q4040491",
+  "entity_label": "Heartbeat",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "album"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "hashicorp": {
+  "organisation": "Helios Design System",
+  "status": "no_entity_found"
+ },
+ "help-scout-style-guide": {
+  "organisation": "Help Scout",
+  "entity": "Q29096441",
+  "entity_label": "Help Scout",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "privately held company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "helsinki-design-system": {
+  "organisation": "Helsinki",
+  "entity": "Q1757",
+  "entity_label": "Helsinki",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "city",
+   "metropolis",
+   "municipality of Finland",
+   "big city",
+   "port city"
+  ],
+  "category": "public_sector_local",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "heroki-design": {
+  "organisation": "Heroku",
+  "entity": "Q2350702",
+  "entity_label": "Heroku",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "grommet": {
+  "organisation": "Hewlett Packard",
+  "status": "no_entity_qualified"
+ },
+ "canvas-design-system": {
+  "organisation": "Hubspot",
+  "entity": "Q5926631",
+  "entity_label": "HubSpot",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "software development",
+   "technology",
+   "software company",
+   "technology company",
+   "software developer",
+   "customer relationship management software",
+   "marketing automation",
+   "web application",
+   "software framework"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "uniform": {
+  "organisation": "Hudl",
+  "entity": "Q16253240",
+  "entity_label": "Hudl",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "carbon-design-system": {
+  "organisation": "IBM",
+  "entity": "Q37156",
+  "entity_label": "IBM",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "software company",
+   "business",
+   "enterprise",
+   "technology company",
+   "public company",
+   "professional services firm",
+   "multinational corporation",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "infor-design-system": {
+  "organisation": "Infor",
+  "status": "no_entity_qualified"
+ },
+ "lion": {
+  "organisation": "ING",
+  "status": "no_entity_qualified"
+ },
+ "snacks": {
+  "organisation": "Instacart",
+  "entity": "Q22909236",
+  "entity_label": "Instacart",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "privately held company",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "instructure-ui": {
+  "organisation": "Instructure Inc",
+  "status": "no_entity_found"
+ },
+ "pebble-design-system": {
+  "organisation": "iStreamPlanet",
+  "entity": "Q30637889",
+  "entity_label": "iStreamPlanet",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "subsidiary company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "jetbrains-web-ui": {
+  "organisation": "JetBrains",
+  "entity": "Q1688472",
+  "entity_label": "JetBrains",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "software company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "pharos": {
+  "organisation": "JSTOR",
+  "entity": "Q1420342",
+  "entity_label": "JSTOR",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "organization",
+   "digital library"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "pie": {
+  "organisation": "Just Eat Takeaway",
+  "entity": "Q1359435",
+  "entity_label": "Just Eat Takeaway",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "food delivery"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "sage": {
+  "organisation": "Kajabi",
+  "entity": "Q111736303",
+  "entity_label": "Kajabi",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "company",
+   "technology company",
+   "software company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "kickstartds": {
+  "organisation": "kickstart",
+  "status": "no_entity_qualified"
+ },
+ "orbit": {
+  "organisation": "Kiwi.com",
+  "entity": "Q14890229",
+  "entity_label": "Kiwi.com",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "online travel agency"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "kolibri-public-ui": {
+  "organisation": "KoliBri",
+  "entity": "Q2078491",
+  "entity_label": "Kolibri",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "video game"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "kontur": {
+  "organisation": "Kontur",
+  "entity": "Q37453037",
+  "entity_label": "Kontur",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "family name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "basis-design-system": {
+  "organisation": "Latitude Financial",
+  "status": "no_entity_qualified"
+ },
+ "lexicon": {
+  "organisation": "Liferay",
+  "status": "no_entity_qualified"
+ },
+ "line-design-system": {
+  "organisation": "LINE",
+  "entity": "Q602471",
+  "entity_label": "LINE",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "instant messaging client",
+   "mobile app",
+   "social networking service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "duet": {
+  "organisation": "LocalTapiola",
+  "status": "no_entity_qualified"
+ },
+ "rizzo": {
+  "organisation": "Lonely Planet",
+  "entity": "Q17957",
+  "entity_label": "Lonely Planet",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "book publisher",
+   "travel website"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "lens": {
+  "organisation": "Loom",
+  "entity": "Q173056",
+  "entity_label": "loom",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "physical tool"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "manual": {
+  "organisation": "Louder Than Ten",
+  "status": "no_entity_found"
+ },
+ "group-paradigm": {
+  "organisation": "Mail.ru",
+  "entity": "Q42232",
+  "entity_label": "Mail.ru",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "web portal"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "mailchimp-content-styleguide": {
+  "organisation": "MailChimp",
+  "entity": "Q6735673",
+  "entity_label": "Mailchimp",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "software",
+   "online service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "mailchimp-pattern-library": {
+  "organisation": "MailChimp",
+  "entity": "Q6735673",
+  "entity_label": "Mailchimp",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "software",
+   "online service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "mailchimp-patterns": {
+  "organisation": "MailChimp",
+  "entity": "Q6735673",
+  "entity_label": "Mailchimp",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "software",
+   "online service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "mantine": {
+  "organisation": "Mantine",
+  "entity": "Q2704967",
+  "entity_label": "Mantine",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "water-type Pokémon",
+   "flying-type Pokémon"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "mapbox-base": {
+  "organisation": "Mapbox",
+  "entity": "Q17068357",
+  "entity_label": "Mapbox",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "software company",
+   "startup company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "marvel-styleguide": {
+  "organisation": "Marvel",
+  "status": "no_entity_qualified"
+ },
+ "materialize-css": {
+  "organisation": "Materialize",
+  "entity": "Q96279379",
+  "entity_label": "Materialize",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "free software",
+   "CSS framework",
+   "JavaScript library"
+  ],
+  "category": "open_source_project",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "swarm-design-system": {
+  "organisation": "Meetup",
+  "status": "no_entity_qualified"
+ },
+ "liquid": {
+  "organisation": "Merck",
+  "status": "no_entity_qualified"
+ },
+ "cnvs": {
+  "organisation": "Mesosphere",
+  "entity": "Q162167",
+  "entity_label": "mesosphere",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "atmospheric layer"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "mixpanel-ds": {
+  "organisation": "Mixpanel",
+  "entity": "Q107384441",
+  "entity_label": "mixpanel",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "Python package"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "mongodb-design-system": {
+  "organisation": "MongoDB",
+  "entity": "Q1165204",
+  "entity_label": "MongoDB",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "document-oriented database management system",
+   "NoSQL database management system",
+   "database management system",
+   "source-available software"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "monzo-tone-of-voice": {
+  "organisation": "Monzo",
+  "entity": "Q25206290",
+  "entity_label": "Monzo",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "commercial bank",
+   "mobile app",
+   "website",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "morningstar-design-system": {
+  "organisation": "Morningstar",
+  "entity": "Q1389504",
+  "entity_label": "Morningstar, Inc.",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company",
+   "database",
+   "financial services company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "protocol": {
+  "organisation": "Mozilla",
+  "entity": "Q698",
+  "entity_label": "Mozilla Firefox",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "news aggregator",
+   "VoIP software",
+   "web browser",
+   "FTP client",
+   "mobile browser",
+   "free software"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "acorn": {
+  "organisation": "Mozilla firefox",
+  "entity": "Q698",
+  "entity_label": "Mozilla Firefox",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "news aggregator",
+   "VoIP software",
+   "web browser",
+   "FTP client",
+   "mobile browser",
+   "free software"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "digital-design-guide": {
+  "organisation": "Mutual of Omaha",
+  "entity": "Q17108173",
+  "entity_label": "Mutual of Omaha",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "feelix": {
+  "organisation": "MYOB",
+  "status": "no_entity_qualified"
+ },
+ "nasa-web-design-system": {
+  "organisation": "NASA",
+  "entity": "Q309751",
+  "entity_label": "Nasa",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "taxon"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "fuse": {
+  "organisation": "National Instruments",
+  "entity": "Q1544413",
+  "entity_label": "National Instruments",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "radius": {
+  "organisation": "NationBuilder",
+  "entity": "Q29001016",
+  "entity_label": "NationBuilder",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "content management system"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "neurodiversity-design-system": {
+  "organisation": "Neurodiversity",
+  "status": "no_entity_qualified"
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "organisation": "New Zealand Government",
+  "status": "no_entity_qualified"
+ },
+ "newskit": {
+  "organisation": "News UK",
+  "entity": "Q1105124",
+  "entity_label": "News UK",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "mesh-design-system": {
+  "organisation": "nib",
+  "status": "no_entity_qualified"
+ },
+ "nord-design-system": {
+  "organisation": "Nordhealth",
+  "status": "no_entity_found"
+ },
+ "tractie": {
+  "organisation": "NS Dutch Railways",
+  "status": "no_entity_found"
+ },
+ "nulogy-design-system": {
+  "organisation": "Nulogy",
+  "entity": "Q7069013",
+  "entity_label": "Nulogy",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "opattern": {
+  "organisation": "OPower",
+  "entity": "Q7098529",
+  "entity_label": "Opower",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "alta-ui": {
+  "organisation": "Oracle",
+  "entity": "Q19900",
+  "entity_label": "Oracle Corporation",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "public company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "redwood": {
+  "organisation": "Oracle",
+  "entity": "Q19900",
+  "entity_label": "Oracle Corporation",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "public company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "blueprint": {
+  "organisation": "Palantir",
+  "status": "no_entity_qualified"
+ },
+ "graphite-design-system": {
+  "organisation": "PAQT",
+  "status": "no_entity_qualified"
+ },
+ "studio": {
+  "organisation": "Patreon",
+  "entity": "Q15861362",
+  "entity_label": "Patreon",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "patronage website"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "patternfly": {
+  "organisation": "PatternFly",
+  "status": "no_entity_found"
+ },
+ "bolt-design-system": {
+  "organisation": "Pega Digital",
+  "status": "no_entity_found"
+ },
+ "pega-cosmos": {
+  "organisation": "Pegasystems",
+  "entity": "Q7160600",
+  "entity_label": "Pegasystems",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "gestalt": {
+  "organisation": "Pinterest",
+  "status": "no_entity_qualified"
+ },
+ "pivotal-ui": {
+  "organisation": "Pivotal software",
+  "entity": "Q16335785",
+  "entity_label": "Pivotal Software",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "pluralsight-design-system": {
+  "organisation": "Pluralsight",
+  "entity": "Q19757566",
+  "entity_label": "Pluralsight",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "priceline-priceline-one": {
+  "organisation": "Priceline",
+  "entity": "Q7242652",
+  "entity_label": "Priceline",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "online pharmacy",
+   "retail chain"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "priceline-priceline-one-2": {
+  "organisation": "Priceline",
+  "entity": "Q7242652",
+  "entity_label": "Priceline",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "online pharmacy",
+   "retail chain"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "chameleon": {
+  "organisation": "Pusher",
+  "entity": "Q108423850",
+  "entity_label": "Pusher",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "human"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "quicken-loans-spark-design-system": {
+  "organisation": "Quicken Loans",
+  "status": "no_entity_qualified"
+ },
+ "radix-ui": {
+  "organisation": "Radix",
+  "entity": "Q287565",
+  "entity_label": "Radix",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "taxon"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "rambler": {
+  "organisation": "Rambler",
+  "status": "no_entity_qualified"
+ },
+ "ratio": {
+  "organisation": "Rambler",
+  "entity": "Q1758666",
+  "entity_label": "Rambler",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "search engine",
+   "web portal",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "react95": {
+  "organisation": "React95",
+  "status": "no_entity_found"
+ },
+ "patternfly-design-system": {
+  "organisation": "Red Hat",
+  "entity": "Q485593",
+  "entity_label": "Red Hat",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "cedar": {
+  "organisation": "REI",
+  "entity": "Q37270869",
+  "entity_label": "Rei",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "family name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "rendition": {
+  "organisation": "Rendition",
+  "entity": "Q7312848",
+  "entity_label": "Rendition",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "video game"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "reshaped": {
+  "organisation": "Reshaped",
+  "status": "no_entity_qualified"
+ },
+ "royal-canins-design-language": {
+  "organisation": "Royal Canin",
+  "entity": "Q1849609",
+  "entity_label": "Royal Canin",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "food manufacturer"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "luna": {
+  "organisation": "Sainsbury's",
+  "entity": "Q152096",
+  "entity_label": "Sainsbury's",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "supermarket chain",
+   "brick and mortar",
+   "public company",
+   "gas station chain"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "lightning-design-system": {
+  "organisation": "Salesforce",
+  "entity": "Q941127",
+  "entity_label": "Salesforce",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "software company",
+   "enterprise",
+   "public company",
+   "technology company",
+   "software developer"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "tizen-circularui": {
+  "organisation": "Samsung",
+  "entity": "Q20718",
+  "entity_label": "Samsung Electronics",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "fiori": {
+  "organisation": "SAP",
+  "status": "no_entity_found"
+ },
+ "fiori-fundamentals": {
+  "organisation": "SAP",
+  "entity": "Q552581",
+  "entity_label": "SAP",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "software company",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "sap-openui": {
+  "organisation": "SAP OpenUI",
+  "status": "no_entity_found"
+ },
+ "tegel": {
+  "organisation": "Scania",
+  "entity": "Q219960",
+  "entity_label": "Scania",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "commercial vehicle manufacturer",
+   "marque",
+   "subsidiary company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "scania-digital-design-system": {
+  "organisation": "Scania Digital Design System",
+  "status": "no_entity_found"
+ },
+ "braid-design-system": {
+  "organisation": "Seek",
+  "entity": "Q109525067",
+  "entity_label": "Seek",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "mobile app"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "seek-style-guide": {
+  "organisation": "Seek",
+  "entity": "Q109525067",
+  "entity_label": "Seek",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "mobile app"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "evergreen": {
+  "organisation": "Segment",
+  "status": "no_entity_qualified"
+ },
+ "semantic-ui": {
+  "organisation": "Semantic",
+  "status": "no_entity_qualified"
+ },
+ "semi-design": {
+  "organisation": "Semi Design",
+  "status": "no_entity_found"
+ },
+ "intergalactic": {
+  "organisation": "Semrush",
+  "entity": "Q48818116",
+  "entity_label": "Semrush",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "brand",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "servicenow-design-system": {
+  "organisation": "ServiceNow",
+  "entity": "Q7455653",
+  "entity_label": "ServiceNow",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "anvil": {
+  "organisation": "ServiceTitan",
+  "entity": "Q102229056",
+  "entity_label": "ServiceTitan",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "polaris": {
+  "organisation": "Shopify",
+  "entity": "Q7501150",
+  "entity_label": "Shopify",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "enterprise",
+   "public company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "siemens-ix": {
+  "organisation": "Siemens iX",
+  "status": "no_entity_found"
+ },
+ "pandaui": {
+  "organisation": "Sipgate",
+  "entity": "Q2289843",
+  "entity_label": "sipgate",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "sky-toolkit": {
+  "organisation": "Sky Toolkit",
+  "status": "no_entity_found"
+ },
+ "skyscanner-backpack": {
+  "organisation": "Skyscanner",
+  "entity": "Q1319169",
+  "entity_label": "Skyscanner",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "travel website",
+   "search engine",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "skyscanner-backpack-2": {
+  "organisation": "Skyscanner",
+  "entity": "Q1319169",
+  "entity_label": "Skyscanner",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "travel website",
+   "search engine",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "sparebank-1-designsystem": {
+  "organisation": "SpareBank 1",
+  "entity": "Q7573573",
+  "entity_label": "Sparebank 1",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "seeds": {
+  "organisation": "Sprout Social",
+  "entity": "Q17082977",
+  "entity_label": "Sprout Social",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "stacks": {
+  "organisation": "Stack Overflow",
+  "entity": "Q135076457",
+  "entity_label": "STACK OVERFLOW",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "video game"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "starbucks-style-guide": {
+  "organisation": "Starbucks Style Guide",
+  "status": "no_entity_found"
+ },
+ "studyportals-styleguide": {
+  "organisation": "StudyPortals",
+  "entity": "Q16951546",
+  "entity_label": "StudyPortals",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "circuitui": {
+  "organisation": "Sumup",
+  "entity": "Q30589666",
+  "entity_label": "SumUp",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "teambition-clarity-design": {
+  "organisation": "Teambition Clarity Design",
+  "status": "no_entity_found"
+ },
+ "mistica": {
+  "organisation": "Telefónica",
+  "entity": "Q160229",
+  "entity_label": "Telefónica",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "public company",
+   "business",
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "thumbprint": {
+  "organisation": "Thumbtack",
+  "status": "no_entity_qualified"
+ },
+ "portinari-ui": {
+  "organisation": "TOTVS",
+  "entity": "Q20823075",
+  "entity_label": "TOTVS",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "transport-for-west-midlands": {
+  "organisation": "Transport for West Midlands",
+  "entity": "Q7985947",
+  "entity_label": "Transport for West Midlands",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "passenger transport executive"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "nachos": {
+  "organisation": "Trello",
+  "entity": "Q7838011",
+  "entity_label": "Trello",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "productivity software",
+   "project management software",
+   "web application",
+   "software as a service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "paste": {
+  "organisation": "Twilio",
+  "entity": "Q7858039",
+  "entity_label": "Twilio",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "website",
+   "company",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "base-web": {
+  "organisation": "Uber",
+  "entity": "Q780442",
+  "entity_label": "Uber",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "data controller",
+   "software",
+   "public company",
+   "platform company",
+   "Internet booking engine",
+   "food delivery",
+   "online taxi service",
+   "ridesharing company",
+   "organization"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "uspto-ui-design-library": {
+  "organisation": "United States Patent and Trademark Office - USPTO UI Design Library",
+  "status": "no_entity_found"
+ },
+ "astro": {
+  "organisation": "United States Space Force",
+  "entity": "Q55088961",
+  "entity_label": "United States Space Force",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "space force"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "usa-jobs-design-system": {
+  "organisation": "USAJobs",
+  "entity": "Q7865747",
+  "entity_label": "USAJobs",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "website",
+   "employment website",
+   "online database"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "ustyle": {
+  "organisation": "uSwitch",
+  "entity": "Q7875959",
+  "entity_label": "uSwitch",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "geist": {
+  "organisation": "Vercel",
+  "entity": "Q56069184",
+  "entity_label": "Vercel Inc.",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "corporation",
+   "company",
+   "technology company",
+   "platform as a service",
+   "infrastructure as a service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "vimeo-design-system": {
+  "organisation": "Vimeo",
+  "entity": "Q156376",
+  "entity_label": "Vimeo",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "online video platform",
+   "video streaming service",
+   "website",
+   "online community",
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "clarity-design-system": {
+  "organisation": "VMware",
+  "entity": "Q11407",
+  "entity_label": "VMware",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "volvo": {
+  "organisation": "Volvo Cars Web Design System",
+  "status": "no_entity_found"
+ },
+ "vtex-styleguide": {
+  "organisation": "VTEX",
+  "entity": "Q20061707",
+  "entity_label": "VTEX",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "vue-design-system": {
+  "organisation": "Vue Design System",
+  "status": "no_entity_found"
+ },
+ "washington-post-design-system-wpds": {
+  "organisation": "Washington Post",
+  "entity": "Q166032",
+  "entity_label": "The Washington Post",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "daily newspaper",
+   "newspaper",
+   "website"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "momentum-design-system": {
+  "organisation": "Webex",
+  "entity": "Q109942829",
+  "entity_label": "WebEx",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "video-conferencing software",
+   "collaborative software"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "welcome-ui": {
+  "organisation": "Welcome to the Jungle",
+  "entity": "Q943552",
+  "entity_label": "Welcome to the Jungle",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "musical work/composition"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "gel": {
+  "organisation": "Westpac",
+  "entity": "Q2031726",
+  "entity_label": "Westpac",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "bank",
+   "enterprise",
+   "financial institution",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "ray": {
+  "organisation": "WeWork",
+  "entity": "Q19995004",
+  "entity_label": "WeWork",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "real estate company",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "wise-design-system": {
+  "organisation": "Wise",
+  "entity": "Q114772068",
+  "entity_label": "Wise",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "given name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "lost-my-name-design-system": {
+  "organisation": "Wonderbly",
+  "entity": "Q18712419",
+  "entity_label": "Lost my Name",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "public limited company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "wonderbly-design-system": {
+  "organisation": "Wonderbly",
+  "status": "no_entity_qualified"
+ },
+ "wanda-design-system": {
+  "organisation": "Wonderflow",
+  "status": "no_entity_qualified"
+ },
+ "workday-canvas": {
+  "organisation": "Workday",
+  "entity": "Q8034666",
+  "entity_label": "Workday, Inc.",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "yelp-styleguide": {
+  "organisation": "Yelp",
+  "entity": "Q2299611",
+  "entity_label": "Yelp",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "social networking service",
+   "enterprise",
+   "review site",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "garden": {
+  "organisation": "Zendesk",
+  "entity": "Q15401349",
+  "entity_label": "Zendesk",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "software company",
+   "technology company",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "designsystemet": {
+  "organisation": "Digdir",
+  "status": "no_entity_found"
+ },
+ "nordhealth": {
+  "organisation": "Nordhealth",
+  "status": "no_entity_found"
+ },
+ "teamleader-ui": {
+  "organisation": "Teamleader",
+  "entity": "Q139928742",
+  "entity_label": "Teamleader",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "software company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "monday-vibe": {
+  "organisation": "monday.com",
+  "entity": "Q65073369",
+  "entity_label": "monday.com",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "task management",
+   "project management software",
+   "time management",
+   "team management",
+   "customer relationship management software",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "microsoft-fluent-2": {
+  "organisation": "Microsoft",
+  "entity": "Q2283",
+  "entity_label": "Microsoft",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "software company",
+   "technology company",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "wikimedia-codex": {
+  "organisation": "Wikimedia",
+  "entity": "Q565",
+  "entity_label": "Wikimedia Commons",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "Wikimedia content project",
+   "Wikimedia multilingual project",
+   "archives",
+   "wiki with script conversion",
+   "photo library",
+   "user-generated content platform",
+   "search engine"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "salesforce-lightning-design-system": {
+  "organisation": "Salesforce",
+  "entity": "Q941127",
+  "entity_label": "Salesforce",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "software company",
+   "enterprise",
+   "public company",
+   "technology company",
+   "software developer"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "esri-calcite": {
+  "organisation": "Esri",
+  "entity": "Q1045778",
+  "entity_label": "Esri",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "enterprise",
+   "SaaS company",
+   "geospatial company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "rei-cedar": {
+  "organisation": "REI",
+  "entity": "Q37270869",
+  "entity_label": "Rei",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "family name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "sumup-circuit-ui": {
+  "organisation": "SumUp",
+  "entity": "Q30589666",
+  "entity_label": "SumUp",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "thumbtack-thumbprint": {
+  "organisation": "Thumbtack",
+  "status": "no_entity_qualified"
+ },
+ "ontario-design-system": {
+  "organisation": "Government of Ontario",
+  "entity": "Q5589283",
+  "entity_label": "Government of Ontario",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "provincial government of Canada",
+   "executive branch"
+  ],
+  "category": "public_sector",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "jetbrains-ring-ui": {
+  "organisation": "JetBrains",
+  "entity": "Q1688472",
+  "entity_label": "JetBrains",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "software company",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "clarity-vmware": {
+  "organisation": "VMware",
+  "entity": "Q11407",
+  "entity_label": "VMware",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "dropbox-scooter": {
+  "organisation": "Dropbox",
+  "entity": "Q142539",
+  "entity_label": "Dropbox",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "file-hosting service",
+   "client",
+   "application software",
+   "collaboration",
+   "office suite",
+   "filestore",
+   "company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "wunderui": {
+  "organisation": "WunderUI",
+  "status": "no_entity_found"
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "organisation": "Arbetsförmedlingen",
+  "entity": "Q3440237",
+  "entity_label": "Swedish Public Employment Service",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "employment agency",
+   "Swedish government agency"
+  ],
+  "category": "public_sector",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "hedwig-design-system": {
+  "organisation": "Bring",
+  "entity": "Q21456956",
+  "entity_label": "Bring",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "family name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "power-home-remodeling-playbook": {
+  "organisation": "Power Home Remodeling",
+  "status": "no_entity_qualified"
+ },
+ "altinn-components": {
+  "organisation": "Altinn",
+  "entity": "Q11957606",
+  "entity_label": "Altinn",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "web portal",
+   "website",
+   "data system"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "brainly-style-guide-2": {
+  "organisation": "Brainly",
+  "entity": "Q16971795",
+  "entity_label": "Brainly",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "dot-com company",
+   "question-and-answer site",
+   "knowledge market",
+   "social networking service"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "organisation": "Pluralsight",
+  "entity": "Q19757566",
+  "entity_label": "Pluralsight",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "portinari-ui-portinari-style": {
+  "organisation": "TOTVS",
+  "entity": "Q20823075",
+  "entity_label": "TOTVS",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "eos-design-system-eos-ds": {
+  "organisation": "SUSE",
+  "entity": "Q21147308",
+  "entity_label": "Suse",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "female given name"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "auth0-styleguide-react-components": {
+  "organisation": "Auth0",
+  "entity": "Q56072164",
+  "entity_label": "Auth0",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "identity provider"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "wedges": {
+  "organisation": "Lemon Squeezy",
+  "entity": "Q140989022",
+  "entity_label": "",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "audi-ui-2": {
+  "organisation": "Audi",
+  "status": "no_entity_qualified"
+ },
+ "alfa-feather-arui-feather": {
+  "organisation": "Alfa-Bank",
+  "entity": "Q1377835",
+  "entity_label": "Alfa-Bank",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "bank",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "foundation-design-system": {
+  "organisation": "Envato",
+  "entity": "Q5380906",
+  "entity_label": "Envato",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business",
+   "enterprise",
+   "website"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "organisation": "Ukraine – Ministry of Digital Transformation",
+  "status": "no_entity_found"
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "organisation": "United Nations – UN web standards",
+  "status": "no_entity_found"
+ },
+ "aon-design-system": {
+  "organisation": "Aon",
+  "entity": "Q4778680",
+  "entity_label": "Aon",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "taxon"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "nedbank-design-system": {
+  "organisation": "Nedbank",
+  "entity": "Q2751701",
+  "entity_label": "Nedbank",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "business",
+   "bank",
+   "financial institution"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "porsche-design-system": {
+  "organisation": "Porsche",
+  "entity": "Q40993",
+  "entity_label": "Porsche",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "automobile manufacturer",
+   "racecar constructor",
+   "public company"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "skoda-flow": {
+  "organisation": "Skoda Auto",
+  "status": "no_entity_qualified"
+ },
+ "seat-cupra-ui-kit": {
+  "organisation": "SEAT / CUPRA",
+  "status": "no_entity_found"
+ },
+ "volvo-experience-system": {
+  "organisation": "Volvo Group",
+  "entity": "Q163810",
+  "entity_label": "AB Volvo",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "commercial vehicle manufacturer",
+   "public company",
+   "aktiebolag",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "lakefront": {
+  "organisation": "Toyota Research Institute",
+  "entity": "Q24874330",
+  "entity_label": "Toyota Research Institute",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "research institute"
+  ],
+  "category": "",
+  "status": "classes_ambiguous_or_unmapped_or_denied",
+  "check_date": "2026-11-14"
+ },
+ "michelin-design-system": {
+  "organisation": "Michelin",
+  "entity": "Q151107",
+  "entity_label": "Michelin",
+  "basis": "wikidata_website_match",
+  "classes": [
+   "tire manufacturer",
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ },
+ "renault-design-system": {
+  "organisation": "Renault Group",
+  "entity": "Q98590326",
+  "entity_label": "Renault Group",
+  "basis": "wikidata_name_match",
+  "classes": [
+   "business"
+  ],
+  "category": "company",
+  "status": "classified",
+  "check_date": "2026-11-14"
+ }
+}

@@ -1,0 +1,590 @@
+{
+ "@admiral-ds/react-ui": {
+  "auto_raw": 135,
+  "version": "8.69.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@adobe/react-spectrum": {
+  "auto_raw": 81,
+  "version": "3.47.7",
+  "validity": "invalid",
+  "reason": "one_implementation: counts React Spectrum v3 only; Spectrum 2 ships in @react-spectrum/s2 and the design site documents a different set",
+  "basis": "reviewed"
+ },
+ "@alfalab/core-components": {
+  "auto_raw": 0,
+  "version": "50.41.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry types/index.d.ts",
+  "basis": "rule"
+ },
+ "@altinn/altinn-components": {
+  "auto_raw": 130,
+  "version": "0.79.2",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@ama-pt/agora-design-system": {
+  "auto_raw": 104,
+  "version": "4.0.4",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@autoguru/overdrive": {
+  "auto_raw": 70,
+  "version": "6.3.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@aws-amplify/ui-react": {
+  "auto_raw": 45,
+  "version": "6.15.7",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@bcgov/design-system-react-components": {
+  "auto_raw": 31,
+  "version": "0.9.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@blueprintjs/core": {
+  "auto_raw": 56,
+  "version": "6.23.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@carbon/react": {
+  "auto_raw": 111,
+  "version": "1.120.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@catho/quantum": {
+  "auto_raw": 46,
+  "version": "9.34.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@chakra-ui/react": {
+  "auto_raw": 109,
+  "version": "3.38.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@cloudscape-design/components": {
+  "auto_raw": 89,
+  "version": "3.0.1413",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@coinbase/cds-web": {
+  "auto_raw": 0,
+  "version": "9.30.1",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dts/index.d.ts",
+  "basis": "rule"
+ },
+ "@contentful/f36-components": {
+  "auto_raw": 0,
+  "version": "6.31.1",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/index.d.ts",
+  "basis": "rule"
+ },
+ "@cupra/ui-kit": {
+  "auto_raw": 0,
+  "version": "1.0.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/index.d.ts",
+  "basis": "rule"
+ },
+ "@danske/sapphire-react": {
+  "auto_raw": 58,
+  "version": "5.23.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@designsystem-se/af": {
+  "auto_raw": 0,
+  "version": "41.0.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/types/index.d.ts",
+  "basis": "rule"
+ },
+ "@digdir/designsystemet-react": {
+  "auto_raw": 40,
+  "version": "1.24.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@diia-inhouse/design-system": {
+  "auto_raw": 303,
+  "version": "5.32.4",
+  "validity": "invalid",
+  "reason": "not_ui_components: the package holds protobuf message and TypeScript type definitions for server-driven UI (proto/designSystem/atoms, molecules, organisms); it contains no UI implementation",
+  "basis": "reviewed"
+ },
+ "@dnb/eufemia": {
+  "auto_raw": 75,
+  "version": "11.17.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@douyinfe/semi-ui": {
+  "auto_raw": 85,
+  "version": "2.105.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@drawbotics/react-drylus": {
+  "auto_raw": 59,
+  "version": "6.2.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@engie-group/fluid-design-system-react": {
+  "auto_raw": 54,
+  "version": "6.3.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@equinor/eds-core-react": {
+  "auto_raw": 50,
+  "version": "2.6.4",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@esri/calcite-components": {
+  "auto_raw": 0,
+  "version": "5.2.1",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/index.d.ts",
+  "basis": "rule"
+ },
+ "@fluentui/react-components": {
+  "auto_raw": 105,
+  "version": "9.75.2",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@graphiteds/core": {
+  "auto_raw": 0,
+  "version": "1.9.28",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/types/interface.d.ts",
+  "basis": "rule"
+ },
+ "@gympass/yoga": {
+  "auto_raw": 58,
+  "version": "7.145.3",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@ilo-org/react": {
+  "auto_raw": 50,
+  "version": "1.10.2",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@ithaka/pharos": {
+  "auto_raw": 34,
+  "version": "14.27.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@kiwicom/orbit-components": {
+  "auto_raw": 69,
+  "version": "27.7.1-alpha.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@lemonsqueezy/wedges": {
+  "auto_raw": 22,
+  "version": "1.4.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@loomhq/lens": {
+  "auto_raw": 68,
+  "version": "13.0.3",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@mantine/core": {
+  "auto_raw": 125,
+  "version": "9.8.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@michelin/theme": {
+  "auto_raw": 64,
+  "version": "12.2.0",
+  "validity": "invalid",
+  "reason": "mixed_exports: Angular components, pipes and data types are exported together and cannot be separated by name",
+  "basis": "reviewed"
+ },
+ "@nordhealth/components": {
+  "auto_raw": 61,
+  "version": "5.5.2",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@nulogy/components": {
+  "auto_raw": 75,
+  "version": "20.0.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@nysds/components": {
+  "auto_raw": 38,
+  "version": "1.23.2",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@ongov/ontario-design-system-component-library": {
+  "auto_raw": 26,
+  "version": "9.2.2",
+  "validity": "invalid",
+  "reason": "web_component_types_only: Stencil package; components are declared in components.d.ts, the type entry exports helper types",
+  "basis": "rule"
+ },
+ "@patternfly/react-core": {
+  "auto_raw": 93,
+  "version": "6.7.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@pluralsight/ps-design-system-core": {
+  "auto_raw": 0,
+  "version": "10.0.4",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/esm/index.d.ts",
+  "basis": "rule"
+ },
+ "@porsche-design-system/components-js": {
+  "auto_raw": 0,
+  "version": "4.10.1",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry esm/index.d.ts",
+  "basis": "rule"
+ },
+ "@public-ui/components": {
+  "auto_raw": 11,
+  "version": "4.5.0",
+  "validity": "invalid",
+  "reason": "web_component_types_only: Stencil package; components are declared in components.d.ts, the type entry exports helper types",
+  "basis": "rule"
+ },
+ "@react95/core": {
+  "auto_raw": 21,
+  "version": "10.4.5",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@rei/cedar": {
+  "auto_raw": 53,
+  "version": "17.1.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@revolut/ui-kit": {
+  "auto_raw": 0,
+  "version": "15.0.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry types/index.d.ts",
+  "basis": "rule"
+ },
+ "@salt-ds/core": {
+  "auto_raw": 91,
+  "version": "1.75.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@salutejs/plasma-ui": {
+  "auto_raw": 72,
+  "version": "1.354.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@sb1/ffe-core-react": {
+  "auto_raw": 16,
+  "version": "102.0.14",
+  "validity": "invalid",
+  "reason": "one_package_of_many: typography components of one @sb1/ffe-* package; the system is published as many packages",
+  "basis": "reviewed"
+ },
+ "@scania/tegel": {
+  "auto_raw": 3,
+  "version": "1.68.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/types/index.d.ts",
+  "basis": "rule"
+ },
+ "@sebgroup/green-core": {
+  "auto_raw": 47,
+  "version": "3.35.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@servicetitan/anvil2": {
+  "auto_raw": 59,
+  "version": "3.19.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@shopify/polaris": {
+  "auto_raw": 91,
+  "version": "13.9.5",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@siemens/ix": {
+  "auto_raw": 4,
+  "version": "5.3.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/types/index.d.ts",
+  "basis": "rule"
+ },
+ "@skodaflow/web-library": {
+  "auto_raw": 110,
+  "version": "8.5.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@sumup-oss/circuit-ui": {
+  "auto_raw": 53,
+  "version": "12.6.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@taiga-ui/core": {
+  "auto_raw": 0,
+  "version": "5.32.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry index.d.ts",
+  "basis": "rule"
+ },
+ "@teamleader/ui": {
+  "auto_raw": 84,
+  "version": "25.0.4",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@thumbtack/thumbprint-react": {
+  "auto_raw": 31,
+  "version": "14.18.2",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@toyota-research-institute/lakefront": {
+  "auto_raw": 60,
+  "version": "5.4.6",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@vibe/core": {
+  "auto_raw": 12,
+  "version": "4.5.39",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@visa/nova-react": {
+  "auto_raw": 48,
+  "version": "3.1.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@westpac/ui": {
+  "auto_raw": 46,
+  "version": "1.21.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@wfp/react": {
+  "auto_raw": 63,
+  "version": "1.22.6",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@wikimedia/codex": {
+  "auto_raw": 54,
+  "version": "2.8.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@workday/canvas-kit-react": {
+  "auto_raw": 65,
+  "version": "16.2.21",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "@wunderui/react": {
+  "auto_raw": 87,
+  "version": "0.3.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "antd": {
+  "auto_raw": 66,
+  "version": "6.7.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "bootstrap-italia": {
+  "auto_raw": 34,
+  "version": "2.18.3",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "braid-design-system": {
+  "auto_raw": 49,
+  "version": "34.11.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "brainly-style-guide": {
+  "auto_raw": 49,
+  "version": "229.0.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "dap-design-system": {
+  "auto_raw": 154,
+  "version": "0.63.2",
+  "validity": "invalid",
+  "reason": "icons_in_exports: 82 of 154 counted names look like icons",
+  "basis": "rule"
+ },
+ "evergreen-ui": {
+  "auto_raw": 54,
+  "version": "7.1.9",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "foundation-sites": {
+  "auto_raw": 0,
+  "version": "6.9.0",
+  "validity": "invalid",
+  "reason": "too_few_exports: fewer than 5 component-like names in the type entry dist/js/foundation.d.ts",
+  "basis": "rule"
+ },
+ "grommet": {
+  "auto_raw": 65,
+  "version": "2.58.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "newskit": {
+  "auto_raw": 80,
+  "version": "10.0.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "nhsuk-frontend": {
+  "auto_raw": 22,
+  "version": "10.7.2",
+  "validity": "invalid",
+  "reason": "javascript_modules_only: the type entry exports the JavaScript classes of components that have behaviour, plus error and helper classes; components without JavaScript are not exported",
+  "basis": "reviewed"
+ },
+ "nhsuk-react-components": {
+  "auto_raw": 48,
+  "version": "6.0.1",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "nsw-design-system": {
+  "auto_raw": 21,
+  "version": "3.28.2",
+  "validity": "invalid",
+  "reason": "javascript_modules_only: the type entry exports only the components that ship JavaScript behaviour",
+  "basis": "reviewed"
+ },
+ "pcln-design-system": {
+  "auto_raw": 78,
+  "version": "6.29.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "reshaped": {
+  "auto_raw": 52,
+  "version": "4.3.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "suomifi-ui-components": {
+  "auto_raw": 46,
+  "version": "19.0.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ },
+ "vienna-ui": {
+  "auto_raw": 74,
+  "version": "12.82.0",
+  "validity": "low_confidence",
+  "reason": "",
+  "basis": ""
+ }
+}

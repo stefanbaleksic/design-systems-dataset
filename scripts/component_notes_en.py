@@ -1,0 +1,60 @@
+"""English method notes for the manual component counts (translated from the v27 notes, same content).
+
+Key: npm package. Value: what was the counting unit, what was merged, what was excluded.
+The shared rule is in COMPONENT_RULE.
+"""
+COMPONENT_RULE = ('Standalone public UI component exported from the package main entry; a family '
+                  '(e.g. Dropdown + DropdownItem) counts once; sub-parts, events, types, constants, hooks, '
+                  'controllers, mixins, utility functions, providers and icons are excluded.')
+
+NOTES_EN = {
+ 'antd': 'Export names of the main entry. Typography (Text/Title/Paragraph) is one family; Meta, Group, Option, Rule, Content and Layout sub-parts merged or excluded; excluded App (provider), types and internals (*Internal*, *Semantic*, ConfigConsumer, Token*, Color*gen).',
+ 'vanilla-framework': 'SCSS _patterns_* partials taken as components; _patterns_icons, headings, links, grid-8 and grid excluded; form-* partials merged into forms. CSS-only package, so the count is a rough estimate.',
+ 'foundation-sites': 'scss/components partials; utilities (float, flex, visibility, responsive-embed, flex-video, menu-icon) excluded; accordion-menu, dropdown-menu, button-group merged into their base component. SCSS only, no JS declarations.',
+ 'govuk-frontend': 'Folders in dist/govuk/components (_index files excluded); one folder = one component. The Design System website documents 37 component pages: hint and label have a folder but no page of their own, and the folder "input" is the page "text-input".',
+ 'bootstrap-italia': 'Export names of the main entry reviewed by hand. Excluded behaviours (HistoryBack, TrackFocus, ScrollSpy, NavScroll, Forward); SelectAutocomplete + Validator counted as one family.',
+ 'basis': 'JS modules in dist/components; excluded index, internal, icon-list, logo-list, ShadowContainer, VisuallyHidden, Placeholder, Frequency, TimeSpan, Icon, LoadingIcon; CheckboxGroup merged into Checkbox.',
+ '@loomhq/lens': 'Folders in dist/.types/src/components; excluded base-styles, backdrop, layer, indicator, icon, illustration and index files.',
+ '@mozilla-protocol/core': 'SCSS partials in protocol/css/components; excluded picto, zap, split; menu-item and menu-list merged into menu. CSS only.',
+ 'newskit': 'Export names. Sub/Sup aliases excluded (Subscript/Superscript kept); Base* and Styled* variants excluded as internal; Heading1-6 counted separately; BaseFlag, BaseSwitch, InlineDrawer, StatefulSlider merged into Flag, Switch, Drawer, Slider; excluded Hidden, Visible, Global, Scroll, Tealium, ThemeChecker and other utility or story exports.',
+ '@blueprintjs/core': 'Export names of the main entry. Families counted once (Tab/Tabs, Toast2, Overlay2, *Tag, AnchorButton, RangeSlider, MultistepDialog, Breadcrumbs, Hotkeys); excluded helpers, enums, controllers (Toaster), contexts and internals.',
+ 'braid-design-system': 'Folders in dist/lib/components; providers, hooks, renderers, Hidden/HiddenVisually, Secondary/Strong/Spread and MenuItem variants excluded or merged.',
+ 'seek-style-guide': 'Folders in react/; excluded icons (*Icon), ScreenReader*, Hidden, Highlight, Provider and text variants (Critical, Positive, Info, Strong, Secondary, Regular); ButtonGroup, CardGroup, BulletList merged.',
+ 'semantic-ui': 'CSS files in dist/components (non-minified); excluded ad, reset, site, transition, placeholder, sticky, rail. CSS only.',
+ 'intergalactic': 'Export names (charts, form, feedback, page-state components). TrendBar/TrendArea/TrendLine, CompactHorizontalBar, StackGroupBar, DescriptionTooltip merged into their base; excluded Animation, Axis, Reference*, Trigger variants, Logger, Register, HOCs (Enhanced*), PatternFill/Symbol, Palette, I18n and ScreenReaderOnly.',
+ 'wmn-design-system': 'Folders in build/components; index.html excluded.',
+ 'uswds': 'Folders in src/components of the "uswds" package (2.x line); excluded templates, test, utilities, layouts, type, icon, icon-list, validation and _uswds*.njk templates.',
+ 'ustyle': 'SCSS partials in the components folder; excluded backdrop, grid-classes, lists-li.',
+ 'welcome-ui': 'Component names from the TypeScript declarations. The Asset* family (AssetModal, AssetTitle, AssetDrawer, AssetContent, AssetBackdrop, AssetWithTitle), CustomHeader, FilePreview and similar variants counted with their base component; excluded Arrow, Trigger, Sprite, Window, Welcome, Assets, Iframe, VisuallyHidden.',
+ '@wework/ray-core': 'Folders in src/components; index.js excluded.',
+ '@digdir/designsystemet-react': 'Export names of the main entry reviewed by hand in the first manual pass (same rule).',
+ '@nordhealth/components': 'Web component names reviewed by hand in the first manual pass (same rule).',
+ '@teamleader/ui': 'Export names. Marketing* and UI* variants merged into the base component (MarketingButton into Button, etc.); EmptyPassport into Passport, AsyncSelect/GroupOption into Select/Option; excluded Margin, Padding (utilities) and SingleLineInputBase (internal).',
+ '@vibe/core': 'Export names of the main entry reviewed by hand. Excluded utilities (ColorUtils, TypographyAlign, ComponentDefaultTestId), the Clickable primitive and NavigationCommand.',
+ '@wikimedia/codex': 'Export names of the main entry reviewed by hand in the first manual pass (same rule).',
+ '@salesforce-ux/design-system': 'Folders in ui/components; excluded button-icons, dynamic-icons, illustration, path, form-element.',
+ '@esri/calcite-components': 'Folders in dist/components (calcite-*); sub-elements (-item, -day, -header ...) merged into the parent; excluded focus-trap, handle, scrim, sort-handle, icon; tab merged into tabs.',
+ '@rei/cedar': 'Export names of the main entry reviewed by hand in the first manual pass (same rule).',
+ '@sumup-oss/circuit-ui': 'Export names of the main entry. *Input variants (SearchInput, ComboboxInput, CurrencyInput, PercentageInput, PhoneNumberInput, AutocompleteInput) merged into Input, *Button variants into Button, Slides into Slide, NotificationModal into Modal; excluded FieldLabel/FieldLegend/FieldDescription/FieldWrapper/FieldValidationHint (helpers), NumericFormat/PatternFormat/NumberFormatBase (wrappers), Compact, Controls, SortArrow, StackItem, NavigationContent, DateSegment.',
+ '@thumbtack/thumbprint-react': 'Export names of the main entry reviewed by hand. Excluded Plain, Themed and Wrap helpers; BannerAlert is an alias of AlertBanner.',
+ '@ontario-lrc/ontario-design-system-component-library': 'Export names reviewed by hand. Excluded Stencil internals and type/enum exports; sub-parts such as FooterColumn and RadioOption merged.',
+ '@jetbrains/ring-ui': 'Export names reviewed by hand; approximate. Excluded services, utilities, HOCs and Smart* wrappers; uncertain for Caption, Container, Rerenderable*.',
+ '@clr/ui': 'Folders of the package; icon, utils and styles excluded.',
+ 'scooter-css': 'SCSS partials in scss/components; excluded __all, _tokens, _rules, _arrow.',
+ '@wunderui/react': 'Export names. *Cell variants kept as separate components, CellColorPicker merged into ColorPicker; excluded Density (context), Toaster and ToastViewport (infrastructure).',
+ '@designsystem-se/af': 'Digi* web components (React/Stencil wrappers) counted once per component; non-Digi duplicates (Tag/DigiTag, Button/DigiButton ...) merged; excluded DigiUtil* (observers, click-outside), Variation/Enum/Icon/File*/Filter* internals and Attach/Attr helpers.',
+ '@postenbring/hedwig-css': 'CSS files in dist/; excluded fonts, index, reset, scoped, spacing, tokens, styled-html, fullwidth-focus, _custom-media, _icons, _logo, body. CSS only.',
+ '@aegov/design-system': 'Not countable from the package: dist/ holds only scripts and a theme, no component units. Left empty.',
+ 'playbook-ui': 'Number of JSON schemas in dist/ai/kits (one schema = one kit); date_* variants other than date and date_picker merged. Not every schema is a UI component.',
+ '@altinn/altinn-components': 'TypeScript declarations of the public modules (story and test files excluded): 249 exports, 209 candidates, 114 families by name prefix, 89 after removing internal parts by hand (Item*, Drawer*, Bulk*, Bookmark*Item, Meta*, Query*, Search*Item/Field, Backdrop, Virtualized*Items, Accordion section). Rough estimate, not reviewed line by line.',
+ 'brainly-style-guide': 'Export names of the main entry reviewed by hand. Excluded Sparks, TopLayer, RwdHelper, MathSymbol, Transition, Subheadline (family), UnstyledButton, SeparatorHorizontal (family).',
+ '@pluralsight/ps-design-system-core': 'The package contains only tokens and layout modules (accessibility, breakpoints, colors, layers, layout, motion, type); it has no components.',
+ '@portinari/style': 'Not countable from the package: it holds only a CSS theme, fonts and icons, no component units. Left empty.',
+ 'eos-ds': 'Entries in dist/scss/eos-components; index.scss excluded, submenu merged into menu.',
+ '@auth0/styleguide-react-components': 'Folders in lib/; SidebarItem and SidebarSubitem merged into Sidebar.',
+ '@lemonsqueezy/wedges': 'Export names of the main entry reviewed by hand; all exports are UI components.',
+ '@audi/audi-ui': 'Folders in src/; excluded _blank-component, animation, breakpoint, color, component, indicator, response, sticky, util, visibility, sr-only; pager and player merged into pagination and audioplayer.',
+ 'arui-feather': 'Export names of the main entry reviewed by hand. Excluded GridCol (Grid family), TabItem (part of Tabs), SlideDown (animation), ResizeSensor and IsolatedContainer (utilities).',
+ '@envato-foundation/foundation-design-system': 'CSS files in dist/components; excluded reset, animations, icons; text-* variants kept as separate units. CSS only.',
+ '@carbon/react': 'The 123 folders in lib/components, each with an explicit decision (scripts/04_carbon_manual_count.py): 51 counted, 54 merged into a parent (Fluid*, *Item, *Group, *Skeleton, button variants), 18 excluded (utilities, providers, items exported only as preview__/unstable_, deprecated).',
+}

@@ -1,0 +1,197 @@
+{
+ "A_v27": {
+  "rows_with_licence_value": 112,
+  "evidence_npm": 69,
+  "evidence_repo_file": 43,
+  "not_an_identifier": [
+   "kolibri-public-ui",
+   "mailchimp-content-styleguide",
+   "u-s-web-design-system",
+   "nordhealth",
+   "esri-calcite",
+   "auth0-styleguide-react-components",
+   "undataforum-tokens-undataforum-tokens"
+  ],
+  "rows_with_repo_and_unknown_licence": 9
+ },
+ "A_v28": {
+  "source_x_status": {
+   "npm_registry/confirmed": 119,
+   "none/no_public_code": 182,
+   "repo_license_file/confirmed": 31,
+   "none/no_license_file": 2,
+   "npm_registry/conflict": 7,
+   "npm_registry/unclassified": 4
+  },
+  "licences": {
+   "": 188,
+   "MIT": 85,
+   "Apache-2.0": 36,
+   "ISC": 7,
+   "BSD-3-Clause": 5,
+   "CC0-1.0": 4,
+   "MPL-2.0": 3,
+   "EUPL-1.2": 3,
+   "UNLICENSED": 2,
+   "LicenseRef-Proprietary": 2,
+   "LGPL-3.0": 1,
+   "EPL-2.0": 1,
+   "CC-BY-NC-4.0": 1,
+   "GPL-2.0+": 1,
+   "LicenseRef-Esri-MLA": 1,
+   "GPL-3.0-only": 1,
+   "etalab-2.0": 1,
+   "BSD-2-Clause": 1,
+   "GPL-3.0+": 1,
+   "LicenseRef-Commons-Clause": 1
+  }
+ },
+ "tier": {
+  "core": 145,
+  "catalog": 200
+ },
+ "reachability": {
+  "reachable": 266,
+  "blocked_or_error": 70,
+  "dead_confirmed": 8,
+  "not_checked": 1
+ },
+ "repos": {
+  "v27_primary": 112,
+  "v28_confirmed": 141,
+  "rejected_by_reason": {
+   "not_readable_anonymously": 20,
+   "third_party_or_superseded_repo": 4,
+   "related_repo_same_owner": 14,
+   "no_reference_to_system": 21,
+   "not_a_repository_path": 8,
+   "manual_review_municipal_or_community_implementation_not_the_system": 4
+  }
+ },
+ "docs_yes": {
+  "docs_changelog": 90,
+  "docs_storybook": 76,
+  "docs_component_docs": 69,
+  "docs_accessibility": 54,
+  "docs_figma_link": 11
+ },
+ "docs_yes_core": {
+  "docs_changelog": 87,
+  "docs_storybook": 71,
+  "docs_component_docs": 65,
+  "docs_accessibility": 50,
+  "docs_figma_link": 11
+ },
+ "components": {
+  "none": 260,
+  "manual": 56,
+  "auto_uncalibrated": 29
+ },
+ "category": {
+  "company": 202,
+  "public_sector": 61,
+  "unknown": 49,
+  "nonprofit": 4,
+  "education": 3,
+  "open_source_project": 3,
+  "public_sector_local": 13,
+  "international_org": 10
+ },
+ "figma": {
+  "not_checked": 275,
+  "search_name_match": 19,
+  "search_official_profile_found": 9,
+  "search_ambiguous": 10,
+  "search_no_match": 32
+ },
+ "changelog_lines": 19146,
+ "changelog_by_type": {
+  "new_column": 7929,
+  "reclassified": 265,
+  "vocabulary": 1062,
+  "new_evidence": 2042,
+  "rescanned": 2732,
+  "verified": 786,
+  "recomputed": 571,
+  "redefined": 225,
+  "merged": 1659,
+  "translated": 448,
+  "corrected": 6,
+  "row_v29_added": 996,
+  "row_v30_added": 425
+ },
+ "columns": 87,
+ "rows": 345,
+ "industry": {
+  "not_checked": 302,
+  "financial_services_other": 9,
+  "automotive": 12,
+  "banking": 22
+ },
+ "open_source": {
+  "yes": 149,
+  "not_checked": 189,
+  "no": 7
+ },
+ "open_source_core": {
+  "yes": 139,
+  "no": 6
+ },
+ "bank_rows": {
+  "total": 31,
+  "core": 20,
+  "open_source": 18
+ },
+ "automotive_rows": {
+  "total": 12,
+  "core": 5,
+  "open_source": 5
+ },
+ "category_basis": {
+  "wikidata_reviewed": 161,
+  "wikidata_website_match": 81,
+  "not_verified": 49,
+  "government_domain": 35,
+  "wikidata_name_match": 3,
+  "organisation_name_review": 7,
+  "education_domain": 2,
+  "intergovernmental_domain": 7
+ },
+ "tier_v32_to_v33": {
+  "core->core": 145,
+  "catalog->catalog": 198,
+  "core->catalog": 2
+ },
+ "auto_count_calibration": {
+  "n_pairs": 19,
+  "median_ratio": 1.15,
+  "q1": 0.99,
+  "q3": 1.21,
+  "min": 0.69,
+  "max": 2.18,
+  "share_within_25pct": 0.74,
+  "share_within_50pct": 0.89
+ },
+ "auto_count_status": {
+  "ok": 84,
+  "no_type_declarations": 47,
+  "no_type_entry": 12
+ },
+ "release_gap_filled": 108,
+ "homepage_scanned": 264,
+ "core_coverage_pct": {
+  "component_count_package": 54,
+  "release_gap_median_days": 68,
+  "source_repo_url": 88,
+  "docs_changelog": 88,
+  "npm_package": 88,
+  "category": 83,
+  "homepage_mentions_docs": 83
+ },
+ "core_by_source": {
+  "designsystems_directory": 78,
+  "web_search_added": 51,
+  "bank_search_added": 13,
+  "automotive_search_added": 3
+ }
+}

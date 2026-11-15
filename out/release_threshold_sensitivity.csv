@@ -1,0 +1,4 @@
+min_releases,population,n_included,median_of_medians_days,q1_days,q3_days,min_days,max_days,n_with_automation_signal,median_with_signal_days,median_without_signal_days,n_window_shorter_than_24m,govuk_included,carbon_included
+5,88,83,8.9,4.9,14.9,0.0,116.5,68,8.6,13.1,5,True,True
+10,88,78,8.6,4.9,14.2,0.3,62.9,66,8.3,11.0,5,True,True
+20,88,66,7.6,4.2,13.1,0.3,31.9,59,7.9,7.0,5,True,True

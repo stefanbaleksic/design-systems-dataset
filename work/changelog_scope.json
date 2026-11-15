@@ -1,0 +1,2234 @@
+{
+ "mozaic-design-system": {
+  "repo": "adeo/mozaic-design-system",
+  "npm_package": "@mozaic-ds/styles",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/adeo/mozaic-design-system/blob/276fb7794ea4925d61bcbaa67838f1ddabff40f5/CHANGELOG.md"
+ },
+ "spectrum": {
+  "repo": "adobe/react-spectrum",
+  "npm_package": "@adobe/react-spectrum",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/scripts/changelog.js",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "auro": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "altinn-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ant-design": {
+  "repo": "ant-design/ant-design",
+  "npm_package": "antd",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/ant-design/ant-design/blob/a2e2de7dcedcbe8b00189aa710e7249686ae9484/CHANGELOG.en-US.md"
+ },
+ "at-uikit": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "bloom": {
+  "repo": "appearhere/bloom",
+  "npm_package": "@appearhere/bloom",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "human-interface-guidelines": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "arbetsformedlingen-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "calcite": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "artsy-palette": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "atlassian-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "audi-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "agriculture-design-system-agds": {
+  "repo": "agriculturegovau/agds-next",
+  "npm_package": "",
+  "main_package_dir": "packages/react",
+  "main_package_basis": "manual: @ag.ds-next/react, the component package of the system",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/agriculturegovau/agds-next/blob/07dd5a6087362d6cca2caf25d02d5ecb576e523d/packages/react/CHANGELOG.md"
+ },
+ "health-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gold-design-system": {
+  "repo": "designsystemau/gold-design-system",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/designsystemau/gold-design-system/blob/3b34f6acf6c0a6250f67f5c31e0f2d4ff0ea9b5a/packages/body/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "overdrive": {
+  "repo": "autoguru-au/overdrive",
+  "npm_package": "@autoguru/overdrive",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/autoguru-au/overdrive/blob/98325f7984b4f074ae161284f0c4ec4444d069b3/CHANGELOG.md"
+ },
+ "wordpress-com-design-handbook": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "cloudscape-design-system": {
+  "repo": "cloudscape-design/components",
+  "npm_package": "@cloudscape-design/components",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/src/icon/icons/history.svg",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "amplify-ui": {
+  "repo": "aws-amplify/amplify-ui",
+  "npm_package": "@aws-amplify/ui-react",
+  "main_package_dir": "packages/react",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/aws-amplify/amplify-ui/blob/07a1df5262ce3c2ec79a22244c582ff38fdb8e6f/packages/react/CHANGELOG.md"
+ },
+ "backbase-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "flame-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "barnardos-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "global-experience-language-gel": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "skyline": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "biings-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "uai-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "brainly-style-guide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "design": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "bold-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "brighte-spark-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nucleus-design-system": {
+  "repo": "centrica-engineering/nucleus-docs",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "arc": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gravity": {
+  "repo": "buildit/gravity-ui-web",
+  "npm_package": "@buildit/gravity-ui-web",
+  "main_package_dir": "packages/gravity-ui-web",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/buildit/gravity-ui-web/blob/e12e12fac5860adfdee3f6dc350d642a557a6d06/packages/gravity-ui-web/CHANGELOG.md"
+ },
+ "solid-style-guide": {
+  "repo": "buzzfeed/solid",
+  "npm_package": "bf-solid",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "vanilla-framework": {
+  "repo": "canonical/vanilla-framework",
+  "npm_package": "vanilla-framework",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/canonical/vanilla-framework/blob/6ea29364d07c5105a29efc090ee3bdcbd81764dd/releases.yml"
+ },
+ "quantum": {
+  "repo": "catho/quantum",
+  "npm_package": "@catho/quantum",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "zen": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "chakra-ui": {
+  "repo": "chakra-ui/chakra-ui",
+  "npm_package": "@chakra-ui/react",
+  "main_package_dir": "packages/react",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/chakra-ui/chakra-ui/blob/4d3fda5dfd956188786a641ba47ec49dbe7dce93/packages/react/CHANGELOG.md"
+ },
+ "fleet": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "cf-ui": {
+  "repo": "cloudflare/cf-ui",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/cloudflare/cf-ui/blob/39c9a7247314286afe7a7202c8717c5c8e981ed5/packages/example/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "cfpb-design-manual": {
+  "repo": "cfpb/design-system",
+  "npm_package": "@cfpb/cfpb-design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/cfpb/design-system/blob/992b6c938dbbbafbb3f6ca70e160dfac4fe38cc6/HISTORY.md"
+ },
+ "forma-36": {
+  "repo": "contentful/forma-36",
+  "npm_package": "@contentful/f36-components",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/contentful/forma-36/blob/1e2d62187e3ba68c4904e642c0a6001869aebac6/RELEASES.md"
+ },
+ "kaizen": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "druids": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "design-system-vitamin": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "decentraland-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "e-trade": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "comet": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "drylus": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "design-guidelines": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "barista": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ebay-playbook": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "skin": {
+  "repo": "eBay/evo-web",
+  "npm_package": "@ebay/skin",
+  "main_package_dir": "packages/skin",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/eBay/evo-web/blob/c3f892b4880a1d969708f8d3781d54e143a0e298/packages/skin/CHANGELOG.md"
+ },
+ "elastic-ui-framework": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nova": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "fluid": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "boundless": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "eds": {
+  "repo": "equinor/design-system",
+  "npm_package": "@equinor/eds-core-react",
+  "main_package_dir": "packages/eds-core-react",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/equinor/design-system/blob/18db32359d8bfcb83cc2a68953161705eee7f37a/packages/eds-core-react/CHANGELOG.md"
+ },
+ "brand-estonia": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "glu": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "frontier": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "origami": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "finastra-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "photon-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "latitude": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "foundation": {
+  "repo": "foundation/foundation-sites",
+  "npm_package": "foundation-sites",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "foyer-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "futurelearn-pattern-library": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "edison-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "predix-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "primer": {
+  "repo": "primer/css",
+  "npm_package": "@primer/css",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/primer/css/blob/d0cdad70d6c936501e9f8520212e00d0c4589f69/CHANGELOG.md"
+ },
+ "pajamas-design-system": {
+  "repo": "gitlab:gitlab-org/gitlab-services/design.gitlab.com",
+  "npm_package": "@gitlab/ui",
+  "main_package_dir": "packages/gitlab-ui",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/2b27c28963426decd50e75a7e6ab9c2cb5193917/packages/gitlab-ui/CHANGELOG.md"
+ },
+ "asphalt": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "goldman-sachs-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "goodbarber-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "material-2": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gov-uk-design-system": {
+  "repo": "alphagov/govuk-frontend",
+  "npm_package": "govuk-frontend",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/CHANGELOG.md"
+ },
+ "aurora-design-system": {
+  "repo": "gctools-outilsgc/aurora-design-system",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "canada-ca-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "workbench": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "yoga": {
+  "repo": "gympass/yoga",
+  "npm_package": "@gympass/yoga",
+  "main_package_dir": "packages/yoga",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/gympass/yoga/blob/c05f18d3c9640b9a21427dfbf69573aef2b1dd72/packages/yoga/CHANGELOG.md"
+ },
+ "halstack-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pulse": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "hashicorp": {
+  "repo": "hashicorp/design-system",
+  "npm_package": "@hashicorp/design-system-components",
+  "main_package_dir": "packages/components",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/hashicorp/design-system/blob/c154baed65efab69a9497fc0f06c99a25554247f/packages/components/CHANGELOG.md"
+ },
+ "help-scout-style-guide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "helsinki-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "heroki-design": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "grommet": {
+  "repo": "grommet/grommet",
+  "npm_package": "grommet",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/grommet/grommet/blob/2cc4284a8d826add870c16273b543e1452041547/CHANGELOG.md"
+ },
+ "canvas-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "uniform": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "carbon-design-system": {
+  "repo": "carbon-design-system/carbon",
+  "npm_package": "@carbon/react",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/carbon-design-system/carbon/releases",
+  "other_kind": "releases page of the repository, read 2026-11-14"
+ },
+ "ibm-design-language": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "rivet": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "infor-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "lion": {
+  "repo": "ing-bank/lion",
+  "npm_package": "@lion/ui",
+  "main_package_dir": "packages/ui",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/ing-bank/lion/blob/a71e90820e0a56de05b62399e81b035267145e2c/packages/ui/CHANGELOG.md"
+ },
+ "snacks": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "instructure-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pebble-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "it-designers-italy": {
+  "repo": "italia/bootstrap-italia",
+  "npm_package": "bootstrap-italia",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/italia/bootstrap-italia/blob/9b1a1c02700fb3efa808b040736c9e566a7a5c9c/CHANGELOG.md"
+ },
+ "jetbrains-web-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pharos": {
+  "repo": "ithaka/pharos",
+  "npm_package": "@ithaka/pharos",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/ithaka/pharos/blob/6c5ba96b8eff49c2ef885c708c98e25e769e8e8d/CHANGELOG.md"
+ },
+ "pie": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "sage": {
+  "repo": "Kajabi/sage-lib",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/Kajabi/sage-lib/blob/60cf4dc6a8a309c07a1d38f5ebc88851a6d0a47a/CHANGELOG.md"
+ },
+ "kickstartds": {
+  "repo": "kickstartDS/kickstartDS",
+  "npm_package": "@kickstartds/core",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/kickstartDS/kickstartDS/blob/3d7c59fcdb23fd65f9d09b856eb3cd3b47633341/CHANGELOG.md"
+ },
+ "orbit": {
+  "repo": "kiwicom/orbit",
+  "npm_package": "@kiwicom/orbit-components",
+  "main_package_dir": "packages/orbit-components",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/kiwicom/orbit/blob/126c4060f5897f88dec3c7c96f54675f6bf1af4d/packages/orbit-components/CHANGELOG.md"
+ },
+ "kolibri-public-ui": {
+  "repo": "public-ui/kolibri",
+  "npm_package": "@public-ui/components",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "kontur": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "basis-design-system": {
+  "repo": "LatitudeFinancialOSS/basis",
+  "npm_package": "basis",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "lexicon": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "line-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "duet": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "rizzo": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "lens": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "manual": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "group-paradigm": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mailchimp-content-styleguide": {
+  "repo": "mailchimp/content-style-guide",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "mailchimp-pattern-library": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mailchimp-patterns": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mantine": {
+  "repo": "mantinedev/mantine",
+  "npm_package": "@mantine/core",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/mantinedev/mantine/blob/17172b23e8f1b7d201e4e77a3e1e58ba361858f9/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "mapbox-base": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "marvel-styleguide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "materialize-css": {
+  "repo": "Dogfalo/materialize",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/Dogfalo/materialize/blob/824e78248b3de81e383445e76ffb04cc3264fe7d/CHANGELOG.md"
+ },
+ "swarm-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "liquid": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "cnvs": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "fluent": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mixpanel-ds": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mongodb-design-system": {
+  "repo": "mongodb/leafygreen-ui",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/mongodb/leafygreen-ui/blob/be0774c73ce70d359d112f3be7790c9ed0dce4a6/mcp/hooks/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "monzo-tone-of-voice": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "morningstar-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "protocol": {
+  "repo": "mozilla/protocol",
+  "npm_package": "@mozilla-protocol/core",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/mozilla/protocol/blob/3e1047b7cf5e5e9919c058e2ed8904f97a005614/CHANGELOG.md"
+ },
+ "acorn": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "digital-design-guide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "feelix": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nasa-web-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "fuse": {
+  "repo": "ni/design-system",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/ni/design-system/blob/ba802556d92191e97671fd1bd8f00e7a1ed68136/app/_drafts/whats-new.html",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "radius": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "neurodiversity-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "new-york-state-design-system": {
+  "repo": "ITS-HCD/nysds",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "repo": "GOVTNZ/govtnz-design-system",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/GOVTNZ/govtnz-design-system/blob/bab97714d1dce781e6921c789c2eb270061145f3/CHANGELOG.md"
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "newskit": {
+  "repo": "newscorp-ghfb/NewsKit",
+  "npm_package": "newskit",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/newscorp-ghfb/NewsKit/blob/9cb5884f60625bfd45e450fee5e49fb1166ca566/site/pages/about/release-notes.tsx",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "service-manual": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mesh-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nord-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "tractie": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nulogy-design-system": {
+  "repo": "nulogy/design-system",
+  "npm_package": "@nulogy/components",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/nulogy/design-system/blob/9794c199d32794aea19845fcd999d888b2453ad5/CHANGELOG.md"
+ },
+ "opattern": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "alta-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "redwood": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "blueprint": {
+  "repo": "palantir/blueprint",
+  "npm_package": "@blueprintjs/core",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/palantir/blueprint/blob/cb7f7be93484393fe0ab2c63d8ff0134d46a38d9/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "graphite-design-system": {
+  "repo": "paqtcom/graphite-design-system",
+  "npm_package": "@graphiteds/core",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "studio": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "patternfly": {
+  "repo": "patternfly/patternfly-react",
+  "npm_package": "@patternfly/react-core",
+  "main_package_dir": "packages/react-core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/patternfly/patternfly-react/blob/75b6b802bd91ee4bd622bfb0d7986747a2c36110/packages/react-core/CHANGELOG.md"
+ },
+ "bolt-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pega-cosmos": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gestalt": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pivotal-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pluralsight-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "priceline-priceline-one": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "priceline-priceline-one-2": {
+  "repo": "priceline/design-system",
+  "npm_package": "pcln-design-system",
+  "main_package_dir": "packages/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/priceline/design-system/blob/3957274ab04a9f19221817f1124aa53708c64092/packages/core/CHANGELOG.md"
+ },
+ "chameleon": {
+  "repo": "pusher/chameleon",
+  "npm_package": "pusher-chameleon",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "quicken-loans-spark-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "radix-ui": {
+  "repo": "radix-ui/themes",
+  "npm_package": "",
+  "main_package_dir": "packages/radix-ui-themes",
+  "main_package_basis": "manual: @radix-ui/themes is the only published package of the repository",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/packages/radix-ui-themes/CHANGELOG.md"
+ },
+ "rambler": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ratio": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "react95": {
+  "repo": "React95/React95",
+  "npm_package": "@react95/core",
+  "main_package_dir": "packages/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/React95/React95/blob/ee5e4ba7f755123c9761873efde9a3bb4f365f48/packages/core/CHANGELOG.md"
+ },
+ "patternfly-design-system": {
+  "repo": "patternfly/patternfly",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "cedar": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "rendition": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "reshaped": {
+  "repo": "reshaped-ui/reshaped",
+  "npm_package": "reshaped",
+  "main_package_dir": "packages/reshaped",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/reshaped-ui/reshaped/blob/bca54dc0c0a6b5b0253c21e9a22a3d67c41e3ee3/packages/reshaped/CHANGELOG.md"
+ },
+ "royal-canins-design-language": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "luna": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "lightning-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "tizen-circularui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "fiori": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "fiori-fundamentals": {
+  "repo": "SAP/fundamental",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/SAP/fundamental/blob/a045fd97f39074144e92b2b171e638a2dbe01275/CHANGELOG.md"
+ },
+ "sap-openui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "tegel": {
+  "repo": "scania-digital-design-system/tegel",
+  "npm_package": "@scania/tegel",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/scania-digital-design-system/tegel/blob/3247895a2caa376e1ebc7aa3d0ac1b921e3989cb/assets/icons/scania/history.svg",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "scania-digital-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "braid-design-system": {
+  "repo": "seek-oss/braid-design-system",
+  "npm_package": "braid-design-system",
+  "main_package_dir": "packages/braid-design-system",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/seek-oss/braid-design-system/blob/00afd8a6f0ad15b4b3f5e3d86bbfd8598c83d9be/packages/braid-design-system/CHANGELOG.md"
+ },
+ "seek-style-guide": {
+  "repo": "seek-oss/seek-style-guide",
+  "npm_package": "seek-style-guide",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "evergreen": {
+  "repo": "segmentio/evergreen",
+  "npm_package": "evergreen-ui",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/segmentio/evergreen/blob/9b774aee2d794f6cf2f73a054bd33066ca5898a9/src/icons/generated/ChangesIcon.js",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "semantic-ui": {
+  "repo": "Semantic-Org/Semantic-UI",
+  "npm_package": "semantic-ui",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/Semantic-Org/Semantic-UI/blob/597843ab84d565cccfd8fd7719416350ae73e734/RELEASE-NOTES.md"
+ },
+ "semi-design": {
+  "repo": "DouyinFE/semi-design",
+  "npm_package": "@douyinfe/semi-ui",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/DouyinFE/semi-design/blob/e3c6fc48163e92dcb81df4619fa44ab3cf7525ea/scripts/changelog.js",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "intergalactic": {
+  "repo": "semrush/intergalactic",
+  "npm_package": "@semcore/ui",
+  "main_package_dir": "semcore/ui",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/semrush/intergalactic/blob/ab8775f9e206971482beb7e31be1e320f78fe8d2/semcore/ui/CHANGELOG.md"
+ },
+ "servicenow-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "anvil": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "polaris": {
+  "repo": "Shopify/polaris",
+  "npm_package": "@shopify/polaris",
+  "main_package_dir": "polaris-react",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/Shopify/polaris/blob/3f7954ae42fabf26d63cee68c23ceebfd7ef0972/polaris-react/CHANGELOG.md"
+ },
+ "siemens-ix": {
+  "repo": "siemens/ix",
+  "npm_package": "@siemens/ix",
+  "main_package_dir": "packages/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/siemens/ix/blob/2b6d8b015cfdfb5532771564f04a87a220ee4a2f/packages/core/CHANGELOG.md"
+ },
+ "singapore-government-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "pandaui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "intelligence-community-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "sky-toolkit": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "skyscanner-backpack": {
+  "repo": "Skyscanner/backpack",
+  "npm_package": "@skyscanner/backpack-web",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/Skyscanner/backpack/blob/2445895e69e4dcff1e2a09d6afb772faf6cb109a/packages/backpack-web/src/bpk-component-spinner/changelog.yml",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "skyscanner-backpack-2": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "sparebank-1-designsystem": {
+  "repo": "SpareBank1/designsystem",
+  "npm_package": "@sb1/ffe-core-react",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/SpareBank1/designsystem/blob/4be6c319bb0e6d5c8039fa225c801b0d7344004b/CHANGELOG.md"
+ },
+ "seeds": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "stacks": {
+  "repo": "StackExchange/Stacks",
+  "npm_package": "",
+  "main_package_dir": "packages/stacks-classic",
+  "main_package_basis": "manual: @stackoverflow/stacks, the CSS and pattern library of the system",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/StackExchange/Stacks/blob/58415679bd4ed40c8eb2d353f510dbe7c405808e/packages/stacks-classic/CHANGELOG.md"
+ },
+ "starbucks-style-guide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "digital-nsw": {
+  "repo": "NSWGTP/nsw-design-system",
+  "npm_package": "nsw-design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/NSWGTP/nsw-design-system/blob/a0eb67151ba8bd4e1f101611e0c53abc80105c41/CHANGELOG.md"
+ },
+ "studyportals-styleguide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "circuitui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "teambition-clarity-design": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mistica": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "thumbprint": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "portinari-ui": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "transport-for-west-midlands": {
+  "repo": "wmcadigital/wmn-design-system",
+  "npm_package": "wmn-design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/wmcadigital/wmn-design-system/blob/fdffb94b3dee486918240b09e76c637262a11a16/CHANGELOG.md"
+ },
+ "nachos": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "paste": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "u-s-web-design-system": {
+  "repo": "uswds/uswds",
+  "npm_package": "@uswds/uswds",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "base-web": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "cms-design-system": {
+  "repo": "CMSgov/design-system",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "uspto-ui-design-library": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "astro": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "usa-jobs-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ustyle": {
+  "repo": "uswitch/ustyle",
+  "npm_package": "ustyle",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "geist": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "vimeo-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "clarity-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "volvo": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "vtex-styleguide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "vue-design-system": {
+  "repo": "arielsalminen/vue-design-system",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "washington-post-design-system-wpds": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "momentum-design-system": {
+  "repo": "momentum-design/momentum-ui",
+  "npm_package": "@momentum-ui/core",
+  "main_package_dir": "core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/momentum-design/momentum-ui/blob/8202b795a02134512ee035ba17c55dbd28bff33b/core/CHANGELOG.md"
+ },
+ "welcome-ui": {
+  "repo": "WTTJ/welcome-ui",
+  "npm_package": "welcome-ui",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/WTTJ/welcome-ui/blob/c49af3e0282ee228c3f2c16ecee67d21e41e00b9/CHANGELOG.md"
+ },
+ "gel": {
+  "repo": "WestpacGEL/GEL-next",
+  "npm_package": "@westpac/ui",
+  "main_package_dir": "packages/ui",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/WestpacGEL/GEL-next/blob/1ea229159fa5c42b647730e1dfe8447af9581ee4/packages/ui/CHANGELOG.md"
+ },
+ "ray": {
+  "repo": "wework/ray",
+  "npm_package": "@wework/ray-core",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/wework/ray/blob/0cb5d6d55100f92567d7432f497eb4a431054665/CHANGELOG.md"
+ },
+ "wise-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "lost-my-name-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "wonderbly-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "wanda-design-system": {
+  "repo": "wonderflow-bv/wanda",
+  "npm_package": "",
+  "main_package_dir": "packages/react-components",
+  "main_package_basis": "manual: @wonderflow/react-components, 'UI components from Wonderflow's Wanda design system'",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/wonderflow-bv/wanda/blob/1377634c4eab36a2c78e83cf86fc6c0a38361b6d/packages/react-components/CHANGELOG.md"
+ },
+ "workday-canvas": {
+  "repo": "Workday/canvas-kit",
+  "npm_package": "@workday/canvas-kit-react",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/Workday/canvas-kit/blob/0bad6046e17e2103e5043f4fc758d03db6dfa394/CHANGELOG.md"
+ },
+ "yelp-styleguide": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "garden": {
+  "repo": "zendeskgarden/react-components",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/zendeskgarden/react-components/blob/2bdc8f86f0eb1db10f97c252f14dee353a0a842c/CHANGELOG.md"
+ },
+ "designsystemet": {
+  "repo": "digdir/designsystemet",
+  "npm_package": "@digdir/designsystemet-react",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/digdir/designsystemet/blob/c3e7cee486d1120b5ff32ee1168deeda6cf0a6fd/RELEASES.md"
+ },
+ "nordhealth": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "teamleader-ui": {
+  "repo": "teamleadercrm/ui",
+  "npm_package": "@teamleader/ui",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/teamleadercrm/ui/blob/3fbdf35660ef18b161c9f4e7fe47dd5628864c06/CHANGELOG.md"
+ },
+ "monday-vibe": {
+  "repo": "mondaycom/vibe",
+  "npm_package": "@vibe/core",
+  "main_package_dir": "packages/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/mondaycom/vibe/blob/38d6c627eb94955ef910f0e63bd4494222477bc6/packages/core/CHANGELOG.md"
+ },
+ "microsoft-fluent-2": {
+  "repo": "microsoft/fluentui",
+  "npm_package": "@fluentui/react-components",
+  "main_package_dir": "packages/react-components/react-components",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-components/CHANGELOG.md"
+ },
+ "wikimedia-codex": {
+  "repo": "wikimedia/design-codex",
+  "npm_package": "@wikimedia/codex",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/wikimedia/design-codex/blob/fdd3c12b7b5d34a0123fd916e60183cbfaf92a99/CHANGELOG.md"
+ },
+ "salesforce-lightning-design-system": {
+  "repo": "salesforce-ux/design-system",
+  "npm_package": "@salesforce-ux/design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/salesforce-ux/design-system/blob/9bc6a4046d10d95b4f3fb9cee7c7dc036bf43ad2/RELEASENOTES.md"
+ },
+ "esri-calcite": {
+  "repo": "Esri/calcite-design-system",
+  "npm_package": "@esri/calcite-components",
+  "main_package_dir": "packages/components",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/Esri/calcite-design-system/blob/dafdf3b3ac9c1bbbe7b687580f00edc4d4bfd289/packages/components/CHANGELOG.md"
+ },
+ "rei-cedar": {
+  "repo": "rei/rei-cedar",
+  "npm_package": "@rei/cedar",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/rei/rei-cedar/blob/cc345ce4c47714379e44aa55143d27846e051733/docs/release-notes-guide.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "sumup-circuit-ui": {
+  "repo": "sumup-oss/circuit-ui",
+  "npm_package": "@sumup-oss/circuit-ui",
+  "main_package_dir": "packages/circuit-ui",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/sumup-oss/circuit-ui/blob/4def650d64958a2239038f89c5ba82b5e399294e/packages/circuit-ui/CHANGELOG.md"
+ },
+ "thumbtack-thumbprint": {
+  "repo": "thumbtack/thumbprint",
+  "npm_package": "@thumbtack/thumbprint-react",
+  "main_package_dir": "packages/thumbprint-react",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/thumbtack/thumbprint/blob/349f3c6588ea1df8ea0eeea9a610f6a548fc7bcc/packages/thumbprint-react/CHANGELOG.md"
+ },
+ "ontario-design-system": {
+  "repo": "ongov/ontario-design-system",
+  "npm_package": "@ongov/ontario-design-system-component-library",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/ongov/ontario-design-system/blob/5521461a964e4c1108707064707bde98834de6d6/CHANGELOG.md"
+ },
+ "jetbrains-ring-ui": {
+  "repo": "JetBrains/ring-ui",
+  "npm_package": "@jetbrains/ring-ui",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/JetBrains/ring-ui/blob/1abede03c86bea88dae3f76b51c05b49745eefa8/CHANGELOG.md"
+ },
+ "clarity-vmware": {
+  "repo": "vmware-clarity/ng-clarity",
+  "npm_package": "@clr/ui",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/vmware-clarity/ng-clarity/blob/b4569f56eecef5980d76bd7e23ff4be57f5e5b84/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "dropbox-scooter": {
+  "repo": "dropbox/scooter",
+  "npm_package": "scooter-css",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "wunderui": {
+  "repo": "wunder-ui/wunderui",
+  "npm_package": "@wunderui/react",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "repo": "gitlab:arbetsformedlingen/designsystem/digi",
+  "npm_package": "@designsystem-se/af",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://gitlab.com/arbetsformedlingen/designsystem/digi/-/blob/21c88150a2ce32ffab0ed624eb78f9f7fd6c891c/CHANGELOG.md"
+ },
+ "hedwig-design-system": {
+  "repo": "bring/hedwig-design-system",
+  "npm_package": "@postenbring/hedwig-css",
+  "main_package_dir": "packages/css",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/bring/hedwig-design-system/blob/1ad7a92ff8b2c1807108f910dc75bf02002fa74b/packages/css/CHANGELOG.md"
+ },
+ "aegov-design-system": {
+  "repo": "TDRA-ae/aegov-dls",
+  "npm_package": "@aegov/design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/TDRA-ae/aegov-dls/blob/b413c0485d22a3258a3ec70c8246b79966c380f4/CHANGELOG.md"
+ },
+ "power-home-remodeling-playbook": {
+  "repo": "powerhome/playbook",
+  "npm_package": "playbook-ui",
+  "main_package_dir": "playbook",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/powerhome/playbook/blob/e90a4f31e01e9b70df019a3c44478d18ed4fd112/playbook/CHANGELOG.md"
+ },
+ "altinn-components": {
+  "repo": "Altinn/altinn-components",
+  "npm_package": "@altinn/altinn-components",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/Altinn/altinn-components/blob/be4971b43107925d8f95db88cc97860b645d37e5/CHANGELOG.md"
+ },
+ "brainly-style-guide-2": {
+  "repo": "brainly/style-guide",
+  "npm_package": "brainly-style-guide",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/brainly/style-guide/blob/d214e0363773c26fa5b0037d0424a26ef5207055/src/images/subjects/history.svg",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "repo": "pluralsight/design-system",
+  "npm_package": "@pluralsight/ps-design-system-core",
+  "main_package_dir": "packages/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/pluralsight/design-system/blob/16091f970bf060e181dde8cb9180fab5a87b1320/packages/core/CHANGELOG.md"
+ },
+ "portinari-ui-portinari-style": {
+  "repo": "portinariui/portinari-style",
+  "npm_package": "@portinari/style",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/portinariui/portinari-style/blob/bd762f965f19ff2c327fbb9ee0973922d9a84d92/CHANGELOG.md"
+ },
+ "eos-design-system-eos-ds": {
+  "repo": "gitlab:SUSE-UIUX/eos-ds-npm",
+  "npm_package": "eos-ds",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "auth0-styleguide-react-components": {
+  "repo": "auth0/styleguide",
+  "npm_package": "@auth0/styleguide-react-components",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "wedges": {
+  "repo": "lmsqueezy/wedges",
+  "npm_package": "@lemonsqueezy/wedges",
+  "main_package_dir": "packages/wedges",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/lmsqueezy/wedges/blob/3bbfc85a8213d768c90d4f3ba9d9775b8f7e66d7/packages/wedges/CHANGELOG.md"
+ },
+ "audi-ui-2": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "alfa-feather-arui-feather": {
+  "repo": "alfa-laboratory/arui-feather",
+  "npm_package": "arui-feather",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/alfa-laboratory/arui-feather/blob/d40f57bd56b9b8836fa84dfdf46913ba098c0724/CHANGELOG.md"
+ },
+ "foundation-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "repo": "GouvernementFR/dsfr",
+  "npm_package": "@gouvfr/dsfr",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/GouvernementFR/dsfr/blob/f18688f7292dc3c45322a1e203923291b18b7022/CHANGELOG.md"
+ },
+ "digital-agency-design-system-dads": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gov-br-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "poncho": {
+  "repo": "argob/poncho",
+  "npm_package": "ar-poncho",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/argob/poncho/blob/de6a86e643ff264b5206cb334787d519daf995d9/src/js/color/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "nl-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "styleguide-der-bundesregierung": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "kern-ux-designsystem": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "agora-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "government-of-ireland-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "suomi-fi-design-system": {
+  "repo": "vrk-kpa/suomifi-ui-components",
+  "npm_package": "suomifi-ui-components",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "gov-gr-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gov-cz-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "scottish-government-design-system": {
+  "repo": "scottish-government-design-system/design-system",
+  "npm_package": "@scottish-government/design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/scottish-government-design-system/design-system/blob/dd27eae5834acaa10cdede927c282bcb48566aea/CHANGELOG.md"
+ },
+ "australian-government-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "mayflower": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "guia-de-estilos-y-plantillas": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "utrecht-design-system-wip": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "repo": "diia-open-source/be-pkg-design-system",
+  "npm_package": "@diia-inhouse/design-system",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "undp-design-system": {
+  "repo": "undp/design-system",
+  "npm_package": "@undp/design-system",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/undp/design-system/blob/dd75b2c76b1526293ef12afc05aa8712c6a0c34b/figma-tokens/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "unicef-design-system": {
+  "repo": "unicef/design-system",
+  "npm_package": "@unicef/design-system",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "wfp-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "who-data-design-language": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "the-loop-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "europa-component-library-ecl": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "hse-design-system-service-manual": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "gov-cy-unified-design-system": {
+  "repo": "gov-cy/govcy-frontend-renderer",
+  "npm_package": "@gov-cy/govcy-frontend-renderer",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/gov-cy/govcy-frontend-renderer/blob/ff8eedf2e924568f0607369ef70ee959032f5e2e/CHANGELOG.md"
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nhs-uk-frontend-react-components": {
+  "repo": "NHSDigital/nhsuk-react-components",
+  "npm_package": "nhsuk-react-components",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/NHSDigital/nhsuk-react-components/blob/f868e754eb94db22c5008b16fda36085c6b4f1e4/CHANGELOG.md"
+ },
+ "ons-design-system": {
+  "repo": "ONSdigital/design-system",
+  "npm_package": "@ons/design-system",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "b-c-design-system-react-components": {
+  "repo": "bcgov/design-system",
+  "npm_package": "@bcgov/design-system-react-components",
+  "main_package_dir": "packages/react-components",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/bcgov/design-system/blob/f9de3ffc464c184658f87002b2e0da84dbb4c92e/packages/react-components/CHANGELOG.md"
+ },
+ "city-of-chicago-chicago-design-system": {
+  "repo": "Chicago/design.chicago.gov",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/Chicago/design.chicago.gov/blob/a822ca05e2e3c90104d86238f631d6f0204432c3/changelog.md"
+ },
+ "cod-design-system": {
+  "repo": "CityOfDetroit/COD-Design-System",
+  "npm_package": "cod-design-system",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/CityOfDetroit/COD-Design-System/blob/54fcf40caf08be782f63bac16401eafb1dc1b0d5/CHANGELOG.md"
+ },
+ "design-system-amsterdam": {
+  "repo": "Amsterdam/design-system",
+  "npm_package": "@amsterdam/design-system-css",
+  "main_package_dir": "packages/css",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/Amsterdam/design-system/blob/720f6f6047943826d78ccbe6df8981e894593548/packages/css/CHANGELOG.md"
+ },
+ "city-of-toronto-web-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "web-pattern-library": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "queensland-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "red-cross-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "aon-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nedbank-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "california-web-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ucla-brand-design-system": {
+  "repo": "ucla/UCLA-Design-Systems",
+  "npm_package": "ucla-design-systems",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "dataviz-styleguide-unhcr": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "repo": "international-labour-organization/designsystem",
+  "npm_package": "@ilo-org/react",
+  "main_package_dir": "packages/react",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/international-labour-organization/designsystem/blob/05aec2495a3705758dcf65f9006c0743d49b668e/packages/react/CHANGELOG.md"
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "repo": "UNDataForum/components",
+  "npm_package": "@undataforum/tokens",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/UNDataForum/components/blob/64e3b32f3a88cd9880bf029990ee3321ded59237/packages/assets/CHANGELOG.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "repo": "bcgov/design-system-web-components",
+  "npm_package": "",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/bcgov/design-system-web-components/blob/ef15c45e107e764d14c496a1419bca1d9cc7fe01/CHANGELOG.md"
+ },
+ "nyc-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nys-design-system-nysds-components": {
+  "repo": "ITS-HCD/nysds",
+  "npm_package": "@nysds/components",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "basel-stadt-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "repo": "nhsuk/nhsuk-frontend",
+  "npm_package": "nhsuk-frontend",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/nhsuk/nhsuk-frontend/blob/0141fa405afee2a8ff96c75dcbe6e2b59fd740e7/CHANGELOG.md"
+ },
+ "eufemia": {
+  "repo": "dnbexperience/eufemia",
+  "npm_package": "@dnb/eufemia",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/dnbexperience/eufemia/blob/24d02da933565aa08fa6ea0036e7ddc80eac0c36/packages/dnb-eufemia/src/icons/history.ts",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "green-design-system": {
+  "repo": "seb-oss/green",
+  "npm_package": "@sebgroup/green-core",
+  "main_package_dir": "libs/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/seb-oss/green/blob/2747403c378e39de3736223c46cbe8beb2bfc552/libs/core/CHANGELOG.md"
+ },
+ "salt-design-system": {
+  "repo": "jpmorganchase/salt-ds",
+  "npm_package": "@salt-ds/core",
+  "main_package_dir": "packages/core",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/jpmorganchase/salt-ds/blob/e1e38ea4a21aa8ebeada4a68b71f499dd42ae84f/packages/core/CHANGELOG.md"
+ },
+ "swedbank-pay-design-guide": {
+  "repo": "SwedbankPay/design.swedbankpay.com",
+  "npm_package": "@swedbankpay/design-guide",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/SwedbankPay/design.swedbankpay.com/blob/bf4928f33357f2222e5251bbb68b78dd94185f11/RELEASE_NOTES.md"
+ },
+ "bank-of-canada-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "taiga-ui": {
+  "repo": "taiga-family/taiga-ui",
+  "npm_package": "@taiga-ui/core",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/taiga-family/taiga-ui/blob/b05ff82eace61051740c380a706d4df87823bb92/CHANGELOG.md"
+ },
+ "plasma": {
+  "repo": "salute-developers/plasma",
+  "npm_package": "@salutejs/plasma-ui",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/salute-developers/plasma/blob/10934a92d279f2c95f5ea2dec2e6c51a53969526/CHANGELOG.md"
+ },
+ "core-components": {
+  "repo": "core-ds/core-components",
+  "npm_package": "@alfalab/core-components",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/core-ds/core-components/blob/3ff87638182b9642b8e571e3c2636946991c3f08/CHANGELOG.2021.md"
+ },
+ "vienna-ui": {
+  "repo": "Raiffeisen-DGTL/ViennaUI",
+  "npm_package": "vienna-ui",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "other",
+  "url": "",
+  "other": "https://github.com/Raiffeisen-DGTL/ViennaUI/blob/fc8324ca0b36be4536d3fb90ea46e0df0b6c9e4c/src/CHANGELOG_LLM.md",
+  "other_kind": "changelog-like file outside the root and the main package"
+ },
+ "admiral-design-system": {
+  "repo": "AdmiralDS/react-ui",
+  "npm_package": "@admiral-ds/react-ui",
+  "main_package_dir": "",
+  "status": "yes",
+  "scope": "root",
+  "url": "https://github.com/AdmiralDS/react-ui/blob/5750b9abf67bf62c3db06291d1fb6f7c078585a4/CHANGELOG.md"
+ },
+ "revolut-ui-kit": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "sapphire-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "galatea": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "visa-product-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "coinbase-design-system": {
+  "repo": "coinbase/cds",
+  "npm_package": "@coinbase/cds-web",
+  "main_package_dir": "packages/web",
+  "main_package_basis": "package.json name equals npm_package",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/coinbase/cds/blob/fdb195e72ef55c0a34a48dfd8c70539b5ea9fb79/packages/web/CHANGELOG.md"
+ },
+ "porsche-design-system": {
+  "repo": "porsche-design-system/porsche-design-system",
+  "npm_package": "@porsche-design-system/components-js",
+  "main_package_dir": "packages/components",
+  "main_package_basis": "manual: @porsche-design-system/components is the private source package from which components-js is built",
+  "status": "yes",
+  "scope": "main_package",
+  "url": "https://github.com/porsche-design-system/porsche-design-system/blob/d0890e9cd6ca8deca0f94e7d72dade17f66e5f57/packages/components/CHANGELOG.md"
+ },
+ "skoda-flow": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "seat-cupra-ui-kit": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "volvo-experience-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "lakefront": {
+  "repo": "ToyotaResearchInstitute/lakefront",
+  "npm_package": "@toyota-research-institute/lakefront",
+  "main_package_dir": "",
+  "status": "not_found",
+  "scope": "none",
+  "url": ""
+ },
+ "michelin-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ },
+ "renault-design-system": {
+  "status": "not_checked",
+  "scope": "not_checked",
+  "url": ""
+ }
+}

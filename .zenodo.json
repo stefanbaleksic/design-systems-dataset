@@ -1,0 +1,26 @@
+{
+  "title": "Design Systems Dataset (v33)",
+  "upload_type": "dataset",
+  "version": "v33",
+  "publication_date": "2026-11-15",
+  "language": "eng",
+  "description": "<p>A catalogue of publicly documented design systems with verifiable metadata: source repository, licence, npm release cadence, component counts, documentation signals and reachability. Every value names its source and collection date; unconfirmed values are recorded as not_checked.</p><p>Version v33, sources read on 2026-11-14: 345 design systems, 145 in the verified core tier, 87 columns. The archive contains the data files, a data dictionary, a datasheet with method and limitations, a per-cell changelog, the validation report and the scripts that rebuild everything from the frozen input.</p><p>The sample is a convenience sample of publicly listed systems, not a census. Choose an analytical subset from thesis_subsets.csv and report its n; the core tier is not a validity filter for every measure.</p>",
+  "creators": [
+    {
+      "name": "Aleksić, Stefan"
+    }
+  ],
+  "keywords": [
+    "design systems",
+    "user interface",
+    "component libraries",
+    "open source",
+    "software licences",
+    "release cadence",
+    "npm",
+    "front-end engineering"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "notes": "Core means the record is verified, not every measure: use component counts only where component_count_validity = manual and release medians only where release_gap_eligible = yes. Single collection date. Assembled with an AI assistant (Claude) under the author's direction; manual counts and reviews were not independently replicated."
+}

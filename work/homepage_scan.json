@@ -1,0 +1,6920 @@
+{
+ "mozaic-design-system": {
+  "url": "https://mozaic.adeo.cloud/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://mozaic.adeo.cloud/",
+  "status": "scanned",
+  "bytes": 265499,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "adeo/mozaic-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "spectrum": {
+  "url": "https://spectrum.adobe.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://spectrum.adobe.com/",
+  "status": "scanned",
+  "bytes": 12410,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "auro": {
+  "url": "https://auro.alaskaair.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://auro.alaskaair.com/",
+  "status": "scanned",
+  "bytes": 8122,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "altinn-design-system": {
+  "url": "https://docs.altinn.studio/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://docs.altinn.studio/",
+  "status": "scanned",
+  "bytes": 243,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "ant-design": {
+  "url": "https://ant.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ant.design/",
+  "status": "scanned",
+  "bytes": 344951,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [
+   "ant-design/ant-design",
+   "websemantics/awesome-ant-design"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "at-uikit": {
+  "url": "https://at-ui.github.io/at-ui/#/en/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://at-ui.github.io/at-ui/#/en/",
+  "status": "scanned",
+  "bytes": 4352,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "bloom": {
+  "url": "https://bloom.appearhere.co.uk/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://bloom.appearhere.co.uk/",
+  "status": "scanned",
+  "bytes": 1133,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "human-interface-guidelines": {
+  "url": "https://developer.apple.com/design/human-interface-guidelines/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://developer.apple.com/design/human-interface-guidelines/",
+  "status": "scanned",
+  "bytes": 17978,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "arbetsformedlingen-design-system": {
+  "url": "https://designsystem.arbetsformedlingen.se/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.arbetsformedlingen.se/",
+  "status": "scanned",
+  "bytes": 1977,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "calcite": {
+  "url": "https://developers.arcgis.com/calcite-design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://developers.arcgis.com/calcite-design-system/",
+  "status": "scanned",
+  "bytes": 127064,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@esri/calcite-components"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "artsy-palette": {
+  "url": "https://palette.artsy.net/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://palette.artsy.net/",
+  "status": "scanned",
+  "bytes": 3501,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "atlassian-design-system": {
+  "url": "https://atlassian.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://atlassian.design/",
+  "status": "scanned",
+  "bytes": 318280,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "audi-ui": {
+  "url": "https://www.audi.com/ci/en/guides/user-interface/introduction.html",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.audi.com/ci/en/guides/user-interface/introduction.html",
+  "status": "not_fetched"
+ },
+ "agriculture-design-system-agds": {
+  "url": "https://design-system.agriculture.gov.au/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design-system.agriculture.gov.au/",
+  "status": "scanned",
+  "bytes": 130732,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "agriculturegovau/agds-next",
+   "agriculturegovau/agds-starter-kit"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "health-design-system": {
+  "url": "https://designsystem.health.gov.au/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.health.gov.au/",
+  "status": "scanned",
+  "bytes": 190164,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "gold-design-system": {
+  "url": "https://gold.designsystemau.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystemau.org/",
+  "status": "scanned",
+  "bytes": 8978,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "designsystemau/gold-design-system",
+   "designsystemau/showcase",
+   "designsystemau/blog-site"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "overdrive": {
+  "url": "https://overdrive.autoguru.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://overdrive.autoguru.io/",
+  "status": "scanned",
+  "bytes": 4236,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "wordpress-com-design-handbook": {
+  "url": "https://dotcombrand.wordpress.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://dotcombrand.wordpress.com/",
+  "status": "scanned",
+  "bytes": 7679,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "cloudscape-design-system": {
+  "url": "https://cloudscape.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://cloudscape.design/",
+  "status": "scanned",
+  "bytes": 151164,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "cloudscape-design/components"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "amplify-ui": {
+  "url": "https://ui.docs.amplify.aws/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ui.docs.amplify.aws/",
+  "status": "scanned",
+  "bytes": 426053,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "aws-amplify/amplify-ui"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@aws-amplify/ui-react"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "backbase-design-system": {
+  "url": "https://designsystem.backbase.com/v2/web-components/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.backbase.com/latest",
+  "status": "scanned",
+  "bytes": 2290,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "flame-design-system": {
+  "url": "https://bancosantander.invisionapp.com/dsm/santander-group/flame-ds-santander/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://bancosantander.invisionapp.com/dsm/santander-group/flame-ds-santander/",
+  "status": "not_fetched"
+ },
+ "barnardos-design-system": {
+  "url": "https://design-system.barnardos.org.uk/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://design-system.barnardos.org.uk/",
+  "status": "not_fetched"
+ },
+ "global-experience-language-gel": {
+  "url": "https://www.bbc.co.uk/gel/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.bbc.co.uk/gel",
+  "status": "scanned",
+  "bytes": 222814,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "facebook/regenerator",
+   "WICG/import-maps"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "skyline": {
+  "url": "https://skyline.benevity.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://skyline.benevity.org/",
+  "status": "scanned",
+  "bytes": 92835,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "biings-design-system": {
+  "url": "https://biings.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://biings.design/",
+  "status": "scanned",
+  "bytes": 4429,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "uai-design-system": {
+  "url": "https://design.blip.ai/uai-design-system/",
+  "check_date": "2026-11-14",
+  "http": 204,
+  "final_url": "https://design.blip.ai/uai-design-system/",
+  "status": "not_fetched"
+ },
+ "brainly-style-guide": {
+  "url": "https://styleguide.brainly.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://styleguide.brainly.com/",
+  "status": "scanned",
+  "bytes": 1431,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "design": {
+  "url": "https://design.brainly.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.brainly.com/",
+  "status": "scanned",
+  "bytes": 58347,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "bold-design-system": {
+  "url": "https://bold.bridge.ufsc.br/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://bold.bridge.ufsc.tech/",
+  "status": "scanned",
+  "bytes": 14999,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "ui": {
+  "url": "https://ui.britecore.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ui.britecore.com/",
+  "status": "scanned",
+  "bytes": 1081,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "brighte-spark-design-system": {
+  "url": "https://spark.brighte.com.au/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://spark.brighte.com.au/",
+  "status": "not_fetched"
+ },
+ "nucleus-design-system": {
+  "url": "https://britishgas.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://britishgas.design/",
+  "status": "scanned",
+  "bytes": 22638,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "centrica-engineering/nucleus-docs"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "arc": {
+  "url": "https://arc.bt.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://arc.bt.com/",
+  "status": "scanned",
+  "bytes": 85193,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "gravity": {
+  "url": "https://style.buildit.digital/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://style.buildit.digital/",
+  "status": "not_fetched"
+ },
+ "solid-style-guide": {
+  "url": "https://solid.buzzfeed.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.buzzfeed.com/static-assets/solid-docs/index.html",
+  "status": "scanned",
+  "bytes": 9218,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "buzzfeed/solid",
+   "sindresorhus/grunt-sass",
+   "samthurman/ca90a195e9d1925b53630bb904d194ce"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "bf-solid"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "vanilla-framework": {
+  "url": "https://vanillaframework.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://vanillaframework.io/",
+  "status": "scanned",
+  "bytes": 19934,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "canonical/vanilla-framework"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "sass",
+   "vanilla-framework"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "quantum": {
+  "url": "https://catho.github.io/quantum/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://catho.github.io/quantum/",
+  "status": "scanned",
+  "bytes": 6905,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "zen": {
+  "url": "https://design.censhare.com/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://design.censhare.com/",
+  "status": "not_fetched"
+ },
+ "chakra-ui": {
+  "url": "https://chakra-ui.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://chakra-ui.com/",
+  "status": "scanned",
+  "bytes": 751054,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "chakra-ui/chakra-ui"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@chakra-ui/react"
+  ],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "fleet": {
+  "url": "https://patterns.boston.gov/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://patterns.boston.gov/",
+  "status": "scanned",
+  "bytes": 172045,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "CityOfBoston/311"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "cf-ui": {
+  "url": "https://cloudflare.github.io/cf-ui/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://cloudflare.github.io/cf-ui/",
+  "status": "scanned",
+  "bytes": 283806,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "cloudflare/cf-ui"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "cfpb-design-manual": {
+  "url": "https://cfpb.github.io/design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://cfpb.github.io/design-system/",
+  "status": "scanned",
+  "bytes": 13712,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "cfpb/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "forma-36": {
+  "url": "https://f36.contentful.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://f36.contentful.com/",
+  "status": "scanned",
+  "bytes": 35179,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "contentful/forma-36"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 500
+ },
+ "kaizen": {
+  "url": "https://cultureamp.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://cultureamp.design/",
+  "status": "scanned",
+  "bytes": 5582,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "druids": {
+  "url": "https://druids.datadoghq.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://druids.datadoghq.com/",
+  "status": "scanned",
+  "bytes": 5667,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "design-system-vitamin": {
+  "url": "https://decathlon.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.decathlon.design/login",
+  "status": "scanned",
+  "bytes": 15144,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "decentraland-ui": {
+  "url": "https://ui.decentraland.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ui.decentraland.org/",
+  "status": "scanned",
+  "bytes": 3354,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "e-trade": {
+  "url": "https://etrade.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://etrade.design/",
+  "status": "scanned",
+  "bytes": 1979,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 500
+ },
+ "comet": {
+  "url": "https://comet.discoveryeducation.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://comet.discoveryeducation.com/",
+  "status": "not_fetched"
+ },
+ "drylus": {
+  "url": "https://drawbotics.github.io/drylus/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://drawbotics.github.io/drylus/",
+  "status": "scanned",
+  "bytes": 463,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "design-guidelines": {
+  "url": "https://www.duolingo.com/design/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.duolingo.com/design/",
+  "status": "not_fetched"
+ },
+ "barista": {
+  "url": "https://barista.dynatrace.com/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://barista.dynatrace.com/",
+  "status": "not_fetched"
+ },
+ "ebay-playbook": {
+  "url": "https://playbook.ebay.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://playbook.ebay.com/",
+  "status": "scanned",
+  "bytes": 913479,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "skin": {
+  "url": "https://ebay.github.io/skin/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://opensource.ebay.com/skin/",
+  "status": "scanned",
+  "bytes": 268,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "elastic-ui-framework": {
+  "url": "https://elastic.github.io/eui/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://eui.elastic.co:443/",
+  "status": "scanned",
+  "bytes": 124160,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nova": {
+  "url": "https://nova.eliagroup.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://nova.eliagroup.io/latest",
+  "status": "scanned",
+  "bytes": 2010,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "fluid": {
+  "url": "https://www.engie.design/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://www.engie.design/",
+  "status": "not_fetched"
+ },
+ "boundless": {
+  "url": "https://boundless.js.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://boundless.js.org/",
+  "status": "scanned",
+  "bytes": 14656,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "eds": {
+  "url": "https://eds.equinor.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://eds.equinor.com/",
+  "status": "scanned",
+  "bytes": 50845,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "equinor/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "brand-estonia": {
+  "url": "https://brand.estonia.ee/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://brand.estonia.ee/",
+  "status": "scanned",
+  "bytes": 270347,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "glu": {
+  "url": "https://style.eurostar.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://style.eurostar.com/",
+  "status": "not_fetched"
+ },
+ "frontier": {
+  "url": "https://www.familysearch.org/frontier/styleguide/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.familysearch.org/frontier/zion/",
+  "status": "scanned",
+  "bytes": 1062,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "origami": {
+  "url": "https://origami.ft.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-2110307908%3A1794682554484549&client_id=623967384558-q1ibnbrv0efd5n6dbintd2knp0tvb5i5.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fft.okta.com%2Foauth2%2Fv1%2Fauthorize%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=UnZJbTNKWVVjUEgrdlJFTEhjcHVHVFBEZHlWUEJuQy9kL2taVWg5S1hxeExUbytMandhREV4Z3k5ZDg2SGtodg&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAO_NKOfuCu6M8M4X_UMaxs_zsBIuYDO5hkm9Q-yoK_FgebxiKiS7bUQopMdGnshxFgVvMPMfMKPhTsjvCaA3ENcv90Bzz1lakgUfcs9MNOF45Wc8YAuSvzIZq8-O33df_vxC0AN1uvNCPbpmqljomlOwvn-Dy6MU7APEQ14mxNr_eXLmF8CBzPLAWsFvT3qrzt1dKiZOelcworlIQoJz1VmwnzdUGkPzLTAYG-Y2zTDSBPHHMFRNtwmpwnV-4imkYBDBTJfyva5jaLfXd1R3TeZv3rUZgfV4PXfveCWUW4uufnIwDDzbmtZpLSljYQhVWN1Otkvp-wTgDRtZt6xe6HmPQX-2pQEjIUh2JsHt4cgZzWmZwBD60yPNmNIuImYlMKle7_l7LBmboMUHoZ-m3Qs2dnALjw9wzuCefIHUfeWxvh5mX_R5WDjtEni8-Amr3RAW0ZT5i4zKEBPU3EW-aGYo939gQ%26flowName%3DGeneralOAuthFlow%26as%3DS-2110307908%253A1794682554484549%26client_id%3D623967384558-q1ibnbrv0efd5n6dbintd2knp0tvb5i5.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fft.okta.com&rart=ANgoxcePCCyqVHwuHL7bUY0u0Mp1kO-32VrI-13vH-ICJ0g-DPw8PCiojKJG0DxBCUJQLeG1tOFCZW60H6BLJqE02WiiQErcODpqAsmXnZ0vKauADkjwKDw",
+  "status": "scanned",
+  "bytes": 1273281,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "finastra-design-system": {
+  "url": "https://design.fusionfabric.cloud/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://design.fusionfabric.cloud/",
+  "status": "not_fetched"
+ },
+ "photon-design-system": {
+  "url": "https://design.firefox.com/photon/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://acorn.firefox.com/latest",
+  "status": "scanned",
+  "bytes": 1644,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "latitude": {
+  "url": "https://www.flexport.com/design/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.flexport.com/design/",
+  "status": "not_fetched"
+ },
+ "foundation": {
+  "url": "https://get.foundation/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://get.foundation/",
+  "status": "scanned",
+  "bytes": 24113,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "foundation/foundation-sites"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "foyer-design-system": {
+  "url": "https://design.foyer.lu/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.foyer.lu/",
+  "status": "scanned",
+  "bytes": 40220,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "futurelearn-pattern-library": {
+  "url": "https://storybook.futurelearn.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://storybook.futurelearn.com/",
+  "status": "scanned",
+  "bytes": 2304,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "edison-design-system": {
+  "url": "https://edisondesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://edisondesignsystem.com/",
+  "status": "not_fetched"
+ },
+ "predix-design-system": {
+  "url": "https://www.predix-ui.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://predix-ui.com/",
+  "status": "scanned",
+  "bytes": 36148,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "primer": {
+  "url": "https://primer.style/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://primer.style/",
+  "status": "scanned",
+  "bytes": 219852,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "pajamas-design-system": {
+  "url": "https://design.gitlab.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.gitlab.com/",
+  "status": "scanned",
+  "bytes": 106670,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [
+   "gitlab:-/ide/project/gitlab-org",
+   "gitlab:edit/main/-/site",
+   "gitlab:gitlab-org/gitlab-services/design.gitlab.com",
+   "gitlab:gitlab-org/gitlab-services/design.gitlab.com/-",
+   "gitlab:img/social/link-preview.png"
+  ],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "asphalt": {
+  "url": "https://asphalt.gojek.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://asphalt.gojek.io/",
+  "status": "scanned",
+  "bytes": 19434,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "goldman-sachs-design-system": {
+  "url": "https://design.gs.com/home/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.goldmansachs.com/",
+  "status": "scanned",
+  "bytes": 873862,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "goodbarber-design-system": {
+  "url": "https://www.goodbarber.com/uxdesign/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.goodbarber.com/uxdesign/",
+  "status": "scanned",
+  "bytes": 116211,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "material-2": {
+  "url": "https://material.io/guidelines/#introduction-goals/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://m2.material.io/guidelines/",
+  "status": "scanned",
+  "bytes": 67602,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "gov-uk-design-system": {
+  "url": "https://design-system.service.gov.uk/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design-system.service.gov.uk/",
+  "status": "scanned",
+  "bytes": 51639,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "alphagov/govuk-frontend"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "aurora-design-system": {
+  "url": "https://design.gccollab.ca/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.gccollab.ca/",
+  "status": "scanned",
+  "bytes": 186054,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "twbs/bootstrap",
+   "gctools-outilsgc/aurora-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "canada-ca-design-system": {
+  "url": "https://www.canada.ca/en/government/about/design-system.html",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://www.canada.ca/en/government/about/design-system.html",
+  "status": "not_fetched"
+ },
+ "workbench": {
+  "url": "https://workbench.gusto.com/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://workbench.gusto.com/",
+  "status": "not_fetched"
+ },
+ "yoga": {
+  "url": "https://gympass.github.io/yoga/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://gympass.github.io/yoga/",
+  "status": "scanned",
+  "bytes": 14845,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "gympass/yoga"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "halstack-design-system": {
+  "url": "https://developer.dxc.com/design/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://developer.dxc.com/design/",
+  "status": "not_fetched"
+ },
+ "pulse": {
+  "url": "https://pulse.heartbeat.ua/",
+  "check_date": "2026-11-14",
+  "http": 526,
+  "final_url": "https://pulse.heartbeat.ua/",
+  "status": "not_fetched"
+ },
+ "hashicorp": {
+  "url": "https://helios.hashicorp.design",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://helios.hashicorp.design",
+  "status": "scanned",
+  "bytes": 40402,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "hashicorp/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "help-scout-style-guide": {
+  "url": "https://style.helpscout.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.helpscout.com/brand/",
+  "status": "scanned",
+  "bytes": 654775,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "helsinki-design-system": {
+  "url": "https://hds.hel.fi/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://hds.hel.fi/",
+  "status": "scanned",
+  "bytes": 682554,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "heroki-design": {
+  "url": "https://design.herokai.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.herokai.com/",
+  "status": "scanned",
+  "bytes": 13220,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "heroku/design-systems",
+   "heroku/malibu"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "grommet": {
+  "url": "https://v2.grommet.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://v2.grommet.io/",
+  "status": "scanned",
+  "bytes": 57024,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "grommet/grommet",
+   "grommet/grommet-starter-new-app",
+   "grommet/grommet-starter-existing-app"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "canvas-design-system": {
+  "url": "https://canvas.hubspot.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://blog.hubspot.com/website/design-system",
+  "status": "scanned",
+  "bytes": 398597,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "uniform": {
+  "url": "https://uniform.hudl.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://uniform.hudl.com/",
+  "status": "scanned",
+  "bytes": 372346,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "carbon-design-system": {
+  "url": "https://www.carbondesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.carbondesignsystem.com/",
+  "status": "scanned",
+  "bytes": 208368,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "carbon-design-system/carbon"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "ibm-design-language": {
+  "url": "https://www.ibm.com/design/language/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.ibm.com/design/language/",
+  "status": "scanned",
+  "bytes": 1499992,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "rivet": {
+  "url": "https://rivet.uits.iu.edu/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://rivet.uits.iu.edu/",
+  "status": "not_fetched"
+ },
+ "infor-design-system": {
+  "url": "https://design.infor.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.infor.com/",
+  "status": "scanned",
+  "bytes": 35977,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "lion": {
+  "url": "https://lion-web.netlify.app/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://lion-web.netlify.app/",
+  "status": "scanned",
+  "bytes": 9849,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "ing-bank/lion"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "snacks": {
+  "url": "https://instacart.github.io/Snacks/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://instacart.github.io/Snacks/",
+  "status": "not_fetched"
+ },
+ "instructure-ui": {
+  "url": "https://instructure.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://instructure.design/",
+  "status": "scanned",
+  "bytes": 3151,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "pebble-design-system": {
+  "url": "https://pebble.istreamplanet.net/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://pebble.istreamplanet.net/",
+  "status": "not_fetched"
+ },
+ "it-designers-italy": {
+  "url": "https://designers.italia.it/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designers.italia.it/",
+  "status": "scanned",
+  "bytes": 775119,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "italia/bootstrap-italia",
+   "twbs/bootstrap",
+   "italia/designers.italia.it",
+   "italia/feedback.designers.italia.it"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "jetbrains-web-ui": {
+  "url": "https://jetbrains.github.io/ring-ui/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://jetbrains.github.io/ring-ui/",
+  "status": "scanned",
+  "bytes": 172,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "pharos": {
+  "url": "https://pharos.jstor.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pharos.jstor.org/",
+  "status": "scanned",
+  "bytes": 23369,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "ithaka/pharos"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "pie": {
+  "url": "https://pie.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pie.design/",
+  "status": "scanned",
+  "bytes": 187351,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "sage": {
+  "url": "https://sage.kajabi.com",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://sage.kajabi.com/pages/index",
+  "status": "scanned",
+  "bytes": 30955,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "Kajabi/sage-lib"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "kickstartds": {
+  "url": "https://www.kickstartds.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.kickstartds.com/",
+  "status": "scanned",
+  "bytes": 348944,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "necolas/normalize.css",
+   "kickstartDS/kickstartDS"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "orbit": {
+  "url": "https://orbit.kiwi/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://orbit.kiwi/",
+  "status": "not_fetched"
+ },
+ "kolibri-public-ui": {
+  "url": "https://public-ui.github.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://public-ui.github.io/",
+  "status": "scanned",
+  "bytes": 31131,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "public-ui/kolibri",
+   "public-ui/template-theme"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "kontur": {
+  "url": "https://guides.kontur.ru/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://guides.kontur.ru/",
+  "status": "scanned",
+  "bytes": 38477,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "basis-design-system": {
+  "url": "https://basis.now.sh/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://basis.vercel.app/",
+  "status": "scanned",
+  "bytes": 39334,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "LatitudeFinancialOSS/basis"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "lexicon": {
+  "url": "https://lexicondesign.io/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://lexicondesign.io/",
+  "status": "not_fetched"
+ },
+ "line-design-system": {
+  "url": "https://designsystem.line.me/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.line.me/",
+  "status": "scanned",
+  "bytes": 883448,
+  "flags": {
+   "docs": false,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "duet": {
+  "url": "https://www.duetds.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.duetds.com/",
+  "status": "scanned",
+  "bytes": 101895,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "rizzo": {
+  "url": "https://rizzo.lonelyplanet.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://rizzo.lonelyplanet.com/",
+  "status": "not_fetched"
+ },
+ "lens": {
+  "url": "https://lens.loom.dev/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://lens.loom.dev/",
+  "status": "scanned",
+  "bytes": 210401,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "loomhq/lens"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@loomhq/lens"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "manual": {
+  "url": "https://www.louderthanten.com/manual/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://manual.louderthanten.com/",
+  "status": "scanned",
+  "bytes": 334150,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "group-paradigm": {
+  "url": "https://design.mail.ru/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.mail.ru/",
+  "status": "scanned",
+  "bytes": 63270,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "mailchimp-content-styleguide": {
+  "url": "https://styleguide.mailchimp.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://styleguide.mailchimp.com/",
+  "status": "scanned",
+  "bytes": 10166,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "mailchimp/content-style-guide"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "mailchimp-pattern-library": {
+  "url": "https://ux.mailchimp.com/",
+  "check_date": "2026-11-14",
+  "http": 503,
+  "final_url": "https://ux.mailchimp.com/",
+  "status": "not_fetched"
+ },
+ "mailchimp-patterns": {
+  "url": "https://ux.mailchimp.com/patterns/",
+  "check_date": "2026-11-14",
+  "http": 503,
+  "final_url": "https://ux.mailchimp.com/patterns/",
+  "status": "not_fetched"
+ },
+ "mantine": {
+  "url": "https://mantine.dev/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://mantine.dev/",
+  "status": "scanned",
+  "bytes": 271829,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "mantinedev/mantine"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@mantine/hooks"
+  ],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "mapbox-base": {
+  "url": "https://www.mapbox.com/base/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.mapbox.com/base/",
+  "status": "not_fetched"
+ },
+ "marvel-styleguide": {
+  "url": "https://marvelapp.com/styleguide/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://marvelapp.com/styleguide/",
+  "status": "scanned",
+  "bytes": 2788,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "materialize-css": {
+  "url": "https://materializecss.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://materializecss.com/",
+  "status": "scanned",
+  "bytes": 25145,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "Dogfalo/materialize"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "swarm-design-system": {
+  "url": "https://meetup.github.io/swarm-design-system/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://meetup.github.io/swarm-design-system/",
+  "status": "not_fetched"
+ },
+ "liquid": {
+  "url": "https://www.emd.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://emd.design/",
+  "status": "scanned",
+  "bytes": 38703,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "cnvs": {
+  "url": "https://mesosphere.github.io/cnvs/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://mesosphere.github.io/cnvs/",
+  "status": "not_fetched"
+ },
+ "fluent": {
+  "url": "https://www.microsoft.com/design/fluent/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://fluent2.microsoft.design/",
+  "status": "scanned",
+  "bytes": 142885,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "cure53/DOMPurify"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "mixpanel-ds": {
+  "url": "https://design.mixpanel.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://brand.mixpanel.com:443/",
+  "status": "scanned",
+  "bytes": 207678,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "mongodb-design-system": {
+  "url": "https://www.mongodb.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.mongodb.design/",
+  "status": "scanned",
+  "bytes": 406243,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "mongodb/leafygreen-ui"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "monzo-tone-of-voice": {
+  "url": "https://monzo.com/tone-of-voice/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://monzo.com/tone-of-voice",
+  "status": "scanned",
+  "bytes": 331138,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "morningstar-design-system": {
+  "url": "https://designsystem.morningstar.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.morningstar.com/",
+  "status": "scanned",
+  "bytes": 35834,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "protocol": {
+  "url": "https://protocol.mozilla.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://protocol.mozilla.org/",
+  "status": "scanned",
+  "bytes": 101861,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "mozilla/protocol"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@mozilla-protocol/core"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "acorn": {
+  "url": "https://acorn.firefox.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://acorn.firefox.com/latest",
+  "status": "scanned",
+  "bytes": 1644,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "digital-design-guide": {
+  "url": "https://design.mutualofomaha.com/digital/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.mutualofomaha.com/digital/",
+  "status": "scanned",
+  "bytes": 154207,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "necolas/normalize.css"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "feelix": {
+  "url": "https://feelix.myob.com/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://feelix.myob.com/",
+  "status": "not_fetched"
+ },
+ "nasa-web-design-system": {
+  "url": "https://github.com/bruffridge/nasawds/",
+  "check_date": "2026-11-14",
+  "http": 400,
+  "final_url": "https://github.com/bruffridge/nasawds/",
+  "status": "not_fetched"
+ },
+ "fuse": {
+  "url": "https://ni.github.io/design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ni.github.io/design-system/",
+  "status": "scanned",
+  "bytes": 31237,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "ni/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "radius": {
+  "url": "https://www.nationbuilder.design/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.nationbuilder.design/",
+  "status": "not_fetched"
+ },
+ "neurodiversity-design-system": {
+  "url": "https://neurodiversity.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://neurodiversity.design/",
+  "status": "scanned",
+  "bytes": 24028,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 500
+ },
+ "new-york-state-design-system": {
+  "url": "http://designsystem.ny.gov/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.ny.gov/",
+  "status": "scanned",
+  "bytes": 24950,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "ITS-HCD/nysds",
+   "ITS-HCD/nysds-fonts"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "row_https://design-system-alpha.digital.govt.nz/": {
+  "url": "https://design-system-alpha.digital.govt.nz/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design-system-alpha.digital.govt.nz/",
+  "status": "scanned",
+  "bytes": 97054,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "GOVTNZ/govtnz-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "new-zealand-ministry-of-education-design-system": {
+  "url": "https://designsystem.education.govt.nz/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.education.govt.nz/",
+  "status": "scanned",
+  "bytes": 29642,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "newskit": {
+  "url": "https://www.newskit.co.uk/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.newskit.co.uk/",
+  "status": "scanned",
+  "bytes": 268493,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "newscorp-ghfb/newskit",
+   "newscorp-ghfb/NewsKit"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "service-manual": {
+  "url": "https://service-manual.nhs.uk/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://service-manual.nhs.uk/",
+  "status": "scanned",
+  "bytes": 14026,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "mesh-design-system": {
+  "url": "https://www.meshdesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.meshdesignsystem.com/",
+  "status": "scanned",
+  "bytes": 181120,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "nib-group/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "nord-design-system": {
+  "url": "https://nordhealth.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://nordhealth.design/",
+  "status": "scanned",
+  "bytes": 117552,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "nordhealth-central/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "tractie": {
+  "url": "https://tractie.ns.nl/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://tractie.ns.nl/",
+  "status": "scanned",
+  "bytes": 100594,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nulogy-design-system": {
+  "url": "https://nulogy.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://nulogy.design/",
+  "status": "scanned",
+  "bytes": 48508,
+  "flags": {
+   "docs": false,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "nulogy/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "opattern": {
+  "url": "https://ux.opower.com/opattern/",
+  "check_date": "2026-11-14",
+  "http": 503,
+  "final_url": "https://ux.opower.com/opattern/",
+  "status": "not_fetched"
+ },
+ "alta-ui": {
+  "url": "https://www.oracle.com/webfolder/ux/middleware/alta/index.html",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.oracle.com/webfolder/ux/middleware/alta/index.html",
+  "status": "not_fetched"
+ },
+ "redwood": {
+  "url": "https://redwood.oracle.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://redwood.oracle.com/",
+  "status": "scanned",
+  "bytes": 49365,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "blueprint": {
+  "url": "https://blueprintjs.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://blueprintjs.com/",
+  "status": "scanned",
+  "bytes": 3414,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "palantir/blueprint"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "graphite-design-system": {
+  "url": "https://graphitedesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://graphitedesignsystem.com/",
+  "status": "scanned",
+  "bytes": 10717,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "paqtcom/graphite-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "studio": {
+  "url": "https://studio.patreon.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://studio.patreon.com/",
+  "status": "not_fetched"
+ },
+ "patternfly": {
+  "url": "https://www.patternfly.org/v4/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.patternfly.org/v4/",
+  "status": "not_fetched"
+ },
+ "bolt-design-system": {
+  "url": "https://boltdesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://boltdesignsystem.com/",
+  "status": "scanned",
+  "bytes": 20442,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [
+   "gitlab:pegadigital/bolt/bolt-ds",
+   "gitlab:pegadigital/bolt/design-system",
+   "gitlab:pegadigital/bolt/pega_bolt_theme/-"
+  ],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "pega-cosmos": {
+  "url": "https://design.pega.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.pega.com/",
+  "status": "scanned",
+  "bytes": 49639,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "gestalt": {
+  "url": "https://pinterest.github.io/gestalt/#/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pinterest.github.io/gestalt/#/",
+  "status": "scanned",
+  "bytes": 502,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "pivotal-ui": {
+  "url": "https://styleguide.pivotal.io/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://styleguide.pivotal.io/",
+  "status": "not_fetched"
+ },
+ "pluralsight-design-system": {
+  "url": "https://design-system.pluralsight.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pando.zeroheight.com/92687036d/p/498dc1-pando-design-system",
+  "status": "scanned",
+  "bytes": 72381,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "pluralsight/pando"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "priceline-priceline-one": {
+  "url": "https://pricelinelabs.github.io/design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pricelinelabs.github.io/design-system/",
+  "status": "scanned",
+  "bytes": 102,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "priceline-priceline-one-2": {
+  "url": "https://priceline.github.io/design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://priceline.github.io/design-system/",
+  "status": "scanned",
+  "bytes": 31058,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "priceline/design-system",
+   "priceline/design-system-sketch"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "pcln-design-system"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "chameleon": {
+  "url": "https://pusher.github.io/chameleon/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pusher.github.io/chameleon/",
+  "status": "scanned",
+  "bytes": 7451,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "pusher/chameleon"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "quicken-loans-spark-design-system": {
+  "url": "https://sparkdesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://sparkdesignsystem.com/",
+  "status": "not_fetched"
+ },
+ "radix-ui": {
+  "url": "https://www.radix-ui.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.radix-ui.com/",
+  "status": "scanned",
+  "bytes": 142211,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "radix-ui/themes"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "rambler": {
+  "url": "https://rambler-digital-solutions.github.io/rambler-ui/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ui-kit.rambler.ru/",
+  "status": "scanned",
+  "bytes": 937,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "ratio": {
+  "url": "https://ui-kit.rambler.ru/#/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ui-kit.rambler.ru/#/",
+  "status": "scanned",
+  "bytes": 937,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "react95": {
+  "url": "https://react95.github.io/React95/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://react95.github.io/React95/",
+  "status": "scanned",
+  "bytes": 4263,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "patternfly-design-system": {
+  "url": "https://www.patternfly.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.patternfly.org/",
+  "status": "scanned",
+  "bytes": 129868,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "patternfly/patternfly"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "cedar": {
+  "url": "https://rei.github.io/rei-cedar-docs/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://rei.github.io/rei-cedar-docs/",
+  "status": "scanned",
+  "bytes": 150094,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@rei/cedar"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "rendition": {
+  "url": "https://balena-io-modules.github.io/rendition/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://balena-io-modules.github.io/rendition/",
+  "status": "scanned",
+  "bytes": 1164,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "reshaped": {
+  "url": "https://reshaped.so/content/docs/getting-started/overview",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://reshaped.so/content/docs/getting-started/overview",
+  "status": "not_fetched"
+ },
+ "royal-canins-design-language": {
+  "url": "https://developer.royalcanin.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://developer.royalcanin.com/",
+  "status": "scanned",
+  "bytes": 31489,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "luna": {
+  "url": "https://luna.sainsburys.co.uk/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://luna.sainsburys.co.uk/",
+  "status": "not_fetched"
+ },
+ "lightning-design-system": {
+  "url": "https://www.lightningdesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.lightningdesignsystem.com/2e1ef8501",
+  "status": "scanned",
+  "bytes": 103042,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "tizen-circularui": {
+  "url": "https://developer.samsung.com/one-ui-watch-tizen/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://developer.samsung.com/one-ui-watch-tizen/principle.html",
+  "status": "scanned",
+  "bytes": 104937,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "fiori": {
+  "url": "https://experience.sap.com/fiori-design-web/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.sap.com/design-system/fiori-design-web",
+  "status": "scanned",
+  "bytes": 32555,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "fiori-fundamentals": {
+  "url": "https://sap.github.io/fundamental/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://sap.github.io/fundamental/",
+  "status": "scanned",
+  "bytes": 30115,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "SAP/fundamental",
+   "SAP/fundamental-styles",
+   "SAP/fundamental-ngx"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "sap-openui": {
+  "url": "https://sdk.openui5.org/controls/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://sdk.openui5.org/controls/",
+  "status": "not_fetched"
+ },
+ "tegel": {
+  "url": "https://tegel.scania.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://tegel.scania.com/",
+  "status": "scanned",
+  "bytes": 66432,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "scania-digital-design-system": {
+  "url": "https://tegel.scania.com/home/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://tegel.scania.com/home",
+  "status": "scanned",
+  "bytes": 80716,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "braid-design-system": {
+  "url": "https://seek-oss.github.io/braid-design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://seek-oss.github.io/braid-design-system/",
+  "status": "scanned",
+  "bytes": 79860,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "seek-oss/braid-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "seek-style-guide": {
+  "url": "https://seek-oss.github.io/seek-style-guide/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://seek-oss.github.io/seek-style-guide/",
+  "status": "scanned",
+  "bytes": 37648,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "seek-oss/seek-style-guide"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "evergreen": {
+  "url": "https://evergreen.segment.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://evergreen.segment.com/",
+  "status": "scanned",
+  "bytes": 77111,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "segmentio/evergreen"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "semantic-ui": {
+  "url": "https://semantic-ui.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://semantic-ui.com/",
+  "status": "scanned",
+  "bytes": 68447,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "Semantic-Org/Semantic-UI"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "semi-design": {
+  "url": "https://semi.design/en-US/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://semi.design/en-US/",
+  "status": "scanned",
+  "bytes": 150061,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "intergalactic": {
+  "url": "https://developer.semrush.com/intergalactic/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://developer.semrush.com/intergalactic/",
+  "status": "scanned",
+  "bytes": 70945,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "semrush/intergalactic"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "servicenow-design-system": {
+  "url": "https://styleguide.servicenow.com/#!/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://styleguide.servicenow.com/#!/",
+  "status": "not_fetched"
+ },
+ "anvil": {
+  "url": "https://anvil.servicetitan.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://anvil.servicetitan.com/docs/getting-started",
+  "status": "scanned",
+  "bytes": 249035,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "pacocoursey/next-themes",
+   "servicetitan/hammer"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "polaris": {
+  "url": "https://polaris.shopify.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://shopify.dev/docs/api/polaris",
+  "status": "scanned",
+  "bytes": 337225,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "siemens-ix": {
+  "url": "https://ix.siemens.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ix.siemens.io/",
+  "status": "scanned",
+  "bytes": 4868,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "singapore-government-design-system": {
+  "url": "https://www.designsystem.tech.gov.sg/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.designsystem.tech.gov.sg/",
+  "status": "scanned",
+  "bytes": 1247480,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "pandaui": {
+  "url": "https://panda.sipgatedesign.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://panda.sipgatedesign.com/",
+  "status": "scanned",
+  "bytes": 16194,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "intelligence-community-design-system": {
+  "url": "https://design.sis.gov.uk/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.sis.gov.uk/",
+  "status": "scanned",
+  "bytes": 1500000,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "necolas/normalize.css"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "sky-toolkit": {
+  "url": "https://www.sky.com/toolkit/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.sky.com/toolkit/",
+  "status": "not_fetched"
+ },
+ "skyscanner-backpack": {
+  "url": "https://skyscanner.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.skyscanner.design/latest",
+  "status": "scanned",
+  "bytes": 2153,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "skyscanner-backpack-2": {
+  "url": "https://backpack.github.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://backpack.github.io/",
+  "status": "scanned",
+  "bytes": 772,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "sparebank-1-designsystem": {
+  "url": "https://design.sparebank1.no/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.sparebank1.no/",
+  "status": "scanned",
+  "bytes": 1500000,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "necolas/normalize.css"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "seeds": {
+  "url": "https://sproutsocial.com/seeds/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://seeds.sproutsocial.com/",
+  "status": "scanned",
+  "bytes": 304654,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "stacks": {
+  "url": "https://stackoverflow.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://stackoverflow.design/",
+  "status": "scanned",
+  "bytes": 33764,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "StackExchange/Stacks"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "starbucks-style-guide": {
+  "url": "https://www.starbucks.com/static/reference/styleguide/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://www.starbucks.com/static/reference/styleguide/",
+  "status": "not_fetched"
+ },
+ "digital-nsw": {
+  "url": "https://www.digital.nsw.gov.au/digital-design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://digital.nsw.gov.au/delivery/digital-service-toolkit/design-system",
+  "status": "scanned",
+  "bytes": 129624,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "digitalnsw/nsw-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "studyportals-styleguide": {
+  "url": "https://styleguide.studyportals.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://styleguide.studyportals.com/",
+  "status": "not_fetched"
+ },
+ "circuitui": {
+  "url": "https://circuit.sumup.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://circuit.sumup.com/",
+  "status": "scanned",
+  "bytes": 4121,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "teambition-clarity-design": {
+  "url": "https://design.teambition.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.teambition.com/",
+  "status": "scanned",
+  "bytes": 19651,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "mistica": {
+  "url": "https://brandfactory.telefonica.com/mistica/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://brandfactory.telefonica.com/d/iSp7b1DkYygv",
+  "status": "scanned",
+  "bytes": 2105,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "thumbprint": {
+  "url": "https://thumbprint.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://thumbprint.design/",
+  "status": "scanned",
+  "bytes": 73340,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "portinari-ui": {
+  "url": "https://po-ui.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://po-ui.io/",
+  "status": "scanned",
+  "bytes": 43708,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "transport-for-west-midlands": {
+  "url": "https://designsystem.tfwm.org.uk/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.tfwm.org.uk/",
+  "status": "scanned",
+  "bytes": 30265,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "wmcadigital/wmn-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nachos": {
+  "url": "https://design.trello.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://atlassian.design/",
+  "status": "scanned",
+  "bytes": 318280,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "paste": {
+  "url": "https://paste.twilio.design/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://paste.twilio.design/",
+  "status": "not_fetched"
+ },
+ "u-s-department-of-veterans-affairs-design-system": {
+  "url": "https://design.va.gov/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.va.gov/",
+  "status": "scanned",
+  "bytes": 78016,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "u-s-web-design-system": {
+  "url": "https://designsystem.digital.gov/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.digital.gov/",
+  "status": "scanned",
+  "bytes": 45106,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "uswds/uswds"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "base-web": {
+  "url": "https://baseweb.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://baseweb.design/",
+  "status": "scanned",
+  "bytes": 5249,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "cms-design-system": {
+  "url": "https://design.cms.gov/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.cms.gov/",
+  "status": "scanned",
+  "bytes": 392782,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "CMSgov/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "uspto-ui-design-library": {
+  "url": "https://uspto.github.io/USPTO-Design-System/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://uspto.github.io/USPTO-Design-System/",
+  "status": "not_fetched"
+ },
+ "astro": {
+  "url": "https://www.astrouxds.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.astrouxds.com/",
+  "status": "scanned",
+  "bytes": 1534,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "usa-jobs-design-system": {
+  "url": "https://usajobs.github.io/design-system/",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://usajobs.github.io/design-system/",
+  "status": "not_fetched"
+ },
+ "ustyle": {
+  "url": "https://ustyle.guide/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ustyle.guide/",
+  "status": "scanned",
+  "bytes": 16291,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "uswitch/ustyle"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "geist": {
+  "url": "https://vercel.com/design/introduction/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://vercel.com/geist/introduction",
+  "status": "scanned",
+  "bytes": 208481,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "vimeo-design-system": {
+  "url": "https://vimeo.github.io/iris/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://vimeo.github.io/iris/",
+  "status": "scanned",
+  "bytes": 594,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "clarity-design-system": {
+  "url": "https://clarity.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://clarity.design/",
+  "status": "scanned",
+  "bytes": 193312,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "volvo": {
+  "url": "https://developer.volvocars.com/design-system/web/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://developer.volvocars.com/design-system/web/",
+  "status": "not_fetched"
+ },
+ "vtex-styleguide": {
+  "url": "https://styleguide.vtex.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://styleguide.vtex.com/",
+  "status": "scanned",
+  "bytes": 422,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "vue-design-system": {
+  "url": "https://vueds.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://vueds.com/",
+  "status": "scanned",
+  "bytes": 31347,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "arielsalminen/vue-design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "washington-post-design-system-wpds": {
+  "url": "https://build.washingtonpost.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://build.washingtonpost.com/",
+  "status": "scanned",
+  "bytes": 232143,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@washingtonpost/wpds-tailwind-theme"
+  ],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "momentum-design-system": {
+  "url": "https://momentum.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://momentum.design/",
+  "status": "scanned",
+  "bytes": 70,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "welcome-ui": {
+  "url": "https://www.welcome-ui.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.welcome-ui.com/",
+  "status": "scanned",
+  "bytes": 195103,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "WTTJ/welcome-ui"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "gel": {
+  "url": "https://gel.westpacgroup.com.au/",
+  "check_date": "2026-11-14",
+  "http": 429,
+  "final_url": "https://gel.westpacgroup.com.au/",
+  "status": "not_fetched"
+ },
+ "ray": {
+  "url": "https://ray.wework.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ray.wework.com/",
+  "status": "scanned",
+  "bytes": 113628,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "necolas/normalize.css",
+   "wework/ray"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@wework/ray-core"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "wise-design-system": {
+  "url": "https://wise.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://wise.design/",
+  "status": "scanned",
+  "bytes": 39063,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "lost-my-name-design-system": {
+  "url": "https://design-system.lostmy.name/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://design-system.lostmy.name/",
+  "status": "not_fetched"
+ },
+ "wonderbly-design-system": {
+  "url": "https://design-system.wonderbly.com/",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://design-system.wonderbly.com/",
+  "status": "not_fetched"
+ },
+ "wanda-design-system": {
+  "url": "https://design.wonderflow.ai/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.wonderflow.ai/",
+  "status": "scanned",
+  "bytes": 28159,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "wonderflow-bv/wanda"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "workday-canvas": {
+  "url": "https://design.workday.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.workday.com/",
+  "status": "scanned",
+  "bytes": 478419,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "yelp-styleguide": {
+  "url": "https://www.yelp.com/styleguide/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.yelp.com/styleguide/",
+  "status": "scanned",
+  "bytes": 196617,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "reactwg/react-18"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "garden": {
+  "url": "https://garden.zendesk.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://garden.zendesk.com/",
+  "status": "scanned",
+  "bytes": 113750,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "designsystemet": {
+  "url": "https://designsystemet.no/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystemet.no/no",
+  "status": "scanned",
+  "bytes": 97682,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "digdir/designsystemet"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "nordhealth": {
+  "url": "https://nordhealth.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://nordhealth.com/",
+  "status": "scanned",
+  "bytes": 33676,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "teamleader-ui": {
+  "url": "https://www.teamleader.eu/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.teamleader.eu/",
+  "status": "scanned",
+  "bytes": 158616,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "monday-vibe": {
+  "url": "https://vibe.monday.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://vibe.monday.com/",
+  "status": "scanned",
+  "bytes": 12962,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "storybookjs/storybook"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "microsoft-fluent-2": {
+  "url": "https://fluent2.microsoft.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://fluent2.microsoft.design/",
+  "status": "scanned",
+  "bytes": 142885,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "cure53/DOMPurify"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "wikimedia-codex": {
+  "url": "https://doc.wikimedia.org/codex/latest/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://doc.wikimedia.org/codex/latest/",
+  "status": "scanned",
+  "bytes": 34231,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "wikimedia/design-codex"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "salesforce-lightning-design-system": {
+  "url": "https://www.lightningdesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.lightningdesignsystem.com/2e1ef8501",
+  "status": "scanned",
+  "bytes": 103042,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "esri-calcite": {
+  "url": "https://developers.arcgis.com/calcite-design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://developers.arcgis.com/calcite-design-system/",
+  "status": "scanned",
+  "bytes": 127064,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@esri/calcite-components"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "rei-cedar": {
+  "url": "https://rei.github.io/rei-cedar-docs/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://rei.github.io/rei-cedar-docs/",
+  "status": "scanned",
+  "bytes": 150094,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@rei/cedar"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "sumup-circuit-ui": {
+  "url": "https://circuit.sumup.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://circuit.sumup.com/",
+  "status": "scanned",
+  "bytes": 4121,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "thumbtack-thumbprint": {
+  "url": "https://thumbprint.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://thumbprint.design/",
+  "status": "scanned",
+  "bytes": 73340,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "ontario-design-system": {
+  "url": "https://designsystem.ontario.ca/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.ontario.ca/",
+  "status": "scanned",
+  "bytes": 20108,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "jetbrains-ring-ui": {
+  "url": "http://www.jetbrains.org/ring-ui/index.html",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.jetbrains.com/opensource/intellij-platform/",
+  "status": "scanned",
+  "bytes": 42786,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "clarity-vmware": {
+  "url": "https://clarity.design/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://clarity.design/",
+  "status": "scanned",
+  "bytes": 193312,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "dropbox-scooter": {
+  "url": "http://dropbox.github.io/scooter/index.html",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "http://dropbox.github.io/scooter/index.html",
+  "status": "scanned",
+  "bytes": 2190,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "dropbox/scooter"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "wunderui": {
+  "url": "https://wunderui.com",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://wunderui.com",
+  "status": "scanned",
+  "bytes": 590652,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "wunder-ui/wunderui"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "arbetsformedlingen-digi-designsystem-se-af": {
+  "url": "https://designsystem.arbetsformedlingen.se/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.arbetsformedlingen.se/",
+  "status": "scanned",
+  "bytes": 1977,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "hedwig-design-system": {
+  "url": "https://github.com/bring/hedwig-design-system",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/bring/hedwig-design-system",
+  "status": "not_fetched"
+ },
+ "aegov-design-system": {
+  "url": "https://designsystem.gov.ae/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.gov.ae/",
+  "status": "scanned",
+  "bytes": 148922,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "TDRA-ae/aegov-dls"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "power-home-remodeling-playbook": {
+  "url": "https://github.com/powerhome/playbook",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/powerhome/playbook",
+  "status": "not_fetched"
+ },
+ "altinn-components": {
+  "url": "https://github.com/Altinn/altinn-components",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/Altinn/altinn-components",
+  "status": "not_fetched"
+ },
+ "brainly-style-guide-2": {
+  "url": "https://github.com/brainly/style-guide",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/brainly/style-guide",
+  "status": "not_fetched"
+ },
+ "pluralsight-design-system-ps-design-system-core": {
+  "url": "https://design-system.pluralsight.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://pando.zeroheight.com/92687036d/p/498dc1-pando-design-system",
+  "status": "scanned",
+  "bytes": 72381,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "pluralsight/pando"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "portinari-ui-portinari-style": {
+  "url": "https://github.com/portinariui/portinari-style",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/portinariui/portinari-style",
+  "status": "not_fetched"
+ },
+ "eos-design-system-eos-ds": {
+  "url": "https://gitlab.com/SUSE-UIUX/eos-ds-npm",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://gitlab.com/SUSE-UIUX/eos-ds-npm",
+  "status": "scanned",
+  "bytes": 58124,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "whatwg/fetch"
+  ],
+  "gitlab_links": [
+   "gitlab:SUSE-UIUX/eos-ds-npm",
+   "gitlab:SUSE-UIUX/eos-ds-npm.git",
+   "gitlab:SUSE-UIUX/eos-ds-npm/-/tree",
+   "gitlab:api/graphql",
+   "gitlab:assets/no_avatar-849f9c04a3a0d0cea2424ae97b27447dc64a7dbfae83c036c45b403392f0e8ba.png",
+   "gitlab:customers/sign_in",
+   "gitlab:namespace666247/project14105386",
+   "gitlab:o/default/-/overview",
+   "gitlab:uploads/-/system/project"
+  ],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "auth0-styleguide-react-components": {
+  "url": "https://styleguide.auth0.com/#/react",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://styleguide.auth0.com/#/react",
+  "status": "not_fetched"
+ },
+ "wedges": {
+  "url": "https://lemonsqueezy.com/wedges/docs",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.lemonsqueezy.com/wedges/docs",
+  "status": "scanned",
+  "bytes": 168347,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "lmsqueezy/wedges",
+   "L-Blondy/tw-colors"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "audi-ui-2": {
+  "url": "https://github.com/audi/audi-ui",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/audi/audi-ui",
+  "status": "not_fetched"
+ },
+ "alfa-feather-arui-feather": {
+  "url": "https://github.com/alfa-laboratory/arui-feather",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/alfa-laboratory/arui-feather",
+  "status": "not_fetched"
+ },
+ "foundation-design-system": {
+  "url": "https://github.com/envato/foundation-design-system",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/envato/foundation-design-system",
+  "status": "not_fetched"
+ },
+ "systeme-de-design-de-l-etat-dsfr": {
+  "url": "https://www.systeme-de-design.gouv.fr/",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.systeme-de-design.gouv.fr/",
+  "status": "not_fetched"
+ },
+ "digital-agency-design-system-dads": {
+  "url": "https://design.digital.go.jp/dads/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.digital.go.jp/dads/",
+  "status": "scanned",
+  "bytes": 38568,
+  "flags": {
+   "docs": false,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "gov-br-design-system": {
+  "url": "https://www.gov.br/ds",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.gov.br/ds",
+  "status": "scanned",
+  "bytes": 45077,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "poncho": {
+  "url": "http://argob.github.io/poncho/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://argob.github.io/poncho/",
+  "status": "scanned",
+  "bytes": 17293,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [
+   "argob/poncho"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "ar-poncho"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nl-design-system": {
+  "url": "https://nldesignsystem.nl",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://nldesignsystem.nl",
+  "status": "scanned",
+  "bytes": 346564,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "nl-design-system/utrecht",
+   "nl-design-system/denhaag",
+   "nl-design-system/amsterdam",
+   "nl-design-system/rotterdam",
+   "nl-design-system/tilburg",
+   "nl-design-system/rvo",
+   "nl-design-system/lux",
+   "nl-design-system/rijkshuisstijl-community"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "rijkshuisstijl-central-government-visual-identity": {
+  "url": "https://www.rijkshuisstijl.nl",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.rijkshuisstijl.nl/login.aspx?ReturnUrl=%2f",
+  "status": "scanned",
+  "bytes": 16081,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "styleguide-der-bundesregierung": {
+  "url": "https://styleguide.bundesregierung.de",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://styleguide.bundesregierung.gov.de/sg-de",
+  "status": "scanned",
+  "bytes": 47423,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "kern-ux-designsystem": {
+  "url": "https://katalog.kern-ux.de/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://katalog.kern-ux.de/",
+  "status": "scanned",
+  "bytes": 34769,
+  "flags": {
+   "docs": false,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "designsystem-der-berliner-verwaltung": {
+  "url": "https://support.berlin.de/designsystem/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://support.berlin.de/designsystem/",
+  "status": "scanned",
+  "bytes": 45139,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "agora-design-system": {
+  "url": "https://digital.gov.pt/en/recursos",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://digital.gov.pt/en/recursos",
+  "status": "scanned",
+  "bytes": 205818,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "government-of-ireland-design-system": {
+  "url": "https://ds.blocks.gov.ie",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ds.services.gov.ie/",
+  "status": "scanned",
+  "bytes": 66272,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "suomi-fi-design-system": {
+  "url": "https://vrk-kpa.github.io/suomifi-design-system/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://vrk-kpa.github.io/suomifi-design-system/",
+  "status": "scanned",
+  "bytes": 29446,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "vrk-kpa/suomifi-ui-components"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "gov-gr-design-system": {
+  "url": "https://guide.services.gov.gr/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://guide.services.gov.gr/",
+  "status": "scanned",
+  "bytes": 300065,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "gov-cz-design-system": {
+  "url": "https://designsystem.gov.cz/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.gov.cz/",
+  "status": "scanned",
+  "bytes": 87521,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "scottish-government-design-system": {
+  "url": "https://designsystem.gov.scot/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.gov.scot/",
+  "status": "scanned",
+  "bytes": 24615,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "scottish-government-design-system/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "@scottish-government/design-system"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "australian-government-design-system": {
+  "url": "https://designsystem.gov.au",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://designsystem.gov.au",
+  "status": "not_fetched"
+ },
+ "mayflower": {
+  "url": "https://mayflower.digital.mass.gov",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://mayflower.digital.mass.gov",
+  "status": "not_fetched"
+ },
+ "united-states-city-of-chicago-chicago-design-system": {
+  "url": "https://chicagodesignsystem.org",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://chicagodesignsystem.org",
+  "status": "scanned",
+  "bytes": 294869,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "guia-de-estilos-y-plantillas": {
+  "url": "https://modernizacionmunicba.github.io/guia-estilos-y-web/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://modernizacionmunicba.github.io/guia-estilos-y-web/",
+  "status": "scanned",
+  "bytes": 5059,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "utrecht-design-system-wip": {
+  "url": "https://nl-design-system.github.io/utrecht/storybook/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://nl-design-system.github.io/utrecht/storybook/",
+  "status": "scanned",
+  "bytes": 4893,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "diia-javni-ui-sistem-nije-potvren": {
+  "url": "",
+  "check_date": "2026-11-14",
+  "status": "no_url"
+ },
+ "undp-design-system": {
+  "url": "https://design.undp.org",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.undp.org",
+  "status": "scanned",
+  "bytes": 7321,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "unicef-design-system": {
+  "url": "https://github.com/unicef/design-system",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/unicef/design-system",
+  "status": "not_fetched"
+ },
+ "wfp-design-system": {
+  "url": "https://designsystem.wfp.org",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.wfp.org/docs",
+  "status": "scanned",
+  "bytes": 196470,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "who-data-design-language": {
+  "url": "https://data.who.int/about/datadot/data-design-language",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://data.who.int/about/datadot/data-design-language",
+  "status": "scanned",
+  "bytes": 66082,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "the-loop-design-system": {
+  "url": "https://theloop.worldbank.org",
+  "check_date": "2026-11-14",
+  "http": 0,
+  "final_url": "https://theloop.worldbank.org",
+  "status": "not_fetched"
+ },
+ "europa-component-library-ecl": {
+  "url": "https://ec.europa.eu/component-library",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://ec.europa.eu/component-library/",
+  "status": "scanned",
+  "bytes": 40062,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "hse-design-system-service-manual": {
+  "url": "https://service-manual.hse.ie/design-system/components",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://service-manual.hse.ie/design-system/components",
+  "status": "scanned",
+  "bytes": 30067,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "gov-cy-unified-design-system": {
+  "url": "https://gov-cy.github.io/govcy-design-system-docs/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://gov-cy.github.io/govcy-design-system-docs/",
+  "status": "scanned",
+  "bytes": 17564,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "gov-cy/govcy-design-system",
+   "gov-cy/govcy-design-system-docs"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "un-web-guidelines-brand-i-stil-nije-komponentni-sistem": {
+  "url": "https://www.un.org/webguidelines",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.un.org/en/webguidelines/",
+  "status": "scanned",
+  "bytes": 22208,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nhs-uk-frontend-react-components": {
+  "url": "https://service-manual.nhs.uk/design-system",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://service-manual.nhs.uk/design-system",
+  "status": "scanned",
+  "bytes": 13664,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "ons-design-system": {
+  "url": "https://service-manual.ons.gov.uk/design-system",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://service-manual.ons.gov.uk/design-system",
+  "status": "scanned",
+  "bytes": 45508,
+  "flags": {
+   "docs": false,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "ONSdigital/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "b-c-design-system-react-components": {
+  "url": "https://www2.gov.bc.ca/gov/content/digital/design-system",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www2.gov.bc.ca/gov/content/digital/design-system",
+  "status": "scanned",
+  "bytes": 173327,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "bcgov/design-system"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "city-of-chicago-chicago-design-system": {
+  "url": "https://design.chicago.gov/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.chicago.gov/",
+  "status": "scanned",
+  "bytes": 12940,
+  "flags": {
+   "docs": false,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "Chicago/design-cds-bootstrap"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "cod-design-system": {
+  "url": "https://github.com/CityOfDetroit/COD-Design-System",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/CityOfDetroit/COD-Design-System",
+  "status": "not_fetched"
+ },
+ "design-system-amsterdam": {
+  "url": "https://designsystem.amsterdam",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.amsterdam",
+  "status": "scanned",
+  "bytes": 3906,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "city-of-toronto-web-design-system": {
+  "url": "https://toronto.atlassian.net/wiki/spaces/CTWDS",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://toronto.atlassian.net/wiki/spaces/CTWDS",
+  "status": "scanned",
+  "bytes": 952819,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "web-pattern-library": {
+  "url": "https://www.oxfordshire.gov.uk/council/about-website/web-pattern-library",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.oxfordshire.gov.uk/council/about-website/web-pattern-library",
+  "status": "scanned",
+  "bytes": 63451,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "queensland-design-system": {
+  "url": "https://designsystem.qld.gov.au/components",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://designsystem.qld.gov.au/components",
+  "status": "not_fetched"
+ },
+ "hungarian-gov-design-system-web-components-dev": {
+  "url": "https://services.gov.hu/design-system-dev/webcomponents",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://services.gov.hu/design-system-dev/webcomponents",
+  "status": "scanned",
+  "bytes": 331459,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [
+   "dap-design-system"
+  ],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "st-paul-confluence-design-system-tokens": {
+  "url": "https://www.stpaul.gov/departments/technology-communications/confluence-design-system/design-tokens",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.stpaul.gov/departments/technology-communications/confluence-design-system/design-tokens",
+  "status": "scanned",
+  "bytes": 146404,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "red-cross-design-system": {
+  "url": "https://design.redcross.org.uk/design-system",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://design.redcross.org.uk/design-system",
+  "status": "not_fetched"
+ },
+ "aon-design-system": {
+  "url": "https://designsystem.aon.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.aon.com/",
+  "status": "scanned",
+  "bytes": 34261,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nedbank-design-system": {
+  "url": "https://design.nedbank.co.za/design-system/components.html",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.nedbank.co.za/design-system/components.html",
+  "status": "scanned",
+  "bytes": 151902,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "california-web-design-system": {
+  "url": "https://designsystem.webstandards.ca.gov/components/index.html",
+  "check_date": "2026-11-14",
+  "http": 404,
+  "final_url": "https://designsystem.webstandards.ca.gov/components/index.html",
+  "status": "not_fetched"
+ },
+ "ucla-brand-design-system": {
+  "url": "https://designsystem.brand.ucla.edu/build/v2.0.0-beta.2/index.html",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.brand.ucla.edu/build/v2.0.0-beta.2/index.html",
+  "status": "scanned",
+  "bytes": 50265,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "dataviz-styleguide-unhcr": {
+  "url": "https://npmjs.com/package/dataviz-styleguide",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://npmjs.com/package/dataviz-styleguide",
+  "status": "not_fetched"
+ },
+ "ilo-design-system-ilo-org-designsystem": {
+  "url": "https://www.ilo.org/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.ilo.org/",
+  "status": "scanned",
+  "bytes": 88522,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "undataforum-tokens-undataforum-tokens": {
+  "url": "https://www.npmjs.com/package/@undataforum/tokens",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.npmjs.com/package/@undataforum/tokens",
+  "status": "not_fetched"
+ },
+ "b-c-web-components-bcgov-design-system-web-components": {
+  "url": "https://github.com/bcgov/design-system-web-components",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/bcgov/design-system-web-components",
+  "status": "not_fetched"
+ },
+ "nyc-design-system": {
+  "url": "https://designsystem.nyc.gov",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.nyc.gov:443/index.html",
+  "status": "scanned",
+  "bytes": 27214,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nys-design-system-nysds-components": {
+  "url": "https://designsystem.ny.gov",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.ny.gov",
+  "status": "scanned",
+  "bytes": 24950,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "ITS-HCD/nysds",
+   "ITS-HCD/nysds-fonts"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "sistema-de-diseno-zaragoza-componentes": {
+  "url": "https://zaragoza.es/sede/portal/sistema-diseno/v1/componentes/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://zaragoza.es/sede/portal/sistema-diseno/v1/componentes/",
+  "status": "scanned",
+  "bytes": 70700,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "basel-stadt-design-system": {
+  "url": "https://www.bs.ch/fd/itbs/designsystem",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.bs.ch/fd/itbs/designsystem",
+  "status": "scanned",
+  "bytes": 99816,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "nhs-uk-frontend-nhsuk-frontend": {
+  "url": "https://service-manual.nhs.uk/design-system",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://service-manual.nhs.uk/design-system",
+  "status": "scanned",
+  "bytes": 13664,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "eufemia": {
+  "url": "https://eufemia.dnb.no/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://eufemia.dnb.no/",
+  "status": "scanned",
+  "bytes": 303320,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "dnbexperience/eufemia"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "green-design-system": {
+  "url": "https://seb.io/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://seb.io/",
+  "status": "scanned",
+  "bytes": 9901,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "salt-design-system": {
+  "url": "https://www.saltdesignsystem.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.saltdesignsystem.com/salt/index",
+  "status": "scanned",
+  "bytes": 268432,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [
+   "jpmorganchase/salt-ds"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "swedbank-pay-design-guide": {
+  "url": "https://design.swedbankpay.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.swedbankpay.com/",
+  "status": "scanned",
+  "bytes": 10745,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "bank-of-canada-design-system": {
+  "url": "https://design.bankofcanada.ca/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.bankofcanada.ca/",
+  "status": "scanned",
+  "bytes": 42566,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "taiga-ui": {
+  "url": "https://taiga-ui.dev/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://taiga-ui.dev/",
+  "status": "scanned",
+  "bytes": 47990,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "plasma": {
+  "url": "https://plasma.sberdevices.ru/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://plasma.sberdevices.ru/",
+  "status": "scanned",
+  "bytes": 134216,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "core-components": {
+  "url": "https://core-ds.github.io/core-components/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://core-ds.github.io/core-components/",
+  "status": "scanned",
+  "bytes": 172,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "vienna-ui": {
+  "url": "https://github.com/Raiffeisen-DGTL/ViennaUI",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/Raiffeisen-DGTL/ViennaUI",
+  "status": "not_fetched"
+ },
+ "admiral-design-system": {
+  "url": "https://admiralds.github.io/react-ui/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://admiralds.github.io/react-ui/",
+  "status": "scanned",
+  "bytes": 3839,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "revolut-ui-kit": {
+  "url": "https://www.npmjs.com/package/@revolut/ui-kit",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.npmjs.com/package/@revolut/ui-kit",
+  "status": "not_fetched"
+ },
+ "sapphire-design-system": {
+  "url": "https://www.npmjs.com/package/@danske/sapphire-react",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.npmjs.com/package/@danske/sapphire-react",
+  "status": "not_fetched"
+ },
+ "galatea": {
+  "url": "https://galatea.bancsabadell.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://galatea.bancsabadell.com/",
+  "status": "scanned",
+  "bytes": 129384,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "visa-product-design-system": {
+  "url": "https://design.visa.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.visa.com/",
+  "status": "scanned",
+  "bytes": 1499960,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": true,
+  "llms_http": 200
+ },
+ "coinbase-design-system": {
+  "url": "https://cds.coinbase.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://cds.coinbase.com/",
+  "status": "scanned",
+  "bytes": 311928,
+  "flags": {
+   "docs": true,
+   "figma": false,
+   "storybook": true,
+   "changelog": true,
+   "design_tokens": false,
+   "dark_mode": true,
+   "accessibility": false,
+   "ai": true
+  },
+  "github_links": [
+   "coinbase/cds"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 200
+ },
+ "porsche-design-system": {
+  "url": "https://designsystem.porsche.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.porsche.com/v4/",
+  "status": "scanned",
+  "bytes": 673514,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": true
+  },
+  "github_links": [
+   "porsche-design-system/porsche-design-system",
+   "dequelabs/axe-core"
+  ],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 403
+ },
+ "skoda-flow": {
+  "url": "https://www.npmjs.com/package/@skodaflow/web-library",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.npmjs.com/package/@skodaflow/web-library",
+  "status": "not_fetched"
+ },
+ "seat-cupra-ui-kit": {
+  "url": "https://www.npmjs.com/package/@cupra/ui-kit",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://www.npmjs.com/package/@cupra/ui-kit",
+  "status": "not_fetched"
+ },
+ "volvo-experience-system": {
+  "url": "https://www.volvogroup.com/experiencesystem/en/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://www.volvogroup.com/experiencesystem/en/",
+  "status": "scanned",
+  "bytes": 17734,
+  "flags": {
+   "docs": false,
+   "figma": false,
+   "storybook": false,
+   "changelog": false,
+   "design_tokens": false,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "lakefront": {
+  "url": "https://github.com/ToyotaResearchInstitute/lakefront",
+  "check_date": "2026-11-14",
+  "http": 403,
+  "final_url": "https://github.com/ToyotaResearchInstitute/lakefront",
+  "status": "not_fetched"
+ },
+ "michelin-design-system": {
+  "url": "https://designsystem.michelin.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://designsystem.michelin.com/",
+  "status": "scanned",
+  "bytes": 1499388,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": false,
+   "changelog": true,
+   "design_tokens": true,
+   "dark_mode": true,
+   "accessibility": true,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ },
+ "renault-design-system": {
+  "url": "https://design.renault.com/",
+  "check_date": "2026-11-14",
+  "http": 200,
+  "final_url": "https://design.renault.com/",
+  "status": "scanned",
+  "bytes": 48363,
+  "flags": {
+   "docs": true,
+   "figma": true,
+   "storybook": true,
+   "changelog": false,
+   "design_tokens": true,
+   "dark_mode": false,
+   "accessibility": false,
+   "ai": false
+  },
+  "github_links": [],
+  "gitlab_links": [],
+  "npm_mentions": [],
+  "llms_txt": false,
+  "llms_http": 404
+ }
+}

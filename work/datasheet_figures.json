@@ -1,0 +1,38 @@
+{
+ "rows": 345,
+ "core": 145,
+ "columns": 87,
+ "scope": {
+  "original_323": 307,
+  "out_of_scope": 16,
+  "banking_extension": 15,
+  "automotive_extension": 7
+ },
+ "batch": {
+  "original": 323,
+  "banking_extension": 15,
+  "automotive_extension": 7
+ },
+ "changelog_yes": 90,
+ "license_conflict_yes": 7,
+ "npm_reviewed": 145,
+ "npm_wrong": 8,
+ "release_reliable_yes": 93,
+ "release_stale": 39,
+ "component_manual": 53,
+ "component_low_confidence": 29,
+ "component_invalid": 14,
+ "category_unknown": 49,
+ "category_name_match": 3,
+ "median_gap_core_reliable": 8.8,
+ "median_components_core_manual": 42,
+ "n_gap_core_reliable": 87,
+ "n_components_core_manual": 49,
+ "eligible_component_count": 37,
+ "median_components_eligible": 45,
+ "eligible_release_cadence": 78,
+ "median_gap_eligible": 8.6,
+ "duplicates": 15,
+ "structural_checks": 47,
+ "structural_failed": 0
+}
