@@ -1,0 +1,235 @@
+{
+ "seed": 20261115,
+ "bootstrap_resamples": 10000,
+ "cadence": {
+  "n": 78,
+  "median": 8.600000000000001,
+  "ci95": [
+   7.05,
+   11.9
+  ],
+  "q25": 4.925000000000001,
+  "q75": 14.075,
+  "min": 0.3,
+  "max": 62.9,
+  "skew": 1.9879438906161122
+ },
+ "case_studies": {
+  "gov-uk-design-system": {
+   "gap": 24.5,
+   "n_releases": 21,
+   "pct_rank_share_slower": 0.1282051282051282,
+   "slower_count": 10
+  },
+  "carbon-design-system": {
+   "gap": 13.8,
+   "n_releases": 63,
+   "pct_rank_share_slower": 0.2948717948717949,
+   "slower_count": 23
+  }
+ },
+ "sensitivity": [
+  {
+   "threshold": 5,
+   "n": 83,
+   "median": 8.9,
+   "ci95_lo": 7.1,
+   "ci95_hi": 12.9
+  },
+  {
+   "threshold": 10,
+   "n": 78,
+   "median": 8.600000000000001,
+   "ci95_lo": 7.0,
+   "ci95_hi": 11.9
+  },
+  {
+   "threshold": 20,
+   "n": 66,
+   "median": 7.6,
+   "ci95_lo": 6.3,
+   "ci95_hi": 9.252499999999964
+  }
+ ],
+ "automation": [
+  {
+   "threshold": 5,
+   "n_signal": 68,
+   "n_no_signal": 15,
+   "median_signal": 8.600000000000001,
+   "median_no_signal": 13.1,
+   "p": 0.22056959018977607
+  },
+  {
+   "threshold": 10,
+   "n_signal": 66,
+   "n_no_signal": 12,
+   "median_signal": 8.3,
+   "median_no_signal": 11.0,
+   "p": 0.2418459380286938
+  },
+  {
+   "threshold": 20,
+   "n_signal": 59,
+   "n_no_signal": 7,
+   "median_signal": 7.9,
+   "median_no_signal": 7.0,
+   "p": 0.770596967909739
+  }
+ ],
+ "spearman_comp_gap": {
+  "rho": -0.33308681790193884,
+  "p": 0.07745633508076859,
+  "n": 29,
+  "ci95": [
+   -0.6681635901511942,
+   0.05549386426620761
+  ]
+ },
+ "components": {
+  "n": 37,
+  "median": 45.0,
+  "ci95": [
+   37.0,
+   51.0
+  ],
+  "q25": 32.0,
+  "q75": 57.0
+ },
+ "kruskal_cadence": {
+  "p": 0.43508120993177213,
+  "groups": {
+   "javni sektor": {
+    "n": 17,
+    "median": 10.1
+   },
+   "kompanija": {
+    "n": 48,
+    "median": 8.600000000000001
+   },
+   "ostalo": {
+    "n": 13,
+    "median": 6.7
+   }
+  }
+ },
+ "fisher_licence": {
+  "p": 0.7603368075861762,
+  "table": {
+   "false": {
+    "javni sektor": 29,
+    "kompanija": 96
+   },
+   "true": {
+    "javni sektor": 28,
+    "kompanija": 81
+   }
+  }
+ },
+ "docs_core": {
+  "docs_changelog": {
+   "yes": 87,
+   "no": 40,
+   "not_checked": 18,
+   "n": 145
+  },
+  "docs_storybook": {
+   "yes": 71,
+   "no": 0,
+   "not_checked": 74,
+   "n": 145
+  },
+  "docs_component_docs": {
+   "yes": 65,
+   "no": 0,
+   "not_checked": 80,
+   "n": 145
+  },
+  "docs_accessibility": {
+   "yes": 50,
+   "no": 0,
+   "not_checked": 95,
+   "n": 145
+  },
+  "docs_figma_link": {
+   "yes": 11,
+   "no": 0,
+   "not_checked": 134,
+   "n": 145
+  }
+ },
+ "docs_vs_cadence": [
+  {
+   "signal": "docs_changelog",
+   "n_yes": 61,
+   "n_no": 17,
+   "median_yes": 8.4,
+   "median_no": 8.9,
+   "p": 0.7483860939901962,
+   "p_holm": 0.7483860939901962
+  }
+ ],
+ "downloads": {
+  "n": 143,
+  "median": 8098.0,
+  "q25": 1848.0,
+  "q75": 70513.0,
+  "skew": 6.706933098732427
+ },
+ "spearman_downloads_gap": {
+  "rho": 0.1622011308306523,
+  "p": 0.1559550154358634,
+  "n": 78
+ },
+ "first_publish_years": {
+  "2013": 1,
+  "2014": 1,
+  "2015": 7,
+  "2016": 7,
+  "2017": 11,
+  "2018": 14,
+  "2019": 28,
+  "2020": 12,
+  "2021": 15,
+  "2022": 15,
+  "2023": 14,
+  "2024": 10,
+  "2025": 5,
+  "2026": 3
+ },
+ "release_status": {
+  "active": {
+   "javni sektor": 25,
+   "kompanija": 59,
+   "ostalo": 18
+  },
+  "stale": {
+   "javni sektor": 0,
+   "kompanija": 23,
+   "ostalo": 15
+  },
+  "unknown": {
+   "javni sektor": 34,
+   "kompanija": 108,
+   "ostalo": 47
+  }
+ },
+ "reachability_by_tier": {
+  "blocked_or_error": {
+   "catalog": 47,
+   "core": 23
+  },
+  "dead_confirmed": {
+   "catalog": 7,
+   "core": 1
+  },
+  "not_checked": {
+   "catalog": 1,
+   "core": 0
+  },
+  "reachable": {
+   "catalog": 145,
+   "core": 121
+  }
+ }
+}
