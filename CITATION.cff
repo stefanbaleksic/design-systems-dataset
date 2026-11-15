@@ -20,4 +20,11 @@ keywords:
   - "npm"
   - "front-end engineering"
 license: CC-BY-4.0
-# doi: ""   # TODO author: add the Zenodo DOI after the first publication
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24248035
+    description: Zenodo version record for v33 (cite this)
+  - type: doi
+    value: 10.34740/kaggle/dsv/22219838
+    description: Kaggle dataset page (mirror of the same v33 files)
+repository-code: "https://github.com/stefanbaleksic/design-systems-dataset"

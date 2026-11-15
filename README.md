@@ -24,4 +24,7 @@ A catalogue of publicly documented design systems with verifiable metadata: sour
 ## Citation and licence
 
 See [`CITATION.cff`](CITATION.cff). Data: CC BY 4.0. Scripts: MIT. See [`LICENSE.md`](LICENSE.md).
+
+Cite the v33 version record: https://doi.org/10.5281/zenodo.24248035
+Kaggle mirror of the same files: https://doi.org/10.34740/kaggle/dsv/22219838
 The dataset holds facts and metadata only; the licence of each listed system is given in the `license` column and does not extend to this dataset.
