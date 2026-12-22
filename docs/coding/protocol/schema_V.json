@@ -1,0 +1,242 @@
+{
+ "type": "object",
+ "properties": {
+  "unit_id": {
+   "type": "string"
+  },
+  "V1": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "javni_sektor",
+      "javni_sektor_lokalni",
+      "medjunarodna_organizacija",
+      "obrazovanje",
+      "kompanija",
+      "neprofitna",
+      "projekat_otvorenog_koda",
+      "nepoznato",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V2": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V3": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V4": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V5": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V6": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V7": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V8": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V9": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "V10": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "napomena": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "unit_id",
+  "V1",
+  "V2",
+  "V3",
+  "V4",
+  "V5",
+  "V6",
+  "V7",
+  "V8",
+  "V9",
+  "V10",
+  "napomena"
+ ],
+ "additionalProperties": false
+}

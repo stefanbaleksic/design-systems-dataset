@@ -1,0 +1,56 @@
+unit_id,slug,organisation,design_system,url
+V-01-welcome_ui,welcome-ui,Welcome to the Jungle,Welcome UI,https://www.welcome-ui.com/
+V-02-stacks,stacks,Stack Overflow,Stacks,https://stackoverflow.design/
+V-03-new_zealand_government_design_system,new-zealand-government-design-system,New Zealand Government,New Zealand Government Design System (Alpha),https://design-system-alpha.digital.govt.nz/
+V-04-yelp_styleguide,yelp-styleguide,Yelp,Yelp Styleguide,https://www.yelp.com/styleguide/
+V-05-washington_post_design_system_wpds,washington-post-design-system-wpds,Washington Post,Washington Post Design System (WPDS),https://build.washingtonpost.com/
+V-06-nl_design_system,nl-design-system,Netherlands – Rijksoverheid,NL Design System,https://nldesignsystem.nl
+V-07-arc,arc,BT,Arc,https://arc.bt.com/
+V-08-un_web_guidelines,un-web-guidelines,United Nations – UN web standards,UN Web Guidelines (brand and style; not a component system),https://www.un.org/webguidelines
+V-09-aegov_design_system,aegov-design-system,UAE Government,aeGov Design System,https://designsystem.gov.ae/
+V-10-design_system_amsterdam,design-system-amsterdam,City of Amsterdam,Design System Amsterdam,https://designsystem.amsterdam
+V-11-nordhealth,nordhealth,Nordhealth,Nordhealth,https://nordhealth.com/
+V-12-nachos,nachos,Trello,Nachos,https://design.trello.com/
+V-13-mozaic_design_system,mozaic-design-system,Adeo,Mozaic Design System,https://mozaic.adeo.cloud/
+V-14-ui,ui,Brightcore,UI,https://ui.britecore.com/
+V-15-dropbox_scooter,dropbox-scooter,Dropbox,Dropbox Scooter,http://dropbox.github.io/scooter/index.html
+V-16-who_data_design_language,who-data-design-language,World Health Organization,WHO Data Design Language,https://data.who.int/about/datadot/data-design-language
+V-17-uai_design_system,uai-design-system,BLiP,UAI Design System,https://design.blip.ai/uai-design-system/
+V-18-wordpress_com_design_handbook,wordpress-com-design-handbook,Automattic,Wordpress.com design handbook,https://dotcombrand.wordpress.com/
+V-19-swedbank_pay_design_guide,swedbank-pay-design-guide,Swedbank Pay,Swedbank Pay Design Guide,https://design.swedbankpay.com/
+V-20-fluent,fluent,Microsoft,Fluent,https://www.microsoft.com/design/fluent/
+V-21-bank_of_canada_design_system,bank-of-canada-design-system,Bank of Canada,Bank of Canada Design System,https://design.bankofcanada.ca/
+V-22-material_2,material-2,Google,Material 2,https://material.io/guidelines/#introduction-goals/
+V-23-evergreen,evergreen,Segment,Evergreen,https://evergreen.segment.com/
+V-24-gov_cy_unified_design_system,gov-cy-unified-design-system,Cyprus – gov.cy,gov.cy Unified Design System,https://gov-cy.github.io/govcy-design-system-docs/
+V-25-monzo_tone_of_voice,monzo-tone-of-voice,Monzo,Monzo Tone of Voice,https://monzo.com/tone-of-voice/
+V-26-druids,druids,Datadog,Druids,https://druids.datadoghq.com/
+V-27-pajamas_design_system,pajamas-design-system,GitLab,Pajamas Design System,https://design.gitlab.com/
+V-28-eos_design_system_eos_ds,eos-design-system-eos-ds,SUSE,EOS Design System (eos-ds),https://gitlab.com/SUSE-UIUX/eos-ds-npm
+V-29-circuitui,circuitui,Sumup,CircuitUI,https://circuit.sumup.com/
+V-30-city_of_toronto_web_design_system,city-of-toronto-web-design-system,City of Toronto,City of Toronto Web Design System,https://toronto.atlassian.net/wiki/spaces/CTWDS
+V-31-kontur,kontur,Kontur,Kontur,https://guides.kontur.ru/
+V-32-uniform,uniform,Hudl,Uniform,https://uniform.hudl.com/
+V-33-michelin_design_system,michelin-design-system,Michelin,Michelin Design System,https://designsystem.michelin.com/
+V-34-poncho,poncho,Argentina – Gobierno Nacional,Poncho,http://argob.github.io/poncho/
+V-35-human_interface_guidelines,human-interface-guidelines,Apple,Human Interface Guidelines,https://developer.apple.com/design/human-interface-guidelines/
+V-36-eufemia,eufemia,DNB,Eufemia,https://eufemia.dnb.no/
+V-37-mistica,mistica,Telefónica,Mística,https://brandfactory.telefonica.com/mistica/
+V-38-pie,pie,Just Eat Takeaway,PIE,https://pie.design/
+V-39-ray,ray,WeWork,Ray,https://ray.wework.com/
+V-40-mailchimp_content_styleguide,mailchimp-content-styleguide,MailChimp,Mailchimp Content Styleguide,https://styleguide.mailchimp.com/
+V-41-pluralsight_design_system,pluralsight-design-system,Pluralsight,Pluralsight Design System,https://design-system.pluralsight.com/
+V-42-tizen_circularui,tizen-circularui,Samsung,Tizen CircularUI,https://developer.samsung.com/one-ui-watch-tizen/
+V-43-digital_nsw,digital-nsw,State of New South Wales,Digital NSW,https://www.digital.nsw.gov.au/digital-design-system/
+V-44-designsystemet,designsystemet,Digdir (Norway),Designsystemet,https://designsystemet.no/
+V-45-geist,geist,Vercel,Geist,https://vercel.com/design/introduction/
+V-46-portinari_ui,portinari-ui,TOTVS,Portinari UI,https://po-ui.io/
+V-47-priceline_priceline_one,priceline-priceline-one,Priceline,Priceline One,https://pricelinelabs.github.io/design-system/
+V-48-seek_style_guide,seek-style-guide,Seek,Seek Style Guide,https://seek-oss.github.io/seek-style-guide/
+V-49-skyscanner_backpack_2,skyscanner-backpack-2,Skyscanner,Backpack,https://backpack.github.io/
+V-50-photon_design_system,photon-design-system,Firefox,Photon Design System,https://design.firefox.com/photon/
+V-51-brainly_style_guide,brainly-style-guide,Brainly,Brainly Style Guide,https://styleguide.brainly.com/
+V-52-u_s_web_design_system,u-s-web-design-system,U.S. Government,U.S. Web Design System,https://designsystem.digital.gov/
+V-53-scottish_government_design_system,scottish-government-design-system,Scotland – Scottish Government,Scottish Government Design System,https://designsystem.gov.scot/
+V-54-heroki_design,heroki-design,Heroku,Heroki Design,https://design.herokai.com/
+V-55-ant_design,ant-design,Ant Financial,Ant Design,https://ant.design/

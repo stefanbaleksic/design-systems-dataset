@@ -1,0 +1,56 @@
+unit_id,tip,sistem,funkcija,komponenta
+V-01-welcome_ui,V,welcome-ui,ostalo,Welcome UI
+V-02-stacks,V,stacks,ostalo,Stacks
+V-03-new_zealand_government_design_system,V,new-zealand-government-design-system,javni sektor,New Zealand Government Design System (Alpha)
+V-04-yelp_styleguide,V,yelp-styleguide,kompanija,Yelp Styleguide
+V-05-washington_post_design_system_wpds,V,washington-post-design-system-wpds,kompanija,Washington Post Design System (WPDS)
+V-06-nl_design_system,V,nl-design-system,javni sektor,NL Design System
+V-07-arc,V,arc,kompanija,Arc
+V-08-un_web_guidelines,V,un-web-guidelines,ostalo,UN Web Guidelines (brand and style; not a component system)
+V-09-aegov_design_system,V,aegov-design-system,javni sektor,aeGov Design System
+V-10-design_system_amsterdam,V,design-system-amsterdam,javni sektor,Design System Amsterdam
+V-11-nordhealth,V,nordhealth,ostalo,Nordhealth
+V-12-nachos,V,nachos,kompanija,Nachos
+V-13-mozaic_design_system,V,mozaic-design-system,kompanija,Mozaic Design System
+V-14-ui,V,ui,ostalo,UI
+V-15-dropbox_scooter,V,dropbox-scooter,kompanija,Dropbox Scooter
+V-16-who_data_design_language,V,who-data-design-language,ostalo,WHO Data Design Language
+V-17-uai_design_system,V,uai-design-system,ostalo,UAI Design System
+V-18-wordpress_com_design_handbook,V,wordpress-com-design-handbook,izvan opsega,Wordpress.com design handbook
+V-19-swedbank_pay_design_guide,V,swedbank-pay-design-guide,kompanija,Swedbank Pay Design Guide
+V-20-fluent,V,fluent,izvan opsega,Fluent
+V-21-bank_of_canada_design_system,V,bank-of-canada-design-system,javni sektor,Bank of Canada Design System
+V-22-material_2,V,material-2,izvan opsega,Material 2
+V-23-evergreen,V,evergreen,ostalo,Evergreen
+V-24-gov_cy_unified_design_system,V,gov-cy-unified-design-system,javni sektor,gov.cy Unified Design System
+V-25-monzo_tone_of_voice,V,monzo-tone-of-voice,izvan opsega,Monzo Tone of Voice
+V-26-druids,V,druids,kompanija,Druids
+V-27-pajamas_design_system,V,pajamas-design-system,kompanija,Pajamas Design System
+V-28-eos_design_system_eos_ds,V,eos-design-system-eos-ds,kompanija,EOS Design System (eos-ds)
+V-29-circuitui,V,circuitui,kompanija,CircuitUI
+V-30-city_of_toronto_web_design_system,V,city-of-toronto-web-design-system,izvan opsega,City of Toronto Web Design System
+V-31-kontur,V,kontur,ostalo,Kontur
+V-32-uniform,V,uniform,kompanija,Uniform
+V-33-michelin_design_system,V,michelin-design-system,kompanija,Michelin Design System
+V-34-poncho,V,poncho,javni sektor,Poncho
+V-35-human_interface_guidelines,V,human-interface-guidelines,izvan opsega,Human Interface Guidelines
+V-36-eufemia,V,eufemia,kompanija,Eufemia
+V-37-mistica,V,mistica,kompanija,Mística
+V-38-pie,V,pie,kompanija,PIE
+V-39-ray,V,ray,kompanija,Ray
+V-40-mailchimp_content_styleguide,V,mailchimp-content-styleguide,izvan opsega,Mailchimp Content Styleguide
+V-41-pluralsight_design_system,V,pluralsight-design-system,kompanija,Pluralsight Design System
+V-42-tizen_circularui,V,tizen-circularui,izvan opsega,Tizen CircularUI
+V-43-digital_nsw,V,digital-nsw,javni sektor,Digital NSW
+V-44-designsystemet,V,designsystemet,javni sektor,Designsystemet
+V-45-geist,V,geist,kompanija,Geist
+V-46-portinari_ui,V,portinari-ui,kompanija,Portinari UI
+V-47-priceline_priceline_one,V,priceline-priceline-one,kompanija,Priceline One
+V-48-seek_style_guide,V,seek-style-guide,izvan opsega,Seek Style Guide
+V-49-skyscanner_backpack_2,V,skyscanner-backpack-2,kompanija,Backpack
+V-50-photon_design_system,V,photon-design-system,kompanija,Photon Design System
+V-51-brainly_style_guide,V,brainly-style-guide,kompanija,Brainly Style Guide
+V-52-u_s_web_design_system,V,u-s-web-design-system,javni sektor,U.S. Web Design System
+V-53-scottish_government_design_system,V,scottish-government-design-system,javni sektor,Scottish Government Design System
+V-54-heroki_design,V,heroki-design,kompanija,Heroki Design
+V-55-ant_design,V,ant-design,kompanija,Ant Design
