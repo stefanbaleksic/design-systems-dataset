@@ -1,0 +1,222 @@
+{
+ "seed": 42,
+ "bootstrap_main": 10000,
+ "bootstrap_rho": 5000,
+ "permutations": 9999,
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ },
+ "n_records": 345,
+ "n_cadence_subset": 78,
+ "median_gap": {
+  "n": 78,
+  "median": 8.600000000000001,
+  "ci95": [
+   7.0,
+   11.9
+  ]
+ },
+ "automation": {
+  "label": "automation signal (signal / no signal)",
+  "n1": 66,
+  "n2": 12,
+  "median1": 8.3,
+  "median2": 11.0,
+  "U": 311.0,
+  "p": 0.2418459380286938,
+  "r": -0.21464646464646464,
+  "ci95": [
+   -0.5795770202020202,
+   0.18434343434343425
+  ]
+ },
+ "changelog": {
+  "label": "changelog (found / not found)",
+  "n1": 61,
+  "n2": 17,
+  "median1": 8.4,
+  "median2": 8.9,
+  "U": 545.5,
+  "p": 0.7483860939901962,
+  "r": 0.052073288331726086,
+  "ci95": [
+   -0.24496142719382835,
+   0.33560752169720315
+  ]
+ },
+ "kruskal": {
+  "groups": {
+   "company": {
+    "n": 48,
+    "median": 8.600000000000001
+   },
+   "other": {
+    "n": 13,
+    "median": 6.7
+   },
+   "public sector": {
+    "n": 17,
+    "median": 10.1
+   }
+  },
+  "H": 1.6644451516388834,
+  "p": 0.43508120993177213,
+  "eps2": 0.02161617080050498,
+  "ci95": [
+   0.0015476295379768606,
+   0.15024715087188803
+  ]
+ },
+ "spearman_components": {
+  "label": "components vs release gap",
+  "n": 29,
+  "rho": -0.33308681790193884,
+  "p": 0.07745633508076859,
+  "ci95": [
+   -0.6756701202553735,
+   0.05468578537373986
+  ]
+ },
+ "spearman_downloads": {
+  "label": "downloads vs release gap",
+  "n": 78,
+  "rho": 0.1622011308306523,
+  "p": 0.1559550154358634,
+  "ci95": [
+   -0.056291072831403305,
+   0.37484456428412916
+  ]
+ },
+ "spearman_components_thr10": {
+  "n": 27,
+  "rho": -0.41354556627100425,
+  "p": 0.03201638452154386,
+  "p_holm": 0.1600819226077193
+ },
+ "holm": {
+  "automation": 0.7255378140860814,
+  "changelog": 0.8701624198635443,
+  "organisation type": 0.8701624198635443,
+  "components": 0.38728167540384295,
+  "downloads": 0.6238200617434536
+ },
+ "fisher": {
+  "table": [
+   [
+    28,
+    29
+   ],
+   [
+    81,
+    96
+   ]
+  ],
+  "n_public": 57,
+  "n_company": 177,
+  "p": 0.7603368075861762,
+  "or_sample": 1.144316730523627,
+  "or_conditional": 1.143656010928028,
+  "ci95_exact": [
+   0.6015073712140782,
+   2.173112494007177
+  ]
+ },
+ "model_descriptives": {
+  "n": 78,
+  "median_gap": 8.600000000000001,
+  "above": 39,
+  "not_above": 39,
+  "changelog_found": 61,
+  "permissive_licence": 69,
+  "org": {
+   "company": 48,
+   "public": 18,
+   "other": 12
+  }
+ },
+ "model": [
+  {
+   "model": "baseline (majority class)",
+   "auc": 0.5,
+   "auc_ci95_lo": NaN,
+   "auc_ci95_hi": NaN,
+   "auc_mean_of_folds": 0.5,
+   "f1_mean_of_folds": 0.5272727272727272,
+   "ece_10_bins": 0.014448514448514433,
+   "tn": 35,
+   "fp": 160,
+   "fn": 40,
+   "tp": 155
+  },
+  {
+   "model": "Firth logistic regression",
+   "auc": 0.5299145299145299,
+   "auc_ci95_lo": 0.40065147410638896,
+   "auc_ci95_hi": 0.6613789193838454,
+   "auc_mean_of_folds": 0.535625,
+   "f1_mean_of_folds": 0.44897940621470034,
+   "ece_10_bins": 0.15001972604508604,
+   "tn": 133,
+   "fp": 62,
+   "fn": 117,
+   "tp": 78
+  },
+  {
+   "model": "ridge logistic regression (C=1)",
+   "auc": 0.5332018408941486,
+   "auc_ci95_lo": 0.3999933155080214,
+   "auc_ci95_hi": 0.6636925188743994,
+   "auc_mean_of_folds": 0.545625,
+   "f1_mean_of_folds": 0.45289549013078423,
+   "ece_10_bins": 0.05402804913889675,
+   "tn": 132,
+   "fp": 63,
+   "fn": 116,
+   "tp": 79
+  },
+  {
+   "model": "random forest (500 trees)",
+   "auc": 0.5115055884286654,
+   "auc_ci95_lo": 0.37907512413659683,
+   "auc_ci95_hi": 0.6437567934782608,
+   "auc_mean_of_folds": 0.5533035714285713,
+   "f1_mean_of_folds": 0.4964625374625375,
+   "ece_10_bins": 0.27152071595098837,
+   "tn": 137,
+   "fp": 58,
+   "fn": 109,
+   "tp": 86
+  }
+ ],
+ "permutation": [
+  {
+   "group": "changelog",
+   "plr": 1.1478610111104786,
+   "p_permutation": 0.8659,
+   "p_asymptotic_chi2": 0.2839973629077569
+  },
+  {
+   "group": "licence class",
+   "plr": 2.8010858806476904,
+   "p_permutation": 0.1478,
+   "p_asymptotic_chi2": 0.09420048918065993
+  },
+  {
+   "group": "organisation type",
+   "plr": 3.4596041185573227,
+   "p_permutation": 0.4646,
+   "p_asymptotic_chi2": 0.177319505247147
+  }
+ ],
+ "firth_coefficients": {
+  "intercept": 0.9989352629733215,
+  "changelog": -0.07774439285993215,
+  "permissive licence": -1.075323144508309,
+  "public sector": 0.38923465346836894,
+  "other": -0.49337126333712794
+ }
+}

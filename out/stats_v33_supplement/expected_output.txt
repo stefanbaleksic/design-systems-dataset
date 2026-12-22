@@ -1,0 +1,30 @@
+35_table7_exploratory_v33.py | seed 42 | versions {'python': '3.13.18', 'numpy': '2.5.3', 'pandas': '3.0.5', 'scipy': '1.18.1', 'scikit-learn': '1.9.1'}
+records 345 | release-cadence subset n = 78
+
+== PART A: Table 7 ==
+                                                      test        n                    statistic      p            p_holm      effect                              ci95
+                      Bootstrap median, release gap (days)       78                  median=8.60                                                          7.00 to 11.90
+                           Mann-Whitney, automation signal    66/12                        U=311 0.2418             0.726   r=-0.2146                     -0.58 to 0.18
+                                   Mann-Whitney, changelog    61/17                      U=545.5 0.7484             0.870    r=0.0521                     -0.24 to 0.34
+                         Kruskal-Wallis, organisation type 17/48/13                     H=1.6644 0.4351             0.870 eps2=0.0216                      0.00 to 0.15
+                               Spearman, components vs gap       29                  rho=-0.3331 0.0775             0.387                                 -0.68 to 0.05
+                                Spearman, downloads vs gap       78                   rho=0.1622 0.1560             0.624                                 -0.06 to 0.37
+Fisher exact, confirmed licence (public sector vs company)   57/177 OR=1.1437 (sample OR 1.1443) 0.7603 not in the family             0.60 to 2.17 (exact, conditional)
+  Spearman, components vs gap, systems with >= 10 releases       27                  rho=-0.4135 0.0320             0.160                                              
+
+medians: automation 8.3 11.0 | changelog 8.4 8.9 | organisation {'company': {'n': 48, 'median': 8.600000000000001}, 'other': {'n': 13, 'median': 6.7}, 'public sector': {'n': 17, 'median': 10.1}}
+Fisher table [[public confirmed, public not], [company confirmed, company not]] = [[28, 29], [81, 96]]
+
+== PART B: exploratory model ==
+descriptives: {'n': 78, 'median_gap': 8.600000000000001, 'above': 39, 'not_above': 39, 'changelog_found': 61, 'permissive_licence': 69, 'org': {'company': 48, 'public': 18, 'other': 12}}
+                          model    auc  auc_ci95_lo  auc_ci95_hi  auc_mean_of_folds  f1_mean_of_folds  ece_10_bins  tn  fp  fn  tp
+      baseline (majority class) 0.5000          NaN          NaN             0.5000            0.5273       0.0144  35 160  40 155
+      Firth logistic regression 0.5299       0.4007       0.6614             0.5356            0.4490       0.1500 133  62 117  78
+ridge logistic regression (C=1) 0.5332       0.4000       0.6637             0.5456            0.4529       0.0540 132  63 116  79
+      random forest (500 trees) 0.5115       0.3791       0.6438             0.5533            0.4965       0.2715 137  58 109  86
+
+Firth coefficients: {'intercept': 0.999, 'changelog': -0.078, 'permissive licence': -1.075, 'public sector': 0.389, 'other': -0.493}
+            group    plr  p_permutation  p_asymptotic_chi2
+        changelog 1.1479         0.8659             0.2840
+    licence class 2.8011         0.1478             0.0942
+organisation type 3.4596         0.4646             0.1773
