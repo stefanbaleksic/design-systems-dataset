@@ -1,0 +1,37 @@
+# Codebook: javni dizajn sistemi, početna stranica i tip izdavača (nacrt v0.1)
+
+Status: nacrt, verzija 0.1 (12.12.2026.). Pilot još nije obavljen.
+
+## 1. Cilj i jedinica analize
+
+- **Cilj:** proveriti (a) razvrstavanje izdavača i opseg unosa (stavke V1 i V2) i (b) skriptom utvrđena pominjanja na početnoj stranici (stavke V3 do V10) u skupu Design Systems Dataset v33, merenjem slaganja nezavisnog kodera sa skriptom i sa drugim koderom.
+- **Jedinica analize:** jedan unos skupa (dizajn sistem) sa adresom početne stranice.
+- **Uzorak:** 55 unosa iz skupa v33 čija je adresa bila dostupna u merenju (reachability = reachable), seme 20261212: svi dostupni unosi označeni kao izvan opsega (in_scope = no), a ostali stratifikovano po tipu izdavača (kompanija, javni sektor, ostalo) proporcionalno. Svi unosi izvan opsega ulaze namerno, da bi stavka V2 imala dovoljno primera obe vrednosti.
+- **Tekst jedinice:** snimak početne stranice koji pravi skripta na računaru istraživača (statički HTML bez JavaScript-a, bez prijave i kolačića): naziv organizacije, naziv sistema, adresa, tekst stranice (uključujući navigaciju i podnožje) i spisak veza (tekst veze i adresa). Snimak je napravljen 12.12.2026. i može se razlikovati od stanja na dan merenja skupa.
+
+## 2. Stavke
+
+- **V1. Tip organizacije koja objavljuje sistem:** jedna od: javni_sektor (državni organ ili ustanova), javni_sektor_lokalni (grad, opština, region), medjunarodna_organizacija, obrazovanje, kompanija, neprofitna, projekat_otvorenog_koda (izdavač je softverski projekat, a ne organizacija), nepoznato. Odlučuje se iz naziva organizacije, naziva sistema, adrese i teksta početne stranice.
+- **V2. Da li je unos dizajn sistem u smislu skupa podataka:** da = objavljen skup UI komponenti, stilova ili tokena sa dokumentacijom; ne = vodič za brend, vodič za pisanje, smernice platforme, paket tipova za pozadinski sistem ili slično; nejasno.
+- **V3. Početna stranica pominje dokumentaciju:** da = tekst ili veza pominje documentation, docs ili getting started.
+- **V4. Početna stranica pominje Figmu:** da = tekst ili veza pominje Figma.
+- **V5. Početna stranica pominje Storybook:** da = tekst ili veza pominje Storybook.
+- **V6. Početna stranica pominje changelog ili beleške o izdanjima:** da = pominje changelog, release notes, what's new ili adresu /releases.
+- **V7. Početna stranica pominje dizajn tokene:** da = pominje design tokens ili tokene dizajna.
+- **V8. Početna stranica pominje tamni režim:** da = pominje dark mode, dark theme ili teme.
+- **V9. Početna stranica pominje pristupačnost:** da = pominje accessibility, WCAG ili a11y.
+- **V10. Početna stranica pominje veštačku inteligenciju:** da = pominje AI, LLM, MCP, copilot ili llms.txt.
+
+**Dozvoljene vrednosti:** V1: osam vrednosti iz definicije stavke ili "nejasno". V2 do V10: "da", "ne", "nejasno".
+
+## 3. Pravila kodiranja
+
+1. Kodira se samo na osnovu snimka u tekstu jedinice, bez znanja iz sećanja i bez pretrage interneta.
+2. Dokaz je doslovan navod iz snimka (red teksta ili veza), najviše 25 reči. Ako dokaza nema, upisuje se "nema".
+3. Za V3 do V10: "da" se daje ako reč ili veza koja jasno odgovara stavci postoji bilo gde u snimku, uključujući navigaciju, podnožje i spisak veza; "ne" se daje samo ako traga nema u snimku. Stranice koje se pune JavaScript-om u snimku možda nemaju sadržaj; ako je snimak prazan ili sadrži samo poruku o grešci ili o blokadi, daje se "nejasno" za sve stavke.
+4. V1 se odlučuje iz naziva organizacije, adrese (na primer državna ili lokalna domena, obrazovna domena) i teksta stranice. Ako ništa od toga ne omogućava odluku, daje se "nepoznato" (ne "nejasno").
+5. „nejasno“ se rešava posle prve runde; njegov broj se navodi posebno.
+
+## 4. Veza sa skriptom
+
+Skup sadrži za iste unose vrednosti category, in_scope i homepage_mentions_* (docs, figma, storybook, changelog, design_tokens, dark_mode, accessibility, ai), dobijene pravilima iz skripte i ručnim pregledom. Koder ih ne vidi. Posle kodiranja se po stavci računa slaganje kodera sa skriptom. Razlike nastale zbog drugog datuma snimka vode se kao vremenska razlika.
