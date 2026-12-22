@@ -1,0 +1,41 @@
+red_id,unit_id,id_deklaracije,stavka,odluka,dokaz,rec,H_A,H_B,ChatGPT,Qwen,disp
+P01,V-51-brainly_style_guide,,V9,da,Controls Actions Accessibility Live editor,da,da,da,da,ne,False
+P02,V-54-heroki_design,,V4,ne,nema,ne,ne,ne,ne,ne,False
+P03,V-25-monzo_tone_of_voice,,V3,ne,nema,ne,ne,da,da,ne,True
+P04,V-18-wordpress_com_design_handbook,,V1,nejasno,This site is currently private. Log in to WordPress.com to request access.,nejasno,nejasno,kompanija,nejasno,kompanija,True
+P05,V-03-new_zealand_government_design_system,,V3,da,"documentation, principles and UI components",da,da,da,da,da,False
+P06,V-53-scottish_government_design_system,,V1,javni_sektor,The Scottish Government Design System provides static web assets,javni_sektor,javni_sektor_lokalni,javni_sektor,javni_sektor,javni_sektor,True
+P07,V-55-ant_design,,V3,da,Getting Started Design Language,da,da,da,da,da,False
+P08,V-22-material_2,,V2,da,"Developer docs and design guidelines for components now live in one place, separated by tabs",da,da,da,da,da,False
+P09,V-16-who_data_design_language,,V9,da,Accessibility,da,da,da,da,da,False
+P10,V-06-nl_design_system,,V9,da,Aanpak voor WCAG-pagina's,da,da,da,da,da,False
+P11,V-41-pluralsight_design_system,,V8,ne,nema,ne,da,ne,ne,ne,True
+P12,V-39-ray,,V6,ne,nema,ne,ne,ne,ne,ne,False
+P13,V-42-tizen_circularui,,V2,ne,nema,ne,ne,da,da,da,True
+P14,V-24-gov_cy_unified_design_system,,V2,da,"Developer assets are the same with v3.2.0, this update concerns the documentation.",da,da,da,da,da,False
+P15,V-29-circuitui,,V10,ne,nema,ne,ne,ne,ne,ne,False
+P16,V-43-digital_nsw,,V4,da,"Browse core styles and components. Read usage guidance and access UI kits in Figma, HTML and React.",da,da,da,da,da,False
+P17,V-14-ui,,V8,ne,nema,ne,ne,ne,ne,ne,False
+P18,V-23-evergreen,,V4,da,Evergreen Figma Library,da,da,da,da,da,False
+P19,V-43-digital_nsw,,V1,javni_sektor_lokalni,Any NSW Government department can use the NSW Design System.,javni_sektor_lokalni,javni_sektor_lokalni,javni_sektor,javni_sektor_lokalni,javni_sektor_lokalni,True
+P20,V-41-pluralsight_design_system,,V6,ne,nema,ne,ne,ne,ne,ne,False
+P21,V-06-nl_design_system,,V3,da,Lees de documentatie,da,da,da,da,da,False
+P22,V-42-tizen_circularui,,V7,ne,nema,ne,ne,ne,ne,ne,False
+P23,V-32-uniform,,V6,da,Release Notes,da,da,da,da,da,False
+P24,V-23-evergreen,,V10,ne,nema,ne,ne,ne,ne,ne,False
+P25,V-48-seek_style_guide,,V8,ne,nema,ne,ne,ne,ne,ne,False
+P26,V-13-mozaic_design_system,,V5,nejasno,nema,nejasno,nejasno,nejasno,nejasno,ne,False
+P27,V-46-portinari_ui,,V4,ne,nema,ne,ne,ne,ne,ne,False
+P28,V-34-poncho,,V5,ne,nema,ne,ne,ne,ne,ne,False
+P29,V-40-mailchimp_content_styleguide,,V10,ne,nema,ne,ne,ne,ne,ne,False
+P30,V-03-new_zealand_government_design_system,,V1,javni_sektor,Design system for NZ public sector websites,javni_sektor,javni_sektor,javni_sektor,javni_sektor,javni_sektor,False
+P31,V-01-welcome_ui,,V10,ne,nema,ne,ne,ne,ne,ne,False
+P32,V-06-nl_design_system,,V7,da,Design tokens versiebeheer,da,da,da,da,da,False
+P33,V-02-stacks,,V3,da,Search Search documentation,da,da,da,da,da,False
+P34,V-14-ui,,V3,ne,nema,ne,da,ne,ne,ne,True
+P35,V-36-eufemia,,V10,da,MCP server,da,da,da,da,da,False
+P36,V-47-priceline_priceline_one,,V7,ne,nema,ne,nejasno,nejasno,ne,ne,False
+P37,V-54-heroki_design,,V2,da,Purple is the atomic CSS library to build and style Heroku products,da,da,da,da,da,False
+P38,V-32-uniform,,V9,ne,nema,ne,ne,ne,ne,ne,False
+P39,V-04-yelp_styleguide,,V5,ne,nema,ne,ne,ne,ne,ne,False
+P40,V-49-skyscanner_backpack_2,,V8,ne,nema,ne,ne,ne,ne,ne,False
