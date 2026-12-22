@@ -20,6 +20,8 @@ A catalogue of publicly documented design systems with verifiable metadata: sour
 - `frozen/` the original v27 input file and the SHA-256 of every release
 - `scripts/` numbered build scripts; `sh scripts/run_all.sh` rebuilds `out/` and ends with the checks
 - `work/` evidence collected on 2026-11-14 (JSON); bulky caches (repository trees, npm tarballs) are not stored and are fetched again when needed
+- `docs/coding/` coding documentation: codebook, instructions for human and AI coders, empty forms, disagreement record and agreement tables (see docs/coding/README.md)
+- `scripts/35_table7_exploratory_v33.py` supplementary statistics (effect sizes with intervals, Holm correction, exploratory model); results in `out/stats_v33_supplement/` (see scripts/README-35.md)
 
 ## Citation and licence
 
